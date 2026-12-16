@@ -45,14 +45,14 @@
      },
      {
       "turn": "right",
-      "street": "Rambler Rd S",
+      "street": "Rambler Dr",
       "at": "Bartley Bull Pkwy",
-      "note": null
+      "note": "the blog calls it Rambler Rd S; on the map it is Rambler Dr"
      },
      {
       "turn": "right",
       "street": "Kennedy Rd S",
-      "at": "Rambler Rd S",
+      "at": "Rambler Dr",
       "note": null
      },
      {

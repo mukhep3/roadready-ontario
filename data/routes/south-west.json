@@ -198,7 +198,7 @@
       {
         "id": "hamilton-g2-4",
         "test": "G2",
-        "name": "Route 1 mock test (Ontario Driving)",
+        "name": "Kenora, Nash and Nugent loop (route 1, Ontario Driving)",
         "video": {
           "youtubeId": "EhNuX6jStCc",
           "url": "https://www.youtube.com/watch?v=EhNuX6jStCc",
@@ -208,17 +208,65 @@
           "published": null,
           "verified": true
         },
-        "traced": false,
-        "routeSource": "video only; description/chapters could not be read (YouTube watch pages rate-limited), title/channel confirmed via oEmbed",
+        "traced": true,
+        "routeSource": "video's auto-generated YouTube chapters (Ontario Driving channel; turn labels shown in the video, unofficial)",
         "routeSourceUrl": "https://www.youtube.com/watch?v=EhNuX6jStCc",
-        "steps": [],
-        "manoeuvres": [],
+        "steps": [
+          {
+            "turn": "start",
+            "street": "Kenora Ave",
+            "at": "Hamilton DriveTest centre",
+            "note": "turn right out of the parking lot"
+          },
+          {
+            "turn": "left",
+            "street": "Bancroft St",
+            "at": "Kenora Ave"
+          },
+          {
+            "turn": "left",
+            "street": "Nash Rd N",
+            "at": "Bancroft St"
+          },
+          {
+            "turn": "right",
+            "street": "Nugent Dr",
+            "at": "Nash Rd N",
+            "note": "uphill parking, three-point turn and parallel parking happen around here"
+          },
+          {
+            "turn": "right",
+            "street": "Kentley Dr",
+            "at": "Nugent Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Barton St E",
+            "at": "Kentley Dr"
+          },
+          {
+            "turn": "left",
+            "street": "Kenora Ave",
+            "at": "Barton St E"
+          },
+          {
+            "turn": "end",
+            "street": "Kenora Ave",
+            "at": "Hamilton DriveTest centre",
+            "note": "turn right into the DriveTest parking lot"
+          }
+        ],
+        "manoeuvres": [
+          "uphill parking",
+          "three-point turn",
+          "parallel parking"
+        ],
         "trickySpots": []
       },
       {
         "id": "hamilton-g2-5",
         "test": "G2",
-        "name": "Route 2 mock test (Ontario Driving)",
+        "name": "Nash, Kentley and Oakland loop (route 2, Ontario Driving)",
         "video": {
           "youtubeId": "-loIt6u1MNc",
           "url": "https://www.youtube.com/watch?v=-loIt6u1MNc",
@@ -228,11 +276,60 @@
           "published": null,
           "verified": true
         },
-        "traced": false,
-        "routeSource": "video only; description/chapters could not be read (YouTube watch pages rate-limited), title/channel confirmed via oEmbed",
+        "traced": true,
+        "routeSource": "video's auto-generated YouTube chapters (Ontario Driving channel; turn labels shown in the video, unofficial)",
         "routeSourceUrl": "https://www.youtube.com/watch?v=-loIt6u1MNc",
-        "steps": [],
-        "manoeuvres": [],
+        "steps": [
+          {
+            "turn": "start",
+            "street": "Kenora Ave",
+            "at": "Hamilton DriveTest centre",
+            "note": "turn left out of the parking lot"
+          },
+          {
+            "turn": "left",
+            "street": "Nash Rd N",
+            "at": "Kenora Ave",
+            "note": "the labels go straight from Kenora Ave to Nash Rd, so a short link may be missing"
+          },
+          {
+            "turn": "left",
+            "street": "Kentley Dr",
+            "at": "Nash Rd N"
+          },
+          {
+            "turn": "right",
+            "street": "Oakland Dr",
+            "at": "Kentley Dr",
+            "note": "uphill parking, parallel parking and three-point turn happen around here"
+          },
+          {
+            "turn": "right",
+            "street": "Nash Rd N",
+            "at": "Oakland Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Barton St E",
+            "at": "Nash Rd N"
+          },
+          {
+            "turn": "left",
+            "street": "Kenora Ave",
+            "at": "Barton St E"
+          },
+          {
+            "turn": "end",
+            "street": "Kenora Ave",
+            "at": "Hamilton DriveTest centre",
+            "note": "turn right into the DriveTest parking lot"
+          }
+        ],
+        "manoeuvres": [
+          "uphill parking",
+          "parallel parking",
+          "three-point turn"
+        ],
         "trickySpots": []
       },
       {
@@ -298,7 +395,7 @@
       {
         "id": "hamilton-g-4",
         "test": "G",
-        "name": "G route 1 with tips (Ontario Driving)",
+        "name": "Barton St and Red Hill Valley Pkwy (G route 1, Ontario Driving)",
         "video": {
           "youtubeId": "5fEDVW3Z2SE",
           "url": "https://www.youtube.com/watch?v=5fEDVW3Z2SE",
@@ -308,11 +405,77 @@
           "published": null,
           "verified": true
         },
-        "traced": false,
-        "routeSource": "video only; description/chapters could not be read (YouTube watch pages rate-limited), title/channel confirmed via oEmbed",
+        "traced": true,
+        "routeSource": "video's auto-generated YouTube chapters (Ontario Driving channel; turn labels shown in the video, unofficial); the expressway is not named in the labels, Red Hill Valley Pkwy is inferred from its King St and Barton St exits",
         "routeSourceUrl": "https://www.youtube.com/watch?v=5fEDVW3Z2SE",
-        "steps": [],
-        "manoeuvres": [],
+        "steps": [
+          {
+            "turn": "start",
+            "street": "Kenora Ave",
+            "at": "Hamilton DriveTest centre",
+            "note": "turn left out of the parking lot"
+          },
+          {
+            "turn": "right",
+            "street": "Barton St E",
+            "at": "Kenora Ave",
+            "note": "50 km/h"
+          },
+          {
+            "turn": "merge",
+            "street": "Red Hill Valley Pkwy",
+            "at": "Barton St E",
+            "note": "expressway not named in the video; lane change left, then back right"
+          },
+          {
+            "turn": "exit",
+            "street": "King St E",
+            "at": "Red Hill Valley Pkwy",
+            "note": "exit on the right"
+          },
+          {
+            "turn": "left",
+            "street": "King St E",
+            "at": "exit ramp"
+          },
+          {
+            "turn": "merge",
+            "street": "Red Hill Valley Pkwy",
+            "at": "King St E",
+            "note": "back onto the parkway (not labelled in the video)"
+          },
+          {
+            "turn": "exit",
+            "street": "Barton St E",
+            "at": "Red Hill Valley Pkwy",
+            "note": "exit on the right"
+          },
+          {
+            "turn": "left",
+            "street": "Nash Rd N",
+            "at": "Barton St E"
+          },
+          {
+            "turn": "right",
+            "street": "Bancroft St",
+            "at": "Nash Rd N"
+          },
+          {
+            "turn": "right",
+            "street": "Kenora Ave",
+            "at": "Bancroft St"
+          },
+          {
+            "turn": "end",
+            "street": "Kenora Ave",
+            "at": "Hamilton DriveTest centre",
+            "note": "turn left into the DriveTest parking lot"
+          }
+        ],
+        "manoeuvres": [
+          "expressway lane changes",
+          "expressway exit"
+        ],
         "trickySpots": []
       }
     ],
@@ -664,7 +827,7 @@
       {
         "id": "brantford-g2-2",
         "test": "G2",
-        "name": "G2 route 1 mock test (Ontario Driving)",
+        "name": "North Park, Fairview and Centennial (route 1, Ontario Driving)",
         "video": {
           "youtubeId": "Hj2TRsQKM08",
           "url": "https://www.youtube.com/watch?v=Hj2TRsQKM08",
@@ -674,11 +837,80 @@
           "published": null,
           "verified": true
         },
-        "traced": false,
-        "routeSource": "video only; description/chapters could not be read (YouTube watch pages rate-limited), title/channel confirmed via oEmbed",
+        "traced": true,
+        "routeSource": "video's auto-generated YouTube chapters (Ontario Driving channel; turn labels shown in the video, unofficial)",
         "routeSourceUrl": "https://www.youtube.com/watch?v=Hj2TRsQKM08",
-        "steps": [],
-        "manoeuvres": [],
+        "steps": [
+          {
+            "turn": "start",
+            "street": "North Park St",
+            "at": "Brantford DriveTest centre",
+            "note": "turn right out of the parking lot"
+          },
+          {
+            "turn": "left",
+            "street": "Fairview Dr",
+            "at": "North Park St"
+          },
+          {
+            "turn": "left",
+            "street": "Brier Park Rd",
+            "at": "Fairview Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Centennial Dr",
+            "at": "Brier Park Rd",
+            "note": "parallel parking and downhill parking"
+          },
+          {
+            "turn": "left",
+            "street": "Crabapple Ct",
+            "at": "Centennial Dr",
+            "note": "three-point turn"
+          },
+          {
+            "turn": "left",
+            "street": "Centennial Dr",
+            "at": "Crabapple Ct"
+          },
+          {
+            "turn": "right",
+            "street": "Applewood Dr",
+            "at": "Centennial Dr"
+          },
+          {
+            "turn": "right",
+            "street": "West St",
+            "at": "Applewood Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Fairview Dr",
+            "at": "West St"
+          },
+          {
+            "turn": "right",
+            "street": "Memorial Dr",
+            "at": "Fairview Dr"
+          },
+          {
+            "turn": "left",
+            "street": "North Park St",
+            "at": "Memorial Dr"
+          },
+          {
+            "turn": "end",
+            "street": "North Park St",
+            "at": "Brantford DriveTest centre",
+            "note": "turn right into the DriveTest parking lot"
+          }
+        ],
+        "manoeuvres": [
+          "parallel parking",
+          "downhill parking",
+          "three-point turn"
+        ],
         "trickySpots": []
       },
       {
@@ -2065,14 +2297,14 @@
           },
           {
             "turn": "merge",
-            "street": "ON-401 W",
+            "street": "Hwy 401 W",
             "at": "Oxford Rd 59 S",
             "note": "toward London"
           },
           {
             "turn": "exit",
             "street": "County Rd 12 N / Sweaburg Rd N",
-            "at": "ON-401 W",
+            "at": "Hwy 401 W",
             "note": "exit 230"
           },
           {
@@ -2100,7 +2332,7 @@
       {
         "id": "woodstock-g2-1",
         "test": "G2",
-        "name": "G2 route 1 with tips (Ontario Driving)",
+        "name": "Metcalf, Wellington and Dundas (route 1, Ontario Driving)",
         "video": {
           "youtubeId": "mAvrKEsoPeM",
           "url": "https://www.youtube.com/watch?v=mAvrKEsoPeM",
@@ -2110,11 +2342,77 @@
           "published": null,
           "verified": true
         },
-        "traced": false,
-        "routeSource": "video only; description/chapters could not be read (YouTube watch pages rate-limited), title/channel confirmed via oEmbed",
+        "traced": true,
+        "routeSource": "video's auto-generated YouTube chapters (Ontario Driving channel; turn labels shown in the video, unofficial)",
         "routeSourceUrl": "https://www.youtube.com/watch?v=mAvrKEsoPeM",
-        "steps": [],
-        "manoeuvres": [],
+        "steps": [
+          {
+            "turn": "start",
+            "street": "Metcalf St",
+            "at": "Woodstock DriveTest centre",
+            "note": "turn right out of the parking lot"
+          },
+          {
+            "turn": "right",
+            "street": "McQueen St",
+            "at": "Metcalf St",
+            "note": "parallel parking and three-point turn"
+          },
+          {
+            "turn": "left",
+            "street": "Metcalf St",
+            "at": "McQueen St"
+          },
+          {
+            "turn": "right",
+            "street": "Simcoe St",
+            "at": "Metcalf St"
+          },
+          {
+            "turn": "left",
+            "street": "Wellington St",
+            "at": "Simcoe St"
+          },
+          {
+            "turn": "left",
+            "street": "Dundas St",
+            "at": "Wellington St"
+          },
+          {
+            "turn": "right",
+            "street": "Riddell St",
+            "at": "Dundas St",
+            "note": "40 km/h"
+          },
+          {
+            "turn": "right",
+            "street": "Canterbury St",
+            "at": "Riddell St",
+            "note": "uphill parking"
+          },
+          {
+            "turn": "right",
+            "street": "Wellington St",
+            "at": "Canterbury St",
+            "note": "50 km/h"
+          },
+          {
+            "turn": "right",
+            "street": "Main St",
+            "at": "Wellington St"
+          },
+          {
+            "turn": "end",
+            "street": "Main St",
+            "at": "Woodstock DriveTest centre",
+            "note": "turn left into the DriveTest parking lot"
+          }
+        ],
+        "manoeuvres": [
+          "parallel parking",
+          "three-point turn",
+          "uphill parking"
+        ],
         "trickySpots": []
       },
       {
@@ -2140,7 +2438,7 @@
       {
         "id": "woodstock-g-3",
         "test": "G",
-        "name": "G route 1 mock test (Ontario Driving)",
+        "name": "Downtown, Hwy 401 both ways and Norwich Ave (G route 1, Ontario Driving)",
         "video": {
           "youtubeId": "hG2fbnLnSig",
           "url": "https://www.youtube.com/watch?v=hG2fbnLnSig",
@@ -2150,11 +2448,73 @@
           "published": null,
           "verified": true
         },
-        "traced": false,
-        "routeSource": "video only; description/chapters could not be read (YouTube watch pages rate-limited), title/channel confirmed via oEmbed",
-        "routeSourceUrl": "https://www.youtube.com/watch?v=hG2fbnLnSig",
-        "steps": [],
-        "manoeuvres": [],
+        "traced": true,
+        "routeSource": "video's auto-generated YouTube chapters (Ontario Driving channel; turn labels shown in the video, unofficial); read from the same route's \"Important Tips\" video",
+        "routeSourceUrl": "https://www.youtube.com/watch?v=SY3RfQCnIjg",
+        "steps": [
+          {
+            "turn": "start",
+            "street": "Metcalf St",
+            "at": "Woodstock DriveTest centre",
+            "note": "turn left out of the parking lot"
+          },
+          {
+            "turn": "right",
+            "street": "Simcoe St",
+            "at": "Metcalf St"
+          },
+          {
+            "turn": "right",
+            "street": "Wellington St",
+            "at": "Simcoe St"
+          },
+          {
+            "turn": "right",
+            "street": "Cedar St",
+            "at": "Wellington St",
+            "note": "50 km/h; follow it south toward Hwy 401"
+          },
+          {
+            "turn": "merge",
+            "street": "Hwy 401 W",
+            "at": "Cedar St",
+            "note": "ramp toward London, 100 km/h"
+          },
+          {
+            "turn": "exit",
+            "street": "Mill St",
+            "at": "Hwy 401 W",
+            "note": "turn left onto Mill St at the end of the ramp"
+          },
+          {
+            "turn": "merge",
+            "street": "Hwy 401 E",
+            "at": "Mill St",
+            "note": "ramp toward Toronto"
+          },
+          {
+            "turn": "exit",
+            "street": "Norwich Ave",
+            "at": "Hwy 401 E",
+            "note": "turn left onto Norwich Ave at the end of the ramp"
+          },
+          {
+            "turn": "left",
+            "street": "Henry St",
+            "at": "Norwich Ave"
+          },
+          {
+            "turn": "end",
+            "street": "Henry St",
+            "at": "Woodstock DriveTest centre",
+            "note": "turn left into the DriveTest parking lot"
+          }
+        ],
+        "manoeuvres": [
+          "highway merge (401 west)",
+          "highway exit",
+          "highway merge (401 east)"
+        ],
         "trickySpots": []
       }
     ],
@@ -2353,7 +2713,7 @@
       {
         "id": "stratford-g2-3",
         "test": "G2",
-        "name": "G2 route 1 mock test (Ontario Driving)",
+        "name": "Lorne, Dufferin, Nelson and Erie (route 1, Ontario Driving)",
         "video": {
           "youtubeId": "AF7r6LVu2hs",
           "url": "https://www.youtube.com/watch?v=AF7r6LVu2hs",
@@ -2363,11 +2723,60 @@
           "published": null,
           "verified": true
         },
-        "traced": false,
-        "routeSource": "video only; description/chapters could not be read (YouTube watch pages rate-limited), title/channel confirmed via oEmbed",
+        "traced": true,
+        "routeSource": "video's auto-generated YouTube chapters (Ontario Driving channel; turn labels shown in the video, unofficial)",
         "routeSourceUrl": "https://www.youtube.com/watch?v=AF7r6LVu2hs",
-        "steps": [],
-        "manoeuvres": [],
+        "steps": [
+          {
+            "turn": "start",
+            "street": "Lorne Ave E",
+            "at": "Stratford DriveTest centre",
+            "note": "right at the stop sign leaving the plaza, then right onto Lorne Ave"
+          },
+          {
+            "turn": "left",
+            "street": "Dufferin St",
+            "at": "Lorne Ave E"
+          },
+          {
+            "turn": "left",
+            "street": "Maple Ave",
+            "at": "Dufferin St",
+            "note": "parallel parking"
+          },
+          {
+            "turn": "left",
+            "street": "Nelson St",
+            "at": "Maple Ave",
+            "note": "three-point turn and uphill parking"
+          },
+          {
+            "turn": "left",
+            "street": "West Gore St",
+            "at": "Nelson St"
+          },
+          {
+            "turn": "left",
+            "street": "Erie St",
+            "at": "West Gore St"
+          },
+          {
+            "turn": "left",
+            "street": "Lorne Ave E",
+            "at": "Erie St"
+          },
+          {
+            "turn": "end",
+            "street": "Lorne Ave E",
+            "at": "Stratford DriveTest centre",
+            "note": "right into the DriveTest plaza, then left into the parking"
+          }
+        ],
+        "manoeuvres": [
+          "parallel parking",
+          "three-point turn",
+          "uphill parking"
+        ],
         "trickySpots": []
       }
     ],

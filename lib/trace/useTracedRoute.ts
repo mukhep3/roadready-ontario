@@ -47,7 +47,7 @@ export function useTracedRoute(
       setState({ status: 'loading', result: null, error: null });
       try {
         const version = dataVersion(await tileTemplate());
-        const key = `${CACHE_VERSION}:${route.id}:${version}`;
+        const key = `${CACHE_VERSION}:${route.id}:${version}:${stepsHash(route.steps)}`;
         try {
           const hit = localStorage.getItem(key);
           if (hit) {
@@ -95,4 +95,12 @@ function fromStored(g: StaticGeometry): TraceResult {
     unplaced: [],
     approximate: 0,
   };
+}
+
+/** Short hash of a route's steps, so a cached line is redrawn when the steps are edited. */
+function stepsHash(steps: unknown): string {
+  const text = JSON.stringify(steps ?? []);
+  let h = 5381;
+  for (let i = 0; i < text.length; i++) h = ((h << 5) + h + text.charCodeAt(i)) | 0;
+  return (h >>> 0).toString(36);
 }
