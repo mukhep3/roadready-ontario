@@ -20,7 +20,7 @@ import {
 } from 'lucide-react';
 import type { RouteStep } from '@/lib/types';
 import { useTracedRoute, type StaticGeometry } from '@/lib/trace/useTracedRoute';
-import { announcement, formatDistance, instruction, playerSteps, pointAt, sliceTo, upcoming, distanceWords } from '@/lib/player';
+import { announcement, formatDistance, gmapsFromTrace, instruction, playerSteps, pointAt, sliceTo, upcoming, distanceWords } from '@/lib/player';
 import { toGpx } from '@/lib/gpx';
 import { MAP_STYLE, ROUTE_BLUE, ROUTE_DONE } from '@/lib/mapStyle';
 import TurnIcon from './TurnIcon';
@@ -396,6 +396,10 @@ export default function RoutePlayer({ centre, routes }: Props) {
   const toNext = timing[next] - pos;
   const testClass = route.test === 'G2' ? 'g2' : route.test === 'G' ? 'g' : 'unknown';
 
+  const placedCount = items.filter((it) => it.at !== null).length;
+  const tracedGmaps = onMap ? gmapsFromTrace(items, centre, route.former) : null;
+  const gmapsUrl = (placedCount >= 3 ? tracedGmaps : null) ?? route.gmapsUrl ?? tracedGmaps;
+
   let status: React.ReactNode = null;
   if (trace.status === 'loading') status = (<><span className="spinner" /> Drawing the route from map data…</>);
   else if (trace.status === 'error') status = 'Map data didn’t load, so the turn list below is the guide for now.';
@@ -513,8 +517,8 @@ export default function RoutePlayer({ centre, routes }: Props) {
         </ol>
 
         <div className="handoff">
-          {route.gmapsUrl && (
-            <a className="btn small" href={route.gmapsUrl} target="_blank" rel="noopener nofollow">
+          {gmapsUrl && (
+            <a className="btn small" href={gmapsUrl} target="_blank" rel="noopener nofollow">
               <Navigation size={16} /> Open in Google Maps <ExternalLink size={14} />
             </a>
           )}

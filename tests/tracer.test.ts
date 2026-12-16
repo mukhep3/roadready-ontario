@@ -130,3 +130,12 @@ describe('route quizzes', () => {
     }
   });
 });
+
+describe('instruction wording', () => {
+  it('does not put "at" before a direction phrase', async () => {
+    const { instruction } = await import('@/lib/player');
+    expect(instruction({ turn: 'straight', street: 'Grainer Ct', at: 'toward Blacksmith Ln' } as never)).toBe('Continue straight on Grainer Ct toward Blacksmith Ln');
+    expect(instruction({ turn: 'right', street: 'Main St', at: 'test centre (per blog)' } as never)).toBe('Turn right onto Main St');
+    expect(instruction({ turn: 'left', street: 'King St', at: 'Queen St' } as never)).toBe('Turn left onto King St at Queen St');
+  });
+});

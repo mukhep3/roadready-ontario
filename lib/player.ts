@@ -79,7 +79,12 @@ const ACTION: Record<string, string> = {
 
 export function instruction(step: RouteStep): string {
   const a = ACTION[step.turn] ?? 'Continue onto';
-  const at = step.at && !/drivetest centre|^centre$/i.test(step.at) ? ` at ${step.at}` : '';
+  const raw = step.at?.trim() ?? '';
+  const at = !raw || /drivetest centre|test centre|^centre$/i.test(raw)
+    ? ''
+    : /^(toward|towards|past|after|before|heading|from|via|just|at)\b/i.test(raw)
+      ? ` ${raw}`
+      : ` at ${raw}`;
   return `${a} ${step.street}${at}`;
 }
 
@@ -133,4 +138,30 @@ export function upcoming(items: PlayerStep[], i: number, here: number): string {
   const dist = it.at !== null ? `${distanceWords(Math.max(0, it.at - here))}, ` : '';
   const text = `${dist}${instruction(it.step).replace(/^./, (c) => (dist ? c.toLowerCase() : c))}`;
   return speakable(`${text}.`);
+}
+
+/**
+ * Google Maps link built from the corners the tracer placed, so Google follows the same streets
+ * as the line on our map. Falls back to null when fewer than two turns were placed.
+ */
+export function gmapsFromTrace(
+  items: PlayerStep[],
+  centre: { lat: number; lng: number },
+  former: boolean,
+): string | null {
+  const placed = items.filter((it) => it.lat !== null && it.lng !== null && it.at !== null);
+  if (placed.length < 2) return null;
+  const fmt = (lat: number, lng: number) => `${lat.toFixed(6)},${lng.toFixed(6)}`;
+  const pts = placed.map((it) => fmt(it.lat as number, it.lng as number));
+  const origin = former ? pts[0] : fmt(centre.lat, centre.lng);
+  const destination = former ? pts[pts.length - 1] : fmt(centre.lat, centre.lng);
+  let middle = former ? pts.slice(1, -1) : pts;
+  middle = middle.filter((p, i) => p !== middle[i - 1] && p !== origin && p !== destination);
+  if (middle.length > 9) {
+    const step = (middle.length - 1) / 8;
+    middle = Array.from({ length: 9 }, (_, i) => middle[Math.round(i * step)]);
+  }
+  const params = new URLSearchParams({ api: '1', origin, destination, travelmode: 'driving' });
+  if (middle.length) params.set('waypoints', middle.join('|'));
+  return `https://www.google.com/maps/dir/?${params.toString()}`;
 }

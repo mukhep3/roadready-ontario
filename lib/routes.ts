@@ -8,6 +8,8 @@ export function stepPlace(step: RouteStep, city: string): string | null {
   // "at" values like "former DriveTest centre" or "end of curved section" are landmarks, not cross streets.
   const looksLikeStreet = at && /\b(st|street|rd|road|ave|avenue|blvd|boulevard|dr|drive|pkwy|parkway|hwy|highway|cres|crescent|way|line|lane|ln|ct|court|pl|place|trail|tr|gate|cir|circle|sideroad|concession|expy|expressway|row|terrace|\d{2,3})\b/i.test(at);
   if (!looksLikeStreet) return null;
+  // Phrases like "toward Biscayne Cres" or "DriveTest centre, heading west" name a direction, not a corner.
+  if (/centre|center/i.test(at) || /^(toward|towards|past|after|before|heading|from|via|just|first|exit)\b/i.test(at)) return null;
   const cross = at.split(/\s*[&/]\s*|\s+and\s+/i).find((s) => s && s.toLowerCase() !== street.toLowerCase()) || at;
   return `${street} & ${cross}, ${city}, ON`;
 }
