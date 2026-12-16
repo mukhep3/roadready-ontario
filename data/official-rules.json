@@ -1,0 +1,495 @@
+{
+  "retrieved": "2026-12-14",
+  "facts": [
+    {
+      "id": "g1-min-age",
+      "topic": "G1 knowledge test",
+      "statement": "You must be at least 16 years old when you apply for a G1 licence, and you must be an Ontario resident (visitors cannot get an Ontario licence).",
+      "sourceUrl": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers",
+      "sourceTitle": "Ontario.ca: Get a G driver's licence: new drivers"
+    },
+    {
+      "id": "g1-test-format",
+      "topic": "G1 knowledge test",
+      "statement": "The G1 knowledge test is a multiple-choice test on traffic signs and the rules of the road. DriveTest says knowledge tests have two or three sections and usually take 20 to 30 minutes. Official pages do not publish an exact question count; the widely quoted 40 questions (20 signs, 20 rules) comes from third-party sites, so present it as unofficial.",
+      "sourceUrl": "https://drivetest.ca/tests/knowledge-tests/",
+      "sourceTitle": "DriveTest: Knowledge tests"
+    },
+    {
+      "id": "g1-pass-mark",
+      "topic": "G1 knowledge test",
+      "statement": "DriveTest states you need an overall score of at least 80% to pass. If you fail, you only redo the sections that did not meet the standard, and your results stay valid for one year.",
+      "sourceUrl": "https://drivetest.ca/tests/knowledge-tests/",
+      "sourceTitle": "DriveTest: Knowledge tests"
+    },
+    {
+      "id": "g1-untimed",
+      "topic": "G1 knowledge test",
+      "statement": "The knowledge test has no time limit, but it must be finished before the DriveTest centre closes. DriveTest recommends arriving at least an hour before closing.",
+      "sourceUrl": "https://drivetest.ca/tests/knowledge-tests/",
+      "sourceTitle": "DriveTest: Knowledge tests"
+    },
+    {
+      "id": "g1-no-appointment",
+      "topic": "G1 knowledge test",
+      "statement": "You do not need an appointment for the standard knowledge test at a DriveTest centre; it is first come, first served. Appointments are only needed for a verbal test or when using an interpreter.",
+      "sourceUrl": "https://drivetest.ca/tests/knowledge-tests/",
+      "sourceTitle": "DriveTest: Knowledge tests"
+    },
+    {
+      "id": "g1-languages",
+      "topic": "G1 knowledge test",
+      "statement": "The G1 knowledge test is offered in 32 languages, on computer and on paper.",
+      "sourceUrl": "https://drivetest.ca/tests/knowledge-tests/",
+      "sourceTitle": "DriveTest: Knowledge tests"
+    },
+    {
+      "id": "g1-vision-test",
+      "topic": "G1 knowledge test",
+      "statement": "A vision test is done when you apply. For Class G licences you need vision no worse than 20/50 with both eyes open (glasses or contacts allowed) and a total horizontal field of vision of 120 degrees.",
+      "sourceUrl": "https://drivetest.ca/tests/vision-tests/",
+      "sourceTitle": "DriveTest: Vision tests"
+    },
+    {
+      "id": "g1-what-to-bring",
+      "topic": "G1 knowledge test",
+      "statement": "Bring original, valid ID showing your legal name and full date of birth (photocopies and expired documents are refused), payment for the fees, and your glasses or contact lenses if you need them to drive.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+      "sourceTitle": "Official MTO Driver's Handbook: Getting your driver's licence"
+    },
+    {
+      "id": "g1-residency-declaration",
+      "topic": "G1 knowledge test",
+      "statement": "Since May 11, 2026, anyone applying for a Class G or M licence must declare that Ontario is their primary residence and that they are legally present in Canada.",
+      "sourceUrl": "https://drivetest.ca/licences/drivers",
+      "sourceTitle": "DriveTest: Drivers' licences (Class G1, G2, G)"
+    },
+    {
+      "id": "g1-fee-package",
+      "topic": "Fees",
+      "statement": "The Class G1 licence package costs $159.75 (taxes included). It covers the knowledge test, your first road test (the G2 test) and a five-year licence, and is paid when you apply.",
+      "sourceUrl": "https://drivetest.ca/fees/",
+      "sourceTitle": "DriveTest: Fees"
+    },
+    {
+      "id": "fees-other",
+      "topic": "Fees",
+      "statement": "Other DriveTest fees: each extra knowledge test attempt is $16.00, a G2 road test is $53.75, a G road test is $91.25, and a five-year licence is $90.00.",
+      "sourceUrl": "https://drivetest.ca/fees/",
+      "sourceTitle": "DriveTest: Fees"
+    },
+    {
+      "id": "g1-zero-bac",
+      "topic": "G1 restrictions",
+      "statement": "A G1 driver must have a blood alcohol level of zero.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+      "sourceTitle": "Official MTO Driver's Handbook: Getting your driver's licence"
+    },
+    {
+      "id": "g1-accompanying-driver",
+      "topic": "G1 restrictions",
+      "statement": "A G1 driver can never drive alone. The accompanying driver must hold a valid Class G (or higher) licence, have at least four years of driving experience (valid G2 time counts), and sit alone in the front passenger seat. Their licence may carry demerit points but cannot be suspended.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+      "sourceTitle": "Official MTO Driver's Handbook: Getting your driver's licence"
+    },
+    {
+      "id": "g1-accompanying-bac",
+      "topic": "G1 restrictions",
+      "statement": "The accompanying driver's blood alcohol must be below 0.05%, and it must be zero if they are 21 or younger.",
+      "sourceUrl": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers",
+      "sourceTitle": "Ontario.ca: Get a G driver's licence: new drivers"
+    },
+    {
+      "id": "g1-night-ban",
+      "topic": "G1 restrictions",
+      "statement": "G1 drivers may not drive between midnight and 5 a.m.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+      "sourceTitle": "Official MTO Driver's Handbook: Getting your driver's licence"
+    },
+    {
+      "id": "g1-highways",
+      "topic": "G1 restrictions",
+      "statement": "G1 drivers may not use 400-series highways posted above 80 km/h or named high-speed roads such as the QEW, Don Valley Parkway, Gardiner Expressway, E.C. Row Expressway and Conestoga Parkway. These road limits are lifted when the accompanying driver is a licensed driving instructor.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+      "sourceTitle": "Official MTO Driver's Handbook: Getting your driver's licence"
+    },
+    {
+      "id": "g1-seatbelts",
+      "topic": "G1 restrictions",
+      "statement": "Every person in a G1 driver's vehicle needs a working seatbelt, so you cannot carry more passengers than there are working belts.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+      "sourceTitle": "Official MTO Driver's Handbook: Getting your driver's licence"
+    },
+    {
+      "id": "g1-time-before-g2-test",
+      "topic": "G1 timeline",
+      "statement": "You must hold your G1 for 12 months before taking the G2 road test, or 8 months if you complete a ministry-approved beginner driver education course.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+      "sourceTitle": "Official MTO Driver's Handbook: Getting your driver's licence"
+    },
+    {
+      "id": "bde-course",
+      "topic": "G1 timeline",
+      "statement": "A ministry-approved beginner driver education (BDE) course is at least 40 hours: 20 in class, 10 in the car and 10 flexible hours. It cuts four months off Level One and may lower insurance costs.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+      "sourceTitle": "Official MTO Driver's Handbook: Getting your driver's licence"
+    },
+    {
+      "id": "g2-zero-bac",
+      "topic": "G2 restrictions",
+      "statement": "A G2 driver must keep a blood alcohol level of zero, and every passenger needs a working seatbelt.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+      "sourceTitle": "Official MTO Driver's Handbook: Getting your driver's licence"
+    },
+    {
+      "id": "g2-privileges",
+      "topic": "G2 restrictions",
+      "statement": "With a G2 you can drive without an experienced driver beside you, on any Ontario road, including 400-series highways.",
+      "sourceUrl": "https://drivetest.ca/licences/drivers",
+      "sourceTitle": "DriveTest: Drivers' licences (Class G1, G2, G)"
+    },
+    {
+      "id": "g2-passengers-first-6-months",
+      "topic": "G2 restrictions",
+      "statement": "If you are 19 or under, during your first six months on a G2 you may carry only one passenger aged 19 or under between midnight and 5 a.m.",
+      "sourceUrl": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers",
+      "sourceTitle": "Ontario.ca: Get a G driver's licence: new drivers"
+    },
+    {
+      "id": "g2-passengers-after-6-months",
+      "topic": "G2 restrictions",
+      "statement": "After six months on a G2, drivers 19 or under may carry up to three passengers aged 19 or under between midnight and 5 a.m., until they get a full G or turn 20.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+      "sourceTitle": "Official MTO Driver's Handbook: Getting your driver's licence"
+    },
+    {
+      "id": "g2-passenger-exemptions",
+      "topic": "G2 restrictions",
+      "statement": "The G2 night passenger limits do not apply if a fully licensed driver (four or more years of experience) is in the front passenger seat or if the passengers are immediate family.",
+      "sourceUrl": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers",
+      "sourceTitle": "Ontario.ca: Get a G driver's licence: new drivers"
+    },
+    {
+      "id": "g2-time-before-g-test",
+      "topic": "G2 timeline",
+      "statement": "You must hold your G2 for at least 12 months before you can take the G road test.",
+      "sourceUrl": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers",
+      "sourceTitle": "Ontario.ca: Get a G driver's licence: new drivers"
+    },
+    {
+      "id": "zero-bac-21-under",
+      "topic": "Alcohol",
+      "statement": "Any driver aged 21 or under must have zero blood alcohol, whatever licence class they hold.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+      "sourceTitle": "Official MTO Driver's Handbook: Getting your driver's licence"
+    },
+    {
+      "id": "gls-five-year-limit",
+      "topic": "Graduated licensing",
+      "statement": "You have five years to finish graduated licensing. If you do not earn a full G in that time you must start again, although you can requalify for another five years at G2 by passing the G2 road test again. Most people take about 20 months.",
+      "sourceUrl": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers",
+      "sourceTitle": "Ontario.ca: Get a G driver's licence: new drivers"
+    },
+    {
+      "id": "g2-road-test-content",
+      "topic": "Road tests",
+      "statement": "The G2 road test (the G1 exit test) checks basic skills: left and right turns, stopping, parallel parking, one-way streets, lane changes, three-point turns, residential driving, and obeying signals, stop signs and yield signs.",
+      "sourceUrl": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers",
+      "sourceTitle": "Ontario.ca: Get a G driver's licence: new drivers"
+    },
+    {
+      "id": "g2-road-test-length",
+      "topic": "Road tests",
+      "statement": "The G2 road test usually takes about 20 minutes and is often called the city test. The G road test usually takes about 30 minutes and includes a highway portion.",
+      "sourceUrl": "https://drivetest.ca/tests/road-tests-cars/",
+      "sourceTitle": "DriveTest: Road tests for cars (G2 and G)"
+    },
+    {
+      "id": "g-road-test-content",
+      "topic": "Road tests",
+      "statement": "The G road test (the G2 exit test) checks advanced skills: expressway merging, keeping speed and space, signalling, turns, curves, lane changes, intersections and business areas. At full-time DriveTest centres the G test no longer includes parallel parking, roadside stops, three-point turns or residential driving, because those are covered on the G2 test; part-time Travel Point locations still use the standard G test.",
+      "sourceUrl": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers",
+      "sourceTitle": "Ontario.ca: Get a G driver's licence: new drivers"
+    },
+    {
+      "id": "g-test-highway-declaration",
+      "topic": "Road tests",
+      "statement": "Before the G test you must declare your recent highway driving. DriveTest asks for at least five trips in the last three months on roads posted at 80 km/h or more or on 400-series highways. Without it your appointment is cancelled and you lose half the road test fee.",
+      "sourceUrl": "https://drivetest.ca/tests/road-tests-cars/",
+      "sourceTitle": "DriveTest: Road tests for cars (G2 and G)"
+    },
+    {
+      "id": "l2-observation",
+      "topic": "Road tests",
+      "statement": "The handbook's Level Two road test chapter scores each manoeuvre on observation, signalling, speed and space. On freeways you are expected to check mirrors every five to 10 seconds and match traffic speed when merging.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/level-two-road-test",
+      "sourceTitle": "Official MTO Driver's Handbook: Level Two road test"
+    },
+    {
+      "id": "l2-parallel-park",
+      "topic": "Road tests",
+      "statement": "When parallel parking on a road test, stay at least 60 centimetres from the parked vehicle as you pull alongside, park within the markings and do not touch the curb or other vehicles.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/level-two-road-test",
+      "sourceTitle": "Official MTO Driver's Handbook: Level Two road test"
+    },
+    {
+      "id": "road-test-what-to-bring",
+      "topic": "Road tests",
+      "statement": "Bring a vehicle in good working order with enough fuel, your current licence, glasses or contacts if needed, and your printed booking confirmation. Arrive at least 30 minutes early. G1 drivers must arrive with an accompanying driver.",
+      "sourceUrl": "https://drivetest.ca/tests/road-tests-cars/",
+      "sourceTitle": "DriveTest: Road tests for cars (G2 and G)"
+    },
+    {
+      "id": "road-test-no-aids",
+      "topic": "Road tests",
+      "statement": "Only the examiner may ride with you. Pets, instructors, friends and translators are not allowed, and driving aids such as automatic parking, lane monitoring, cruise control and back-up cameras cannot be used. Examiners will not coach you during the test.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+      "sourceTitle": "Official MTO Driver's Handbook: Getting your driver's licence"
+    },
+    {
+      "id": "road-test-retest",
+      "topic": "Road tests",
+      "statement": "If you fail a road test you can retake it while your current licence is valid, generally with at least 10 days between attempts; fees apply each time. Passing results must be applied at a DriveTest centre within 12 months.",
+      "sourceUrl": "https://drivetest.ca/tests/road-tests-cars/",
+      "sourceTitle": "DriveTest: Road tests for cars (G2 and G)"
+    },
+    {
+      "id": "road-test-cancellation",
+      "topic": "Road tests",
+      "statement": "Cancelling or rescheduling with less than 48 hours' notice, or not showing up, forfeits the prepaid road test fee. If the test is declared out of order because of your vehicle, you lose 50% of the fee.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence",
+      "sourceTitle": "Official MTO Driver's Handbook: Getting your driver's licence"
+    },
+    {
+      "id": "demerit-duration",
+      "topic": "Demerit points",
+      "statement": "Demerit points stay on your record for two years from the date of the offence.",
+      "sourceUrl": "https://www.ontario.ca/page/understanding-demerit-points",
+      "sourceTitle": "Ontario.ca: Understanding demerit points"
+    },
+    {
+      "id": "demerit-novice",
+      "topic": "Demerit points",
+      "statement": "Novice drivers (G1, G2, M1, M2) get a warning letter at 2 points and a second warning at 6. At 9 or more points the licence is suspended for 60 days, and the total drops to 4 points afterward.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/keeping-your-drivers-licence",
+      "sourceTitle": "Official MTO Driver's Handbook: Keeping your driver's licence"
+    },
+    {
+      "id": "demerit-full",
+      "topic": "Demerit points",
+      "statement": "Fully licensed drivers get a warning letter at 6 points and a second warning at 9. At 15 or more points the licence is suspended for 30 days, and the total drops to 7 points afterward.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/keeping-your-drivers-licence",
+      "sourceTitle": "Official MTO Driver's Handbook: Keeping your driver's licence"
+    },
+    {
+      "id": "novice-escalating-sanctions",
+      "topic": "Novice sanctions",
+      "statement": "Novice drivers face escalating suspensions for breaking a graduated-licensing condition, an offence worth four or more demerit points, or a court-ordered suspension for such an offence: 30 days for the first occurrence, 90 days for the second, and cancellation of the novice licence for the third, which means starting graduated licensing over.",
+      "sourceUrl": "https://www.ontario.ca/page/understanding-demerit-points",
+      "sourceTitle": "Ontario.ca: Understanding demerit points"
+    },
+    {
+      "id": "novice-sanction-window",
+      "topic": "Novice sanctions",
+      "statement": "Escalating sanctions for novice drivers count occurrences within a five-year period.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/other-ways-lose-your-licence",
+      "sourceTitle": "Official MTO Driver's Handbook: Other ways to lose your licence"
+    },
+    {
+      "id": "default-speed-limits",
+      "topic": "Speed",
+      "statement": "Where no limit is posted, the maximum is 50 km/h in cities, towns and villages and 80 km/h elsewhere.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along",
+      "sourceTitle": "Official MTO Driver's Handbook: Driving along"
+    },
+    {
+      "id": "speeding-demerits",
+      "topic": "Speed",
+      "statement": "Speeding 16 to 29 km/h over the limit costs 3 demerit points, 30 to 49 km/h over costs 4, and 50 km/h or more over costs 6.",
+      "sourceUrl": "https://www.ontario.ca/page/understanding-demerit-points",
+      "sourceTitle": "Ontario.ca: Understanding demerit points"
+    },
+    {
+      "id": "speeding-fines",
+      "topic": "Speed",
+      "statement": "Speeding fines are set per km/h over the limit: $3.00 under 20 km/h over, $4.50 from 20 to 29, $7.00 from 30 to 49, and $9.75 at 50 or more. For example, 40 km/h over is a $280 fine.",
+      "sourceUrl": "https://www.ontario.ca/page/speeding-and-aggressive-driving",
+      "sourceTitle": "Ontario.ca: Speeding and aggressive driving"
+    },
+    {
+      "id": "stunt-thresholds",
+      "topic": "Stunt driving",
+      "statement": "You can be charged with stunt driving for going 40 km/h or more over the limit where the limit is under 80 km/h, 50 km/h or more over any limit, or 150 km/h or faster anywhere.",
+      "sourceUrl": "https://www.ontario.ca/page/speeding-and-aggressive-driving",
+      "sourceTitle": "Ontario.ca: Speeding and aggressive driving"
+    },
+    {
+      "id": "stunt-roadside",
+      "topic": "Stunt driving",
+      "statement": "A stunt driving or street racing charge brings an immediate 30-day licence suspension and a 14-day vehicle impoundment at the roadside, even if the car is not yours.",
+      "sourceUrl": "https://www.ontario.ca/page/speeding-and-aggressive-driving",
+      "sourceTitle": "Ontario.ca: Speeding and aggressive driving"
+    },
+    {
+      "id": "stunt-conviction",
+      "topic": "Stunt driving",
+      "statement": "If convicted of stunt driving you face a $2,000 to $10,000 fine, 6 demerit points, up to six months in jail, a mandatory driver improvement course, and a suspension of 1 to 3 years for a first conviction.",
+      "sourceUrl": "https://www.ontario.ca/page/speeding-and-aggressive-driving",
+      "sourceTitle": "Ontario.ca: Speeding and aggressive driving"
+    },
+    {
+      "id": "distracted-what",
+      "topic": "Distracted driving",
+      "statement": "Holding or using a hand-held phone or entertainment device while driving is illegal, even when stopped in traffic or at a red light. A securely mounted device may be touched once to start or end a call, and a device may be used to call police, fire or ambulance in an emergency.",
+      "sourceUrl": "https://www.ontario.ca/page/distracted-driving",
+      "sourceTitle": "Ontario.ca: Distracted driving"
+    },
+    {
+      "id": "distracted-full-penalties",
+      "topic": "Distracted driving",
+      "statement": "Fully licensed drivers convicted of distracted driving face: first conviction $615 if settled out of court (up to $1,000), 3 demerit points and a 3-day suspension; second, up to $2,000, 6 points and 7 days; third and later, up to $3,000, 6 points and 30 days.",
+      "sourceUrl": "https://www.ontario.ca/page/distracted-driving",
+      "sourceTitle": "Ontario.ca: Distracted driving"
+    },
+    {
+      "id": "distracted-novice-penalties",
+      "topic": "Distracted driving",
+      "statement": "Novice drivers get the same fines but no demerit points: a 30-day suspension for a first conviction, 90 days for a second, and cancellation of their licence with removal from graduated licensing for a third.",
+      "sourceUrl": "https://www.ontario.ca/page/distracted-driving",
+      "sourceTitle": "Ontario.ca: Distracted driving"
+    },
+    {
+      "id": "warn-range",
+      "topic": "Alcohol",
+      "statement": "A fully licensed driver with a blood alcohol level between 0.05 and 0.08 gets a 3-day roadside suspension the first time and 7 days plus a remedial alcohol program the second time.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/other-ways-lose-your-licence",
+      "sourceTitle": "Official MTO Driver's Handbook: Other ways to lose your licence"
+    },
+    {
+      "id": "young-driver-bac-penalty",
+      "topic": "Alcohol",
+      "statement": "A driver 21 or under caught with any alcohol gets a 24-hour roadside suspension and, if convicted, a fine and at least a 30-day suspension.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/other-ways-lose-your-licence",
+      "sourceTitle": "Official MTO Driver's Handbook: Other ways to lose your licence"
+    },
+    {
+      "id": "over-08",
+      "topic": "Alcohol",
+      "statement": "Driving with a blood alcohol level over 0.08 brings an immediate 90-day licence suspension, separate from any criminal charges.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/other-ways-lose-your-licence",
+      "sourceTitle": "Official MTO Driver's Handbook: Other ways to lose your licence"
+    },
+    {
+      "id": "emergency-approaching",
+      "topic": "Emergency vehicles",
+      "statement": "When an emergency vehicle approaches with lights or siren, signal, move to the right clear of any intersection and stop until it passes. On a one-way street you may pull left if you cannot move right.",
+      "sourceUrl": "https://www.ontario.ca/page/driving-near-emergency-vehicles",
+      "sourceTitle": "Ontario.ca: Driving near emergency vehicles"
+    },
+    {
+      "id": "move-over",
+      "topic": "Move over law",
+      "statement": "When passing a stopped emergency vehicle or tow truck with lights flashing, slow down and pass carefully, and on multi-lane roads leave a lane between you and it if you can do so safely.",
+      "sourceUrl": "https://www.ontario.ca/page/driving-near-emergency-vehicles",
+      "sourceTitle": "Ontario.ca: Driving near emergency vehicles"
+    },
+    {
+      "id": "move-over-penalties",
+      "topic": "Move over law",
+      "statement": "Failing to slow down and move over costs $400 to $2,000 and 3 demerit points for a first offence, with a possible suspension of up to two years. Repeat offences within five years cost $1,000 to $4,000 and can bring up to six months in jail.",
+      "sourceUrl": "https://www.ontario.ca/page/driving-near-emergency-vehicles",
+      "sourceTitle": "Ontario.ca: Driving near emergency vehicles"
+    },
+    {
+      "id": "follow-fire-150m",
+      "topic": "Emergency vehicles",
+      "statement": "It is illegal to follow within 150 metres of a fire vehicle or ambulance that is responding to a call.",
+      "sourceUrl": "https://www.ontario.ca/page/driving-near-emergency-vehicles",
+      "sourceTitle": "Ontario.ca: Driving near emergency vehicles"
+    },
+    {
+      "id": "school-bus-stop",
+      "topic": "School buses",
+      "statement": "When a school bus has its red lights flashing or stop arm out, traffic in both directions must stop. From behind, stop at least 20 metres away; wait until the bus moves, the lights stop and the arm folds away.",
+      "sourceUrl": "https://www.ontario.ca/page/school-bus-safety",
+      "sourceTitle": "Ontario.ca: School bus safety"
+    },
+    {
+      "id": "school-bus-median",
+      "topic": "School buses",
+      "statement": "On a road divided by a median, only traffic travelling the same way as the bus must stop; oncoming traffic does not.",
+      "sourceUrl": "https://www.ontario.ca/page/school-bus-safety",
+      "sourceTitle": "Ontario.ca: School bus safety"
+    },
+    {
+      "id": "school-bus-penalties",
+      "topic": "School buses",
+      "statement": "Passing a stopped school bus costs $400 to $2,000 and 6 demerit points for a first offence, and $1,000 to $4,000, 6 points and possible jail of up to six months for later offences. Owners can also be charged when a bus camera records their vehicle.",
+      "sourceUrl": "https://www.ontario.ca/page/school-bus-safety",
+      "sourceTitle": "Ontario.ca: School bus safety"
+    },
+    {
+      "id": "pxo-rule",
+      "topic": "Pedestrian crossovers",
+      "statement": "At a pedestrian crossover or a school crossing with a guard, drivers and cyclists must stop and wait until pedestrians (and the guard) have completely crossed the whole road and are on the sidewalk.",
+      "sourceUrl": "https://www.ontario.ca/page/driving-near-pedestrian-crossovers-and-school-crossings",
+      "sourceTitle": "Ontario.ca: Driving near pedestrian crossovers and school crossings"
+    },
+    {
+      "id": "pxo-no-passing",
+      "topic": "Pedestrian crossovers",
+      "statement": "Do not pass another vehicle within 30 metres of a pedestrian crossover.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping",
+      "sourceTitle": "Official MTO Driver's Handbook: Stopping"
+    },
+    {
+      "id": "pxo-penalty",
+      "topic": "Pedestrian crossovers",
+      "statement": "Failing to yield at a crosswalk, school crossing or pedestrian crossover can bring a fine of up to $1,000 and 4 demerit points.",
+      "sourceUrl": "https://www.ontario.ca/page/driving-near-pedestrian-crossovers-and-school-crossings",
+      "sourceTitle": "Ontario.ca: Driving near pedestrian crossovers and school crossings"
+    },
+    {
+      "id": "community-safety-zone",
+      "topic": "Community safety zones",
+      "statement": "Community safety zones are signed areas, often near schools, where the community has flagged a special risk to pedestrians. Fines for traffic offences there are doubled.",
+      "sourceUrl": "https://www.ontario.ca/page/driving-near-pedestrian-crossovers-and-school-crossings",
+      "sourceTitle": "Ontario.ca: Driving near pedestrian crossovers and school crossings"
+    },
+    {
+      "id": "railway-crossing",
+      "topic": "Railway crossings",
+      "statement": "When a train is coming, stop at least five metres from the nearest rail or gate. A train can need up to two kilometres to stop.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping",
+      "sourceTitle": "Official MTO Driver's Handbook: Stopping"
+    },
+    {
+      "id": "following-distance",
+      "topic": "Safe driving",
+      "statement": "Keep at least a two-second gap behind the vehicle in front, and more in bad weather or behind motorcycles and large trucks.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along",
+      "sourceTitle": "Official MTO Driver's Handbook: Driving along"
+    },
+    {
+      "id": "cyclist-1m",
+      "topic": "Sharing the road",
+      "statement": "When passing a cyclist, leave at least one metre of space where practical; failing to do so can bring a fine and 2 demerit points.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users",
+      "sourceTitle": "Official MTO Driver's Handbook: Sharing the road with other road users"
+    },
+    {
+      "id": "collision-reporting",
+      "topic": "Collisions",
+      "statement": "Report a collision to police if anyone is injured or damage is over $2,000. Under that amount you exchange information with the other owner instead.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-emergencies",
+      "sourceTitle": "Official MTO Driver's Handbook: Dealing with emergencies"
+    },
+    {
+      "id": "child-seats",
+      "topic": "Seatbelts and child seats",
+      "statement": "Drivers are responsible for buckling in every passenger under 16. A booster seat is required for a child under 8 who weighs 18 to 36 kg and is under 145 cm tall; infants under 9 kg ride rear-facing.",
+      "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive",
+      "sourceTitle": "Official MTO Driver's Handbook: Getting ready to drive"
+    }
+  ]
+}

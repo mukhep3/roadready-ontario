@@ -1,0 +1,2738 @@
+[
+  {
+    "centreSlug": "ottawa-walkley",
+    "researchedAt": "2026-12-14",
+    "searchNotes": "Searched web and YouTube-restricted queries for Walkley G2/G routes; 7 candidate videos found, 5 confirmed via YouTube oEmbed (title/channel). YouTube watch pages were rate-limited by the fetch service, so video descriptions/chapters could not be read and video routes are untraced. Two written routes (2018 blog, reported by test-takers) and one first-hand 2019 G test write-up were fetched; blog routes may be out of date.",
+    "routes": [
+      {
+        "id": "ottawa-walkley-g-1",
+        "test": "G",
+        "name": "Airport Parkway, Hunt Club and McCarthy residential loop",
+        "video": null,
+        "traced": true,
+        "routeSource": "Blog post listing turn-by-turn directions said to be reported by test-takers (2018); a 2019 first-hand write-up describes the same Walkley, Airport Parkway, Hunt Club, McCarthy pattern",
+        "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/02/ottawa-walkley-g-road-test-route-1-maps.html",
+        "steps": [
+          {
+            "turn": "start",
+            "street": "Walkley Rd",
+            "at": null,
+            "note": "leave the centre and turn left onto Walkley"
+          },
+          {
+            "turn": "left",
+            "street": "Airport Pkwy",
+            "at": "Walkley Rd",
+            "note": "ramp onto Airport Parkway (Route 79) southbound"
+          },
+          {
+            "turn": "exit",
+            "street": "Hunt Club Rd",
+            "at": null,
+            "note": "exit to Hunt Club westbound"
+          },
+          {
+            "turn": "right",
+            "street": "McCarthy Rd",
+            "at": "Hunt Club Rd"
+          },
+          {
+            "turn": "right",
+            "street": "Plante Dr",
+            "at": "McCarthy Rd"
+          },
+          {
+            "turn": "left",
+            "street": "Waxwing Dr",
+            "at": "Plante Dr",
+            "note": "residential section"
+          },
+          {
+            "turn": "right",
+            "street": "Plante Dr",
+            "at": null
+          },
+          {
+            "turn": "left",
+            "street": "McCarthy Rd",
+            "at": "Plante Dr"
+          },
+          {
+            "turn": "left",
+            "street": "Hunt Club Rd",
+            "at": "McCarthy Rd"
+          },
+          {
+            "turn": "left",
+            "street": "Airport Pkwy",
+            "at": "Hunt Club Rd",
+            "note": "ramp to Airport Parkway northbound toward downtown"
+          },
+          {
+            "turn": "exit",
+            "street": "Walkley Rd",
+            "at": null,
+            "note": "exit toward Walkley and turn right"
+          },
+          {
+            "turn": "end",
+            "street": "Walkley Rd",
+            "at": null,
+            "note": "final unnamed turns back into the centre are not named in the source"
+          }
+        ],
+        "manoeuvres": [
+          "highway merge (Airport Parkway, 80 km/h)",
+          "three-point turn",
+          "parallel park",
+          "emergency stop"
+        ],
+        "trickySpots": [
+          {
+            "where": "Centre exit onto Walkley Rd (left turn)",
+            "why": "A left out of the centre means pulling into the centre median and then merging across Walkley traffic; one test-taker called it the hardest part of the drive.",
+            "source": "https://correresmidestino.com/taking-the-g-road-test-at-walkley-ottawa-step-by-step-guide-test-route-map-and-tips/"
+          },
+          {
+            "where": "Hunt Club Rd exit from Airport Pkwy",
+            "why": "The exit comes up just past the bridge, so get into position early and come to a full stop at the end of the ramp before turning onto Hunt Club.",
+            "source": "https://correresmidestino.com/taking-the-g-road-test-at-walkley-ottawa-step-by-step-guide-test-route-map-and-tips/"
+          }
+        ]
+      },
+      {
+        "id": "ottawa-walkley-g-2",
+        "test": "G",
+        "name": "Heatherington, Albion and Bank St loop with Airport Parkway return",
+        "video": null,
+        "traced": true,
+        "routeSource": "Blog post listing turn-by-turn directions said to be reported by test-takers (2018)",
+        "routeSourceUrl": "https://drivingroutemapplanner.blogspot.com/2018/02/ottawa-walkley-g-road-test-route-2-maps.html",
+        "steps": [
+          {
+            "turn": "start",
+            "street": "Walkley Rd",
+            "at": null,
+            "note": "turn right out of the centre onto Walkley eastbound"
+          },
+          {
+            "turn": "right",
+            "street": "Heatherington Rd",
+            "at": "Walkley Rd"
+          },
+          {
+            "turn": "left",
+            "street": "Albion Rd N",
+            "at": "Heatherington Rd"
+          },
+          {
+            "turn": "right",
+            "street": "Kitchener Ave",
+            "at": "Albion Rd N"
+          },
+          {
+            "turn": "right",
+            "street": "Banff Ave",
+            "at": "Kitchener Ave"
+          },
+          {
+            "turn": "left",
+            "street": "St Paul Ave",
+            "at": "Banff Ave"
+          },
+          {
+            "turn": "left",
+            "street": "Bank St",
+            "at": "St Paul Ave"
+          },
+          {
+            "turn": "right",
+            "street": "Hunt Club Rd",
+            "at": "Bank St"
+          },
+          {
+            "turn": "right",
+            "street": "Airport Pkwy",
+            "at": "Hunt Club Rd",
+            "note": "ramp to Airport Parkway northbound"
+          },
+          {
+            "turn": "exit",
+            "street": "Walkley Rd",
+            "at": null,
+            "note": "exit toward Walkley"
+          },
+          {
+            "turn": "right",
+            "street": "Walkley Rd",
+            "at": null
+          },
+          {
+            "turn": "end",
+            "street": "Walkley Rd",
+            "at": null,
+            "note": "return to the centre"
+          }
+        ],
+        "manoeuvres": [
+          "highway merge (Airport Parkway)"
+        ],
+        "trickySpots": []
+      },
+      {
+        "id": "ottawa-walkley-g2-1",
+        "test": "G2",
+        "name": "Walkley G2 route 1 (Orya Driving Academy video)",
+        "video": {
+          "youtubeId": "FuJ8J-7bKdU",
+          "url": "https://www.youtube.com/watch?v=FuJ8J-7bKdU",
+          "title": "Ottawa Walkley G2 Test Route #1",
+          "channel": "Orya Driving Academy",
+          "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "ottawa-walkley-g2-2",
+        "test": "G2",
+        "name": "Walkley G2 route 1 guide (City Explorer video)",
+        "video": {
+          "youtubeId": "sHE72JmAGOA",
+          "url": "https://www.youtube.com/watch?v=sHE72JmAGOA",
+          "title": "Ottawa G2 Driving Test Tips: Complete Walkley Route 1 Guide Demo For First-Time Pass | City Explorer",
+          "channel": "City Explorer",
+          "channelUrl": "https://www.youtube.com/@city_explorer",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "ottawa-walkley-g-3",
+        "test": "G",
+        "name": "Walkley G route 2 (Orya Driving Academy video)",
+        "video": {
+          "youtubeId": "VQargyRfxpE",
+          "url": "https://www.youtube.com/watch?v=VQargyRfxpE",
+          "title": "Ottawa Walkley G Test Route #2",
+          "channel": "Orya Driving Academy",
+          "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "ottawa-walkley-g-4",
+        "test": "G",
+        "name": "Walkley G dashcam walkthrough",
+        "video": {
+          "youtubeId": "9mhzt72BrZs",
+          "url": "https://www.youtube.com/watch?v=9mhzt72BrZs",
+          "title": "G Drivers License Road Test - Route Walkley Road (Ottawa, Ontario) - dashcam walkthrough",
+          "channel": "Bruno Monteiro",
+          "channelUrl": "https://www.youtube.com/@brunomrlima",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      }
+    ],
+    "examinerFocus": [
+      {
+        "point": "A 2019 test-taker reported the examiner watching closely for visible head turns for mirror and blind-spot checks at every intersection and lane change.",
+        "source": "https://correresmidestino.com/taking-the-g-road-test-at-walkley-ottawa-step-by-step-guide-test-route-map-and-tips/"
+      },
+      {
+        "point": "The same account describes being asked to change lanes often on Walkley and Hunt Club, and holding close to the 50 km/h limit on Walkley.",
+        "source": "https://correresmidestino.com/taking-the-g-road-test-at-walkley-ottawa-step-by-step-guide-test-route-map-and-tips/"
+      },
+      {
+        "point": "Parallel parking and the three-point turn were done in a fenced area behind the centre, with a concrete block standing in for the parked car.",
+        "source": "https://correresmidestino.com/taking-the-g-road-test-at-walkley-ottawa-step-by-step-guide-test-route-map-and-tips/"
+      },
+      {
+        "point": "An emergency stop was requested in the quiet residential section off Hunt Club.",
+        "source": "https://correresmidestino.com/taking-the-g-road-test-at-walkley-ottawa-step-by-step-guide-test-route-map-and-tips/"
+      }
+    ],
+    "otherSources": [
+      {
+        "title": "Ottawa Walkley G2 (G1 exit) test route map (2018 reader-submitted map image, no written steps)",
+        "url": "https://canadiancarinsurance.blogspot.com/2018/07/ottawa-walkley-g2-practice.html"
+      },
+      {
+        "title": "Orya Driving Academy playlist: Ottawa Walkley Drive Test Videos (G2 lessons)",
+        "url": "https://www.youtube.com/playlist?list=PLn_y-lUa0VrrMWZqZAku7Odo4DfH_U4XP"
+      },
+      {
+        "title": "YouTube: G2 (G1 exit) road test Ontario, Ottawa Walkley (Alex P, verified via oEmbed)",
+        "url": "https://www.youtube.com/watch?v=hnZPGogyywY"
+      }
+    ]
+  },
+  {
+    "centreSlug": "ottawa-canotek",
+    "researchedAt": "2026-12-14",
+    "searchNotes": "Web and YouTube-restricted searches for Canotek G2/G routes; 10 candidate videos seen, 6 confirmed via oEmbed. YouTube watch pages were rate-limited, so descriptions were not readable and video routes are untraced. Three written routes from 2018 route-map blog posts (reported by test-takers) were fetched; treat as possibly outdated. A 2024 'Canotek G Test Route' page on the same blog was rejected as unreliable (describes a commercial route with implausible geography). No first-hand forum account found.",
+    "routes": [
+      {
+        "id": "ottawa-canotek-g2-1",
+        "test": "G2",
+        "name": "Ogilvie, Appleford and Elmridge residential loop",
+        "video": null,
+        "traced": true,
+        "routeSource": "Blog post with turn-by-turn directions said to be reported by test-takers (2018)",
+        "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/03/canotek-g2-road-test-route-maps.html",
+        "steps": [
+          {
+            "turn": "start",
+            "street": "Canotek Rd",
+            "at": null,
+            "note": "head west"
+          },
+          {
+            "turn": "left",
+            "street": "Shefford Rd",
+            "at": "Canotek Rd"
+          },
+          {
+            "turn": "right",
+            "street": "Montreal Rd",
+            "at": "Shefford Rd"
+          },
+          {
+            "turn": "left",
+            "street": "Ogilvie Rd",
+            "at": "Montreal Rd"
+          },
+          {
+            "turn": "right",
+            "street": "Appleford St",
+            "at": "Ogilvie Rd"
+          },
+          {
+            "turn": "right",
+            "street": "Elmridge Dr",
+            "at": "Appleford St"
+          },
+          {
+            "turn": "right",
+            "street": "Appleford St",
+            "at": "Elmridge Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Crownhill St",
+            "at": "Appleford St"
+          },
+          {
+            "turn": "straight",
+            "street": "Séguin St",
+            "at": null,
+            "note": "Crownhill becomes Séguin"
+          },
+          {
+            "turn": "left",
+            "street": "Blair Rd",
+            "at": "Séguin St"
+          },
+          {
+            "turn": "left",
+            "street": "Ogilvie Rd",
+            "at": "Blair Rd"
+          },
+          {
+            "turn": "right",
+            "street": "Montreal Rd",
+            "at": "Ogilvie Rd"
+          },
+          {
+            "turn": "left",
+            "street": "Shefford Rd",
+            "at": "Montreal Rd"
+          },
+          {
+            "turn": "right",
+            "street": "Canotek Rd",
+            "at": "Shefford Rd"
+          },
+          {
+            "turn": "end",
+            "street": "Canotek Rd",
+            "at": null,
+            "note": "back at the centre"
+          }
+        ],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "ottawa-canotek-g-1",
+        "test": "G",
+        "name": "Hwy 174 to Jeanne d'Arc and Orléans Blvd loop",
+        "video": null,
+        "traced": true,
+        "routeSource": "Blog post with turn-by-turn directions said to be reported by test-takers (2018)",
+        "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/02/canotek-g-road-test-route-maps.html",
+        "steps": [
+          {
+            "turn": "start",
+            "street": "Canotek Rd",
+            "at": null,
+            "note": "head west"
+          },
+          {
+            "turn": "left",
+            "street": "Shefford Rd",
+            "at": "Canotek Rd"
+          },
+          {
+            "turn": "left",
+            "street": "Montreal Rd",
+            "at": "Shefford Rd",
+            "note": "use the left two lanes"
+          },
+          {
+            "turn": "right",
+            "street": "Hwy 174",
+            "at": "Montreal Rd",
+            "note": "ramp to 174 East toward Rockland"
+          },
+          {
+            "turn": "merge",
+            "street": "Hwy 174",
+            "at": null,
+            "note": "eastbound"
+          },
+          {
+            "turn": "exit",
+            "street": "Jeanne d'Arc Blvd",
+            "at": null,
+            "note": "right lane for the Jeanne d'Arc exit"
+          },
+          {
+            "turn": "straight",
+            "street": "Jeanne d'Arc Blvd",
+            "at": "roundabout",
+            "note": "second exit at the roundabout"
+          },
+          {
+            "turn": "left",
+            "street": "Orléans Blvd",
+            "at": "Jeanne d'Arc Blvd"
+          },
+          {
+            "turn": "left",
+            "street": "Jeanne d'Arc Blvd",
+            "at": "Orléans Blvd"
+          },
+          {
+            "turn": "merge",
+            "street": "Hwy 174",
+            "at": null,
+            "note": "ramp to 174 West toward Ottawa"
+          },
+          {
+            "turn": "exit",
+            "street": "Montreal Rd",
+            "at": null
+          },
+          {
+            "turn": "right",
+            "street": "Shefford Rd",
+            "at": "Montreal Rd"
+          },
+          {
+            "turn": "right",
+            "street": "Canotek Rd",
+            "at": "Shefford Rd"
+          },
+          {
+            "turn": "end",
+            "street": "Canotek Rd",
+            "at": null
+          }
+        ],
+        "manoeuvres": [
+          "highway merge (Hwy 174)",
+          "roundabout"
+        ],
+        "trickySpots": [
+          {
+            "where": "Jeanne d'Arc Blvd roundabout",
+            "why": "The written route sends you through a roundabout right after leaving the 174, so slow down early, yield to circulating traffic and signal your exit.",
+            "source": "https://canadiancarinsurance.blogspot.com/2018/02/canotek-g-road-test-route-maps.html"
+          }
+        ]
+      },
+      {
+        "id": "ottawa-canotek-g-2",
+        "test": "G",
+        "name": "Ogilvie and Blair to Hwy 174, back via Montreal Rd",
+        "video": null,
+        "traced": true,
+        "routeSource": "Blog post with turn-by-turn directions said to be reported by test-takers (2018)",
+        "routeSourceUrl": "https://drivingroutemapplanner.blogspot.com/2018/03/ottawa-canotek-g-road-test-route-maps.html",
+        "steps": [
+          {
+            "turn": "start",
+            "street": "Canotek Rd",
+            "at": null,
+            "note": "head west"
+          },
+          {
+            "turn": "left",
+            "street": "Shefford Rd",
+            "at": "Canotek Rd"
+          },
+          {
+            "turn": "right",
+            "street": "Montreal Rd",
+            "at": "Shefford Rd"
+          },
+          {
+            "turn": "left",
+            "street": "Ogilvie Rd",
+            "at": "Montreal Rd"
+          },
+          {
+            "turn": "right",
+            "street": "Appleford St",
+            "at": "Ogilvie Rd"
+          },
+          {
+            "turn": "right",
+            "street": "Elmridge Dr",
+            "at": "Appleford St"
+          },
+          {
+            "turn": "right",
+            "street": "Appleford St",
+            "at": "Elmridge Dr"
+          },
+          {
+            "turn": "left",
+            "street": "Blair Rd",
+            "at": null,
+            "note": "use the left lane"
+          },
+          {
+            "turn": "left",
+            "street": "Hwy 174",
+            "at": "Blair Rd",
+            "note": "ramp to 174 East toward Rockland"
+          },
+          {
+            "turn": "merge",
+            "street": "Hwy 174",
+            "at": null,
+            "note": "eastbound"
+          },
+          {
+            "turn": "exit",
+            "street": "Montreal Rd",
+            "at": null
+          },
+          {
+            "turn": "left",
+            "street": "St Joseph Blvd",
+            "at": null,
+            "note": "from the left two lanes; continues as Ottawa Rd 34"
+          },
+          {
+            "turn": "right",
+            "street": "Shefford Rd",
+            "at": null
+          },
+          {
+            "turn": "right",
+            "street": "Canotek Rd",
+            "at": "Shefford Rd"
+          },
+          {
+            "turn": "end",
+            "street": "Canotek Rd",
+            "at": null
+          }
+        ],
+        "manoeuvres": [
+          "highway merge (Hwy 174)"
+        ],
+        "trickySpots": []
+      },
+      {
+        "id": "ottawa-canotek-g2-2",
+        "test": "G2",
+        "name": "Canotek G2 route 1 (Orya Driving Academy video)",
+        "video": {
+          "youtubeId": "NFm5mD7TpiY",
+          "url": "https://www.youtube.com/watch?v=NFm5mD7TpiY",
+          "title": "Ottawa Canotek G2 Road Test Route #1|| Pass your road test with confidence.",
+          "channel": "Orya Driving Academy",
+          "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "ottawa-canotek-g2-3",
+        "test": "G2",
+        "name": "Canotek G2 route 2 (Orya Driving Academy video)",
+        "video": {
+          "youtubeId": "siDjEDKYXAQ",
+          "url": "https://www.youtube.com/watch?v=siDjEDKYXAQ",
+          "title": "Ottawa Canotek G2 Road Test Route #2||Pass your road test with confidence.",
+          "channel": "Orya Driving Academy",
+          "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "ottawa-canotek-g2-4",
+        "test": "G2",
+        "name": "Canotek G2 route 1 guide (City Explorer video)",
+        "video": {
+          "youtubeId": "LPJ4YueX1JY",
+          "url": "https://www.youtube.com/watch?v=LPJ4YueX1JY",
+          "title": "Ottawa Canotek G2 Driving Test Tips: Complete Route 1 Guide Demo For First-Time Pass | City Explorer",
+          "channel": "City Explorer",
+          "channelUrl": "https://www.youtube.com/@city_explorer",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "ottawa-canotek-g-3",
+        "test": "G",
+        "name": "Canotek G route 1 (Orya Driving Academy video)",
+        "video": {
+          "youtubeId": "J-T5_wsrVW8",
+          "url": "https://www.youtube.com/watch?v=J-T5_wsrVW8",
+          "title": "Ottawa Canotek G Road Test Route #1|| Pass your road test on the first attempt.",
+          "channel": "Orya Driving Academy",
+          "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "ottawa-canotek-g-4",
+        "test": "G",
+        "name": "Canotek G route 2 (Orya Driving Academy video)",
+        "video": {
+          "youtubeId": "88gepcAnBW0",
+          "url": "https://www.youtube.com/watch?v=88gepcAnBW0",
+          "title": "Ottawa Canotek G Road Test Route #2|| Guaranteed Pass.",
+          "channel": "Orya Driving Academy",
+          "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      }
+    ],
+    "examinerFocus": [
+      {
+        "point": "Every reported G route from Canotek uses Highway 174, so expect a highway merge and exit and practise lane choice on the ramps.",
+        "source": "https://canadiancarinsurance.blogspot.com/2018/02/canotek-g-road-test-route-maps.html"
+      },
+      {
+        "point": "Reported G2 routes stay on local roads around Ogilvie Rd and Blair Rd with a residential loop, which is where turns, stops and lane position tend to be checked.",
+        "source": "https://canadiancarinsurance.blogspot.com/2018/03/canotek-g2-road-test-route-maps.html"
+      }
+    ],
+    "otherSources": [
+      {
+        "title": "Orya Driving Academy playlist: Ottawa Canotek Drive Test Videos",
+        "url": "https://www.youtube.com/playlist?list=PLn_y-lUa0Vrpy6WbGCg-GlmLpF09007Yc"
+      },
+      {
+        "title": "YouTube: Ottawa Canotek G2 Road Test Route #3 (Orya Driving Academy, verified via oEmbed)",
+        "url": "https://www.youtube.com/watch?v=xC-3qKamQq8"
+      }
+    ]
+  },
+  {
+    "centreSlug": "kingston",
+    "researchedAt": "2026-12-14",
+    "searchNotes": "Web and YouTube-restricted searches for Kingston G2/G routes; 9 Kingston videos seen, 6 confirmed via oEmbed. Watch pages were rate-limited so no descriptions/chapters could be read; video routes untraced. Two written routes from 2018 route-map blogs fetched (G2 loop via Centennial/Edgar/Davis; G route via Waterloo/Uxbridge and Hwy 401). The 2018 G route lists parallel parking, three-point turn and emergency stop, which the modified G test (2022 onward) no longer includes. No first-hand forum account found.",
+    "routes": [
+      {
+        "id": "kingston-g2-1",
+        "test": "G2",
+        "name": "Taylor Kidd, Centennial, Edgar and Davis loop",
+        "video": null,
+        "traced": true,
+        "routeSource": "Blog post with turn-by-turn directions said to be reported by test-takers (2018 post, page labelled 2020)",
+        "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/11/kingston-g2-practice-route.html",
+        "steps": [
+          {
+            "turn": "start",
+            "street": "Select Dr",
+            "at": null,
+            "note": "leave the centre lot onto Select Dr"
+          },
+          {
+            "turn": "straight",
+            "street": "Futures Gate",
+            "at": "Select Dr",
+            "note": "head north toward Princess St"
+          },
+          {
+            "turn": "right",
+            "street": "Princess St",
+            "at": "Futures Gate"
+          },
+          {
+            "turn": "straight",
+            "street": "Taylor Kidd Blvd",
+            "at": null,
+            "note": "source shows the route continuing west on Taylor Kidd Blvd"
+          },
+          {
+            "turn": "right",
+            "street": "Centennial Dr",
+            "at": "Taylor Kidd Blvd"
+          },
+          {
+            "turn": "right",
+            "street": "Edgar St",
+            "at": "Centennial Dr"
+          },
+          {
+            "turn": "straight",
+            "street": "Davis Dr",
+            "at": null,
+            "note": "Edgar St continues as Davis Dr"
+          },
+          {
+            "turn": "left",
+            "street": "Centennial Dr",
+            "at": "Davis Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Princess St",
+            "at": "Centennial Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Futures Gate",
+            "at": "Princess St"
+          },
+          {
+            "turn": "right",
+            "street": "Select Dr",
+            "at": "Futures Gate"
+          },
+          {
+            "turn": "end",
+            "street": "Select Dr",
+            "at": null,
+            "note": "back at the centre"
+          }
+        ],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "kingston-g-1",
+        "test": "G",
+        "name": "Waterloo Dr and Uxbridge Cres, then Hwy 401 between Sydenham Rd and Gardiners Rd",
+        "video": null,
+        "traced": true,
+        "routeSource": "Blog post with step-by-step directions (2018)",
+        "routeSourceUrl": "https://drivingroutemapplanner.blogspot.com/2018/01/kingston-g-road-test-route-maps.html",
+        "steps": [
+          {
+            "turn": "right",
+            "street": "Select Dr",
+            "at": null,
+            "note": "turn right out of the centre"
+          },
+          {
+            "turn": "left",
+            "street": "Centennial Dr",
+            "at": "Select Dr"
+          },
+          {
+            "turn": "left",
+            "street": "Waterloo Dr",
+            "at": "Centennial Dr"
+          },
+          {
+            "turn": "left",
+            "street": "Uxbridge Cres",
+            "at": "Waterloo Dr",
+            "note": "manoeuvres were done on this crescent in 2018"
+          },
+          {
+            "turn": "right",
+            "street": "Waterloo Dr",
+            "at": "Uxbridge Cres"
+          },
+          {
+            "turn": "right",
+            "street": "Centennial Dr",
+            "at": "Waterloo Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Princess St",
+            "at": "Centennial Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Sydenham Rd",
+            "at": "Princess St"
+          },
+          {
+            "turn": "merge",
+            "street": "Hwy 401",
+            "at": null,
+            "note": "enter westbound from the Sydenham Rd area"
+          },
+          {
+            "turn": "exit",
+            "street": "Gardiners Rd",
+            "at": null,
+            "note": "exit 611"
+          },
+          {
+            "turn": "merge",
+            "street": "Hwy 401",
+            "at": "Gardiners Rd",
+            "note": "re-enter eastbound"
+          },
+          {
+            "turn": "exit",
+            "street": "Sydenham Rd",
+            "at": null
+          },
+          {
+            "turn": "right",
+            "street": "Princess St",
+            "at": "Sydenham Rd"
+          },
+          {
+            "turn": "right",
+            "street": "Futures Gate",
+            "at": "Princess St"
+          },
+          {
+            "turn": "right",
+            "street": "Select Dr",
+            "at": "Futures Gate"
+          },
+          {
+            "turn": "end",
+            "street": "Select Dr",
+            "at": null,
+            "note": "centre on the left"
+          }
+        ],
+        "manoeuvres": [
+          "highway merge (401)",
+          "parallel park",
+          "three-point turn",
+          "emergency stop"
+        ],
+        "trickySpots": [
+          {
+            "where": "Uxbridge Cres",
+            "why": "The 2018 write-up places the slow-speed manoeuvres on this residential crescent; under today's modified G test those are normally skipped, but it is still a likely stretch for stops and mirror checks.",
+            "source": "https://drivingroutemapplanner.blogspot.com/2018/01/kingston-g-road-test-route-maps.html"
+          }
+        ]
+      },
+      {
+        "id": "kingston-g2-2",
+        "test": "G2",
+        "name": "Kingston G2 route 1 (Drive With Inder video)",
+        "video": {
+          "youtubeId": "uMXJmH_RAqU",
+          "url": "https://www.youtube.com/watch?v=uMXJmH_RAqU",
+          "title": "G2 Test Route #1 in Kingston, ON – Full Road Test Guide",
+          "channel": "Drive With Inder",
+          "channelUrl": "https://www.youtube.com/@DrivewithInder1313",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "kingston-g2-3",
+        "test": "G2",
+        "name": "Kingston G2 route 2 (Drive With Inder video)",
+        "video": {
+          "youtubeId": "QxEcWP83erA",
+          "url": "https://www.youtube.com/watch?v=QxEcWP83erA",
+          "title": "G2 Test Route No#2 Kingston,ON#drivingtestpreparation #drivingtest #kingston",
+          "channel": "Drive With Inder",
+          "channelUrl": "https://www.youtube.com/@DrivewithInder1313",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "kingston-g2-4",
+        "test": "G2",
+        "name": "Kingston G2 route 3 (local driving instructor video)",
+        "video": {
+          "youtubeId": "vInSJ-rWF08",
+          "url": "https://www.youtube.com/watch?v=vInSJ-rWF08",
+          "title": "G2 Road Test Kingston, Ontario || Full Route Number 3.",
+          "channel": "Learn Driving in Kingston Ontario",
+          "channelUrl": "https://www.youtube.com/@DrivinginKingstonOntario",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "kingston-g-2",
+        "test": "G",
+        "name": "Kingston G route 2026 with 401 (Drive With Inder video)",
+        "video": {
+          "youtubeId": "d7rp3jGUhxE",
+          "url": "https://www.youtube.com/watch?v=d7rp3jGUhxE",
+          "title": "NEW Kingston G Test Route 2026 🚗 | 401 Speed Limit Now 110 KM/H! | Ontario G Test",
+          "channel": "Drive With Inder",
+          "channelUrl": "https://www.youtube.com/@DrivewithInder1313",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; title says the route uses the 401, street sequence not readable",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [
+          "highway merge (401)"
+        ],
+        "trickySpots": []
+      },
+      {
+        "id": "kingston-g-3",
+        "test": "G",
+        "name": "Kingston G route 2 (Orya Driving Academy video)",
+        "video": {
+          "youtubeId": "kH9_eq3lwkQ",
+          "url": "https://www.youtube.com/watch?v=kH9_eq3lwkQ",
+          "title": "Kingston G Road Test Route #2 || Pass Your Road Test on the first attempt.",
+          "channel": "Orya Driving Academy",
+          "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      }
+    ],
+    "examinerFocus": [
+      {
+        "point": "Kingston G tests have been reported to include a stretch of Highway 401; a 2026 video title notes the posted limit on that section is now 110 km/h, so know the current limit and keep to it.",
+        "source": "https://www.youtube.com/watch?v=d7rp3jGUhxE"
+      },
+      {
+        "point": "Since 2022 Ontario's modified G test drops parallel parking, three-point turns and emergency stops; those manoeuvres remain part of the G2 test.",
+        "source": "https://toronto.ctvnews.ca/ontario-s-modified-g-road-test-to-remain-in-place-indefinitely-1.5969933"
+      }
+    ],
+    "otherSources": [
+      {
+        "title": "YouTube: Kingston Full G (aka G2 exit road test) - All you need to know (City Explorer, verified via oEmbed)",
+        "url": "https://www.youtube.com/watch?v=Q9JJVj0g9dQ"
+      }
+    ]
+  },
+  {
+    "centreSlug": "peterborough",
+    "researchedAt": "2026-12-14",
+    "searchNotes": "Web and YouTube-restricted searches; 10 Peterborough videos seen, 6 confirmed via oEmbed. Watch pages were rate-limited (two tries each) so no descriptions, including the video titled 'With streets names', could be read. Two written 2018 routes found, but both start from Erskine Ave, not the current 724 Lansdowne St W address; videos titled 'New Location' suggest the centre moved, so those traced routes are flagged as probably outdated.",
+    "routes": [
+      {
+        "id": "peterborough-g2-1",
+        "test": "G2",
+        "name": "2018 route: Crawford, Sir Sandford Fleming, Spillsbury and Creekwood (old start point)",
+        "video": null,
+        "traced": true,
+        "routeSource": "Blog post with turn-by-turn directions said to be reported by test-takers (2018). Start and finish are on Erskine Ave as written in 2018; the centre is now listed at 724 Lansdowne St W and recent videos are titled 'New Location', so this route likely predates the move. The middle section may still be useful practice.",
+        "routeSourceUrl": "https://drivingroutemapplanner.blogspot.com/2018/03/peterborough-g2-road-test-route-maps.html",
+        "steps": [
+          {
+            "turn": "start",
+            "street": "Erskine Ave",
+            "at": null,
+            "note": "old start point"
+          },
+          {
+            "turn": "right",
+            "street": "Crawford Dr",
+            "at": "Erskine Ave"
+          },
+          {
+            "turn": "left",
+            "street": "The Parkway",
+            "at": "Crawford Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Sir Sandford Fleming Dr",
+            "at": "The Parkway"
+          },
+          {
+            "turn": "right",
+            "street": "Spillsbury Dr",
+            "at": "Sir Sandford Fleming Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Creekwood Dr",
+            "at": "Spillsbury Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Spillsbury Dr",
+            "at": "Creekwood Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Lansdowne St W",
+            "at": "Spillsbury Dr"
+          },
+          {
+            "turn": "right",
+            "street": "The Parkway",
+            "at": "Lansdowne St W"
+          },
+          {
+            "turn": "left",
+            "street": "The Queensway",
+            "at": "The Parkway"
+          },
+          {
+            "turn": "straight",
+            "street": "Erskine Ave",
+            "at": null
+          },
+          {
+            "turn": "end",
+            "street": "Erskine Ave",
+            "at": null
+          }
+        ],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "peterborough-g-1",
+        "test": "G",
+        "name": "2018 route: Hwy 115 to Airport Rd and back (old start point)",
+        "video": null,
+        "traced": true,
+        "routeSource": "Blog post with turn-by-turn directions said to be reported by test-takers (2018). Start and finish are on Erskine Ave as written in 2018; the centre is now listed at 724 Lansdowne St W and recent videos are titled 'New Location', so this route likely predates the move. The middle section may still be useful practice.",
+        "routeSourceUrl": "https://drivingroutemapplanner.blogspot.com/2018/03/peterborough-g-road-test-route-maps.html",
+        "steps": [
+          {
+            "turn": "start",
+            "street": "Erskine Ave",
+            "at": null,
+            "note": "old start point"
+          },
+          {
+            "turn": "right",
+            "street": "Crawford Dr",
+            "at": "Erskine Ave"
+          },
+          {
+            "turn": "left",
+            "street": "The Parkway",
+            "at": "Crawford Dr"
+          },
+          {
+            "turn": "merge",
+            "street": "Hwy 115",
+            "at": null,
+            "note": "left-side ramp to 115 South / 7 West toward Toronto"
+          },
+          {
+            "turn": "exit",
+            "street": "Airport Rd",
+            "at": null,
+            "note": "County Rd 11 exit"
+          },
+          {
+            "turn": "left",
+            "street": "Airport Rd",
+            "at": null
+          },
+          {
+            "turn": "merge",
+            "street": "Hwy 115",
+            "at": null,
+            "note": "ramp to 115 North toward Peterborough"
+          },
+          {
+            "turn": "exit",
+            "street": "The Parkway",
+            "at": null,
+            "note": "The Parkway / Sir Sandford Fleming Dr exit"
+          },
+          {
+            "turn": "left",
+            "street": "Sir Sandford Fleming Dr",
+            "at": null
+          },
+          {
+            "turn": "right",
+            "street": "Spillsbury Dr",
+            "at": "Sir Sandford Fleming Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Creekwood Dr",
+            "at": "Spillsbury Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Spillsbury Dr",
+            "at": "Creekwood Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Lansdowne St W",
+            "at": "Spillsbury Dr"
+          },
+          {
+            "turn": "right",
+            "street": "The Parkway",
+            "at": "Lansdowne St W"
+          },
+          {
+            "turn": "left",
+            "street": "The Queensway",
+            "at": "The Parkway"
+          },
+          {
+            "turn": "straight",
+            "street": "Erskine Ave",
+            "at": null
+          },
+          {
+            "turn": "end",
+            "street": "Erskine Ave",
+            "at": null
+          }
+        ],
+        "manoeuvres": [
+          "highway merge (115)"
+        ],
+        "trickySpots": [
+          {
+            "where": "The Parkway ramp to Hwy 115 South",
+            "why": "The 2018 directions describe this on-ramp as leaving from the left side, which is easy to miss if you are set up in the right lane.",
+            "source": "https://drivingroutemapplanner.blogspot.com/2018/03/peterborough-g-road-test-route-maps.html"
+          }
+        ]
+      },
+      {
+        "id": "peterborough-g2-2",
+        "test": "G2",
+        "name": "Peterborough G2 route 1, new location (Orya Driving Academy video)",
+        "video": {
+          "youtubeId": "7b0mKKr7BSc",
+          "url": "https://www.youtube.com/watch?v=7b0mKKr7BSc",
+          "title": "Peterborough G2 Test Route #1 || New Location",
+          "channel": "Orya Driving Academy",
+          "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "peterborough-g2-3",
+        "test": "G2",
+        "name": "Peterborough G2 route, September 2025 (Next Step Driving video)",
+        "video": {
+          "youtubeId": "WyABBCiJmEk",
+          "url": "https://www.youtube.com/watch?v=WyABBCiJmEk",
+          "title": "Peterborough G2 test route new 4K September 2025",
+          "channel": "Next Step Driving",
+          "channelUrl": "https://www.youtube.com/@NextStepDriving",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "peterborough-g2-4",
+        "test": "G2",
+        "name": "Peterborough G2 route with street names on screen (Desi Canadian Vlogger video)",
+        "video": {
+          "youtubeId": "0mdehm0wpQU",
+          "url": "https://www.youtube.com/watch?v=0mdehm0wpQU",
+          "title": "Peterborough G2 Test Route With streets names |desi canadian vlogger",
+          "channel": "Desi Canadian Vlogger",
+          "channelUrl": "https://www.youtube.com/@desicanadianvlogger8431",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; title says street names are shown but the description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "peterborough-g-2",
+        "test": "G",
+        "name": "Peterborough G route 2 (Orya Driving Academy video)",
+        "video": {
+          "youtubeId": "zdw1gO0SYGE",
+          "url": "https://www.youtube.com/watch?v=zdw1gO0SYGE",
+          "title": "Peterborough G Road Test Route #2 || Pass Your Road Test on the first attempt.",
+          "channel": "Orya Driving Academy",
+          "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      }
+    ],
+    "examinerFocus": [
+      {
+        "point": "Reported Peterborough G routes have used Highway 115 for the highway portion, so practise merging and exiting on the 115 near The Parkway.",
+        "source": "https://drivingroutemapplanner.blogspot.com/2018/03/peterborough-g-road-test-route-maps.html"
+      },
+      {
+        "point": "Since 2022 Ontario's modified G test drops parallel parking, three-point turns and emergency stops; G2 candidates should still expect them.",
+        "source": "https://toronto.ctvnews.ca/ontario-s-modified-g-road-test-to-remain-in-place-indefinitely-1.5969933"
+      }
+    ],
+    "otherSources": [
+      {
+        "title": "YouTube: Peterborough G2 Road Test - Full Route & Tips on How to Pass Your Driving Test (Evgeniy, verified via oEmbed)",
+        "url": "https://www.youtube.com/watch?v=NQcyHm62-0M"
+      },
+      {
+        "title": "YouTube: Peterborough G2 Test Route #2 || New Location (Orya Driving Academy, seen in search only)",
+        "url": "https://www.youtube.com/watch?v=zGY3_Stg_9A"
+      }
+    ]
+  },
+  {
+    "centreSlug": "belleville",
+    "researchedAt": "2026-12-14",
+    "searchNotes": "Web and YouTube-restricted searches; 10 Belleville videos seen, 5 confirmed via oEmbed. Watch pages rate-limited, so descriptions could not be read; video routes untraced. Two written G routes and two written G2 routes from 2018 route-map blogs (page title misspells Belleville and once mentions Port Union, a copy error). Both are map-generated directions and may be out of date.",
+    "routes": [
+      {
+        "id": "belleville-g-1",
+        "test": "G",
+        "name": "Cannifton Rd to Hwy 401 east, back via Shannonville Rd",
+        "video": null,
+        "traced": true,
+        "routeSource": "Blog post with turn-by-turn directions said to be reported by test-takers (2018); directions read as map-generated, so check against a current video",
+        "routeSourceUrl": "https://drivingroutemapplanner.blogspot.com/2018/05/bellville-g-road-test-route-1-maps.html",
+        "steps": [
+          {
+            "turn": "start",
+            "street": "College St E",
+            "at": null,
+            "note": "head southwest toward Airport Pkwy"
+          },
+          {
+            "turn": "right",
+            "street": "West St",
+            "at": "College St E"
+          },
+          {
+            "turn": "right",
+            "street": "McLaurin Dr",
+            "at": "West St"
+          },
+          {
+            "turn": "right",
+            "street": "McFarland Dr",
+            "at": "McLaurin Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Cannifton Rd",
+            "at": "McFarland Dr"
+          },
+          {
+            "turn": "merge",
+            "street": "Hwy 401",
+            "at": null,
+            "note": "eastbound toward Kingston"
+          },
+          {
+            "turn": "exit",
+            "street": "Shannonville Rd",
+            "at": null,
+            "note": "exit 556"
+          },
+          {
+            "turn": "right",
+            "street": "Shannonville Rd",
+            "at": null,
+            "note": "southbound"
+          },
+          {
+            "turn": "right",
+            "street": "Airport Pkwy",
+            "at": null
+          },
+          {
+            "turn": "end",
+            "street": "Airport Pkwy",
+            "at": null,
+            "note": "centre on the right"
+          }
+        ],
+        "manoeuvres": [
+          "highway merge (401)"
+        ],
+        "trickySpots": []
+      },
+      {
+        "id": "belleville-g-2",
+        "test": "G",
+        "name": "Centre St and Safe Blvd, Hwy 37 to Hwy 401 west, back via North Front St",
+        "video": null,
+        "traced": true,
+        "routeSource": "Blog post with turn-by-turn directions said to be reported by test-takers (2018)",
+        "routeSourceUrl": "https://drivingroutemapplanner.blogspot.com/2018/05/bellville-g-road-test-route-2-maps.html",
+        "steps": [
+          {
+            "turn": "start",
+            "street": "College St E",
+            "at": null,
+            "note": "head west"
+          },
+          {
+            "turn": "right",
+            "street": "Centre St",
+            "at": "College St E"
+          },
+          {
+            "turn": "right",
+            "street": "Safe Blvd",
+            "at": "Centre St"
+          },
+          {
+            "turn": "right",
+            "street": "Centre St",
+            "at": "Safe Blvd"
+          },
+          {
+            "turn": "left",
+            "street": "McFarland Dr",
+            "at": "Centre St"
+          },
+          {
+            "turn": "right",
+            "street": "Cannifton Rd",
+            "at": "McFarland Dr"
+          },
+          {
+            "turn": "straight",
+            "street": "Hwy 37",
+            "at": null,
+            "note": "Cannifton Rd continues as Hwy 37 north"
+          },
+          {
+            "turn": "merge",
+            "street": "Hwy 401",
+            "at": null,
+            "note": "westbound toward Toronto"
+          },
+          {
+            "turn": "exit",
+            "street": "Wallbridge Loyalist Rd",
+            "at": null,
+            "note": "exit 538, then back onto the 401"
+          },
+          {
+            "turn": "merge",
+            "street": "Hwy 401",
+            "at": null,
+            "note": "eastbound"
+          },
+          {
+            "turn": "exit",
+            "street": "N Front St",
+            "at": null,
+            "note": "exit 543A"
+          },
+          {
+            "turn": "straight",
+            "street": "N Front St",
+            "at": null,
+            "note": "south to College St E"
+          },
+          {
+            "turn": "left",
+            "street": "College St E",
+            "at": "N Front St"
+          },
+          {
+            "turn": "right",
+            "street": "Airport Pkwy W",
+            "at": "College St E"
+          },
+          {
+            "turn": "end",
+            "street": "Airport Pkwy W",
+            "at": null,
+            "note": "centre on the left"
+          }
+        ],
+        "manoeuvres": [
+          "highway merge (401)"
+        ],
+        "trickySpots": [
+          {
+            "where": "Hwy 401 at Wallbridge Loyalist Rd (exit 538)",
+            "why": "This written route exits and immediately rejoins the 401 in the other direction, so you get two ramp merges in a short stretch; signal early and match highway speed before merging.",
+            "source": "https://drivingroutemapplanner.blogspot.com/2018/05/bellville-g-road-test-route-2-maps.html"
+          }
+        ]
+      },
+      {
+        "id": "belleville-g2-3",
+        "test": "G2",
+        "name": "Cannifton, Pinnacle and College St W with Gilbert, May and Maple loop",
+        "video": null,
+        "traced": true,
+        "routeSource": "Blog post with turn-by-turn directions said to be reported by test-takers (2018)",
+        "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/07/bellville-g2-road-test-route-1-maps.html",
+        "steps": [
+          {
+            "turn": "start",
+            "street": "College St E",
+            "at": null,
+            "note": "head southwest"
+          },
+          {
+            "turn": "left",
+            "street": "Cannifton Rd",
+            "at": "College St E"
+          },
+          {
+            "turn": "right",
+            "street": "Station St",
+            "at": "Cannifton Rd"
+          },
+          {
+            "turn": "right",
+            "street": "Pinnacle St",
+            "at": "Station St",
+            "note": "Hwy 62 north"
+          },
+          {
+            "turn": "left",
+            "street": "College St W",
+            "at": null
+          },
+          {
+            "turn": "right",
+            "street": "Gilbert St",
+            "at": "College St W"
+          },
+          {
+            "turn": "right",
+            "street": "May Ave",
+            "at": "Gilbert St"
+          },
+          {
+            "turn": "right",
+            "street": "Gilbert St",
+            "at": "May Ave"
+          },
+          {
+            "turn": "left",
+            "street": "Maple Dr",
+            "at": "Gilbert St"
+          },
+          {
+            "turn": "right",
+            "street": "Sidney St",
+            "at": "Maple Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Bell Blvd",
+            "at": "Sidney St"
+          },
+          {
+            "turn": "right",
+            "street": "Cannifton Rd",
+            "at": "Bell Blvd"
+          },
+          {
+            "turn": "left",
+            "street": "College St E",
+            "at": "Cannifton Rd"
+          },
+          {
+            "turn": "right",
+            "street": "Airport Pkwy W",
+            "at": "College St E"
+          },
+          {
+            "turn": "end",
+            "street": "Airport Pkwy W",
+            "at": null
+          }
+        ],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "belleville-g2-4",
+        "test": "G2",
+        "name": "Moira, Pinnacle and Victoria Ave residential loop via Herchimer and Station St",
+        "video": null,
+        "traced": true,
+        "routeSource": "Blog post with turn-by-turn directions said to be reported by test-takers (2018)",
+        "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/07/bellville-g2-road-test-route-2-maps.html",
+        "steps": [
+          {
+            "turn": "start",
+            "street": "College St E",
+            "at": null,
+            "note": "head southwest"
+          },
+          {
+            "turn": "left",
+            "street": "Moira St E",
+            "at": "College St E"
+          },
+          {
+            "turn": "left",
+            "street": "Pinnacle St",
+            "at": "Moira St E",
+            "note": "Hwy 62 south"
+          },
+          {
+            "turn": "left",
+            "street": "Victoria Ave",
+            "at": "Pinnacle St"
+          },
+          {
+            "turn": "left",
+            "street": "Bleecker Ave",
+            "at": "Victoria Ave"
+          },
+          {
+            "turn": "left",
+            "street": "Pine St",
+            "at": "Bleecker Ave"
+          },
+          {
+            "turn": "right",
+            "street": "MacDonald Ave",
+            "at": "Pine St"
+          },
+          {
+            "turn": "left",
+            "street": "Victoria Ave",
+            "at": "MacDonald Ave"
+          },
+          {
+            "turn": "left",
+            "street": "Herchimer Ave",
+            "at": "Victoria Ave"
+          },
+          {
+            "turn": "left",
+            "street": "Station St",
+            "at": "Herchimer Ave"
+          },
+          {
+            "turn": "right",
+            "street": "Cannifton Rd",
+            "at": "Station St"
+          },
+          {
+            "turn": "right",
+            "street": "College St E",
+            "at": "Cannifton Rd"
+          },
+          {
+            "turn": "right",
+            "street": "Airport Pkwy W",
+            "at": "College St E"
+          },
+          {
+            "turn": "end",
+            "street": "Airport Pkwy W",
+            "at": null
+          }
+        ],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "belleville-g2-1",
+        "test": "G2",
+        "name": "Belleville G2 route 1, November 2024 (Next Step Driving video)",
+        "video": {
+          "youtubeId": "68cgC9X7zGY",
+          "url": "https://www.youtube.com/watch?v=68cgC9X7zGY",
+          "title": "Belleville G2 Drive Test Route 1/ November 2024",
+          "channel": "Next Step Driving",
+          "channelUrl": "https://www.youtube.com/@NextStepDriving",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "belleville-g2-2",
+        "test": "G2",
+        "name": "Belleville G2 route explained (Drive With Inder video)",
+        "video": {
+          "youtubeId": "v5iHvpJksBM",
+          "url": "https://www.youtube.com/watch?v=v5iHvpJksBM",
+          "title": "G2 Test Route Belleville Explained",
+          "channel": "Drive With Inder",
+          "channelUrl": "https://www.youtube.com/@DrivewithInder1313",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "belleville-g-3",
+        "test": "G",
+        "name": "Belleville G route 2, November 2024 update (Next Step Driving video)",
+        "video": {
+          "youtubeId": "1FErtFa6rok",
+          "url": "https://www.youtube.com/watch?v=1FErtFa6rok",
+          "title": "Belleville G Drive Test Route 2/ update Nov 2024",
+          "channel": "Next Step Driving",
+          "channelUrl": "https://www.youtube.com/@NextStepDriving",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "belleville-g-4",
+        "test": "G",
+        "name": "Belleville G route 2026 (Drive With Inder video)",
+        "video": {
+          "youtubeId": "1AdIu69bZNI",
+          "url": "https://www.youtube.com/watch?v=1AdIu69bZNI",
+          "title": "Belleville G Test Route 2026 | Full DriveTest Exam Route & Tips to PASS First Try!",
+          "channel": "Drive With Inder",
+          "channelUrl": "https://www.youtube.com/@DrivewithInder1313",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      }
+    ],
+    "examinerFocus": [
+      {
+        "point": "Both written Belleville G routes include Highway 401, reached via Cannifton Rd, so be ready for a 401 merge and exit.",
+        "source": "https://drivingroutemapplanner.blogspot.com/2018/05/bellville-g-road-test-route-2-maps.html"
+      },
+      {
+        "point": "Since 2022 Ontario's modified G test drops parallel parking, three-point turns and emergency stops; G2 candidates should still expect them.",
+        "source": "https://toronto.ctvnews.ca/ontario-s-modified-g-road-test-to-remain-in-place-indefinitely-1.5969933"
+      }
+    ],
+    "otherSources": [
+      {
+        "title": "YouTube: Belleville G2 Driving Test Tips: Complete Route 1 Guide - Dashcam (No Sound) (seen in search only)",
+        "url": "https://www.youtube.com/watch?v=15zQvSvmhFo"
+      },
+      {
+        "title": "YouTube: Belleville Full G Road Test (aka G2 exit road test) - All you need to know (seen in search only)",
+        "url": "https://www.youtube.com/watch?v=jwKZf4KqWG4"
+      }
+    ]
+  },
+  {
+    "centreSlug": "cornwall",
+    "researchedAt": "2026-12-14",
+    "searchNotes": "Six web and YouTube-restricted searches (Cornwall G2/G route, Tollgate Rd, dashcam, forums) found no video or written route for the Cornwall, Ontario DriveTest centre; results were dominated by Cornwall, England and other Ontario centres. A TikTok discover page for 'Cornwall Ontario road test' exists but could not be fetched (blocked by robots rules). No routes recorded rather than guessing.",
+    "routes": [],
+    "examinerFocus": [
+      {
+        "point": "Since 2022 Ontario's modified G test drops parallel parking, three-point turns and emergency stops; those manoeuvres are still part of the G2 test.",
+        "source": "https://toronto.ctvnews.ca/ontario-s-modified-g-road-test-to-remain-in-place-indefinitely-1.5969933"
+      }
+    ],
+    "otherSources": []
+  },
+  {
+    "centreSlug": "lindsay",
+    "researchedAt": "2026-12-14",
+    "searchNotes": "Web and YouTube-restricted searches; 11 Lindsay videos seen, 7 confirmed via oEmbed. Watch pages rate-limited, so descriptions could not be read, including the video titled 'with streets names'; all routes untraced. The 2018 route-map blogs used elsewhere have no Lindsay page, and no written route or forum account was found.",
+    "routes": [
+      {
+        "id": "lindsay-g2-1",
+        "test": "G2",
+        "name": "Lindsay G2 route 1 (Orya Driving Academy video)",
+        "video": {
+          "youtubeId": "0xGhh1NFOZY",
+          "url": "https://www.youtube.com/watch?v=0xGhh1NFOZY",
+          "title": "Lindsay G2 Road Test Route #1 | Pass your road test on the first attempt.",
+          "channel": "Orya Driving Academy",
+          "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "lindsay-g2-2",
+        "test": "G2",
+        "name": "Lindsay G2 route with street names on screen (Desi Canadian Vlogger video)",
+        "video": {
+          "youtubeId": "iU2DJ-9FnME",
+          "url": "https://www.youtube.com/watch?v=iU2DJ-9FnME",
+          "title": "G2 ROAD TEST  ROUTE FOR LINDSAY WITH STREETS NAMES",
+          "channel": "Desi Canadian Vlogger",
+          "channelUrl": "https://www.youtube.com/@desicanadianvlogger8431",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; title says street names are shown but the description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "lindsay-g2-3",
+        "test": "G2",
+        "name": "Lindsay G2 route with tips (Toronto Drivers video)",
+        "video": {
+          "youtubeId": "oLi15bqcpew",
+          "url": "https://www.youtube.com/watch?v=oLi15bqcpew",
+          "title": "Lindsay G2 Test ROUTE ★★ 100% PASSING Tips ★★",
+          "channel": "Toronto Drivers",
+          "channelUrl": "https://www.youtube.com/@TorontoDrivers",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "lindsay-g-1",
+        "test": "G",
+        "name": "Lindsay G route 2 (Orya Driving Academy video)",
+        "video": {
+          "youtubeId": "gsaEWOEDuPc",
+          "url": "https://www.youtube.com/watch?v=gsaEWOEDuPc",
+          "title": "Lindsay G Road Test Route #2 | Pass your G test on the attempt.",
+          "channel": "Orya Driving Academy",
+          "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "lindsay-g-2",
+        "test": "G",
+        "name": "Lindsay G route 2, September 2024 (Next Step Driving video)",
+        "video": {
+          "youtubeId": "9GFpqo7WCKw",
+          "url": "https://www.youtube.com/watch?v=9GFpqo7WCKw",
+          "title": "Lindsay Drive test Centre G Route 2 , September 2024",
+          "channel": "Next Step Driving",
+          "channelUrl": "https://www.youtube.com/@NextStepDriving",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "lindsay-g-3",
+        "test": "G",
+        "name": "Lindsay G test dashcam, new route and rules (Ishita Jariwala video)",
+        "video": {
+          "youtubeId": "2yGSti0WMok",
+          "url": "https://www.youtube.com/watch?v=2yGSti0WMok",
+          "title": "G road test | Lindsay | New route and rules | Dashcam | Real DriveTest",
+          "channel": "Ishita Jariwala",
+          "channelUrl": "https://www.youtube.com/@ishitajariwala",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      }
+    ],
+    "examinerFocus": [
+      {
+        "point": "Since 2022 Ontario's modified G test drops parallel parking, three-point turns and emergency stops; G2 candidates should still expect them.",
+        "source": "https://toronto.ctvnews.ca/ontario-s-modified-g-road-test-to-remain-in-place-indefinitely-1.5969933"
+      }
+    ],
+    "otherSources": [
+      {
+        "title": "YouTube: Lindsay G2 Test Route #1 (seen in search only)",
+        "url": "https://www.youtube.com/watch?v=4Fk1s4HZGBo"
+      },
+      {
+        "title": "YouTube: Lindsay G2 Test Route #2 (seen in search only)",
+        "url": "https://www.youtube.com/watch?v=M5LOyvUDK6A"
+      },
+      {
+        "title": "YouTube: Lindsay G road test route (1) (seen in search only)",
+        "url": "https://www.youtube.com/watch?v=4j8mPlSqh6c"
+      }
+    ]
+  },
+  {
+    "centreSlug": "barrie",
+    "researchedAt": "2026-12-14",
+    "searchNotes": "Web and YouTube-restricted searches; 9 Barrie videos seen, 6 confirmed via oEmbed. Watch pages rate-limited, so descriptions could not be read; video routes untraced. Three written G2 routes and one brief G route (2018 route-map blog, reported by test-takers) fetched; the blog's G route 2 page has a map image only. Final unnamed turns into the centre lot are not named in the sources. No first-hand forum account found.",
+    "routes": [
+      {
+        "id": "barrie-g2-1",
+        "test": "G2",
+        "name": "Mapleview, Veterans and Touchette, then McKay Rd and Huronia Rd",
+        "video": null,
+        "traced": true,
+        "routeSource": "Blog post with turn-by-turn directions said to be reported by test-takers (2018)",
+        "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/05/barrie-g2-road-test-route-maps.html",
+        "steps": [
+          {
+            "turn": "start",
+            "street": "Bryne Dr",
+            "at": null,
+            "note": "leave the lot and turn left onto Bryne Dr"
+          },
+          {
+            "turn": "left",
+            "street": "Mapleview Dr W",
+            "at": "Bryne Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Veterans Dr",
+            "at": "Mapleview Dr W"
+          },
+          {
+            "turn": "left",
+            "street": "Touchette Dr",
+            "at": "Veterans Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Veterans Dr",
+            "at": "Touchette Dr",
+            "note": "source routes back onto Veterans heading south"
+          },
+          {
+            "turn": "left",
+            "street": "McKay Rd",
+            "at": "Veterans Dr"
+          },
+          {
+            "turn": "left",
+            "street": "10 Sideroad",
+            "at": "McKay Rd",
+            "note": "Simcoe County Rd 54"
+          },
+          {
+            "turn": "straight",
+            "street": "Huronia Rd",
+            "at": null,
+            "note": "10 Sideroad continues as Huronia Rd"
+          },
+          {
+            "turn": "left",
+            "street": "Mapleview Dr E",
+            "at": "Huronia Rd"
+          },
+          {
+            "turn": "left",
+            "street": "Bryne Dr",
+            "at": "Mapleview Dr E"
+          },
+          {
+            "turn": "end",
+            "street": "Bryne Dr",
+            "at": null,
+            "note": "centre on the right"
+          }
+        ],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "barrie-g2-2",
+        "test": "G2",
+        "name": "Short loop: Mapleview, Veterans, Touchette and Commerce Park Dr",
+        "video": null,
+        "traced": true,
+        "routeSource": "Blog post with turn-by-turn directions said to be reported by test-takers (2018)",
+        "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/05/barrie-g2-road-test-route-2-maps.html",
+        "steps": [
+          {
+            "turn": "start",
+            "street": "Bryne Dr",
+            "at": null
+          },
+          {
+            "turn": "left",
+            "street": "Mapleview Dr W",
+            "at": "Bryne Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Veterans Dr",
+            "at": "Mapleview Dr W"
+          },
+          {
+            "turn": "left",
+            "street": "Touchette Dr",
+            "at": "Veterans Dr"
+          },
+          {
+            "turn": "right",
+            "street": "Veterans Dr",
+            "at": "Touchette Dr",
+            "note": "source has you heading north toward Salem Rd"
+          },
+          {
+            "turn": "right",
+            "street": "Commerce Park Dr",
+            "at": "Veterans Dr"
+          },
+          {
+            "turn": "left",
+            "street": "Bryne Dr",
+            "at": "Commerce Park Dr"
+          },
+          {
+            "turn": "end",
+            "street": "Bryne Dr",
+            "at": null,
+            "note": "a few unnamed turns into the centre lot"
+          }
+        ],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "barrie-g2-3",
+        "test": "G2",
+        "name": "Huronia, Lockhart and Finsbury, back via McKay and Veterans",
+        "video": null,
+        "traced": true,
+        "routeSource": "Blog post with turn-by-turn directions said to be reported by test-takers (2018)",
+        "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/05/barrie-g2-road-test-route-3-maps.html",
+        "steps": [
+          {
+            "turn": "start",
+            "street": "Bryne Dr",
+            "at": null
+          },
+          {
+            "turn": "right",
+            "street": "Mapleview Dr W",
+            "at": "Bryne Dr",
+            "note": "heading east"
+          },
+          {
+            "turn": "right",
+            "street": "Huronia Rd",
+            "at": null
+          },
+          {
+            "turn": "left",
+            "street": "Lockhart Rd",
+            "at": "Huronia Rd"
+          },
+          {
+            "turn": "left",
+            "street": "Finsbury St",
+            "at": "Lockhart Rd"
+          },
+          {
+            "turn": "right",
+            "street": "Lockhart Rd",
+            "at": null
+          },
+          {
+            "turn": "left",
+            "street": "10 Sideroad",
+            "at": "Lockhart Rd",
+            "note": "Simcoe County Rd 54"
+          },
+          {
+            "turn": "right",
+            "street": "McKay Rd",
+            "at": "10 Sideroad"
+          },
+          {
+            "turn": "right",
+            "street": "Veterans Dr",
+            "at": "McKay Rd"
+          },
+          {
+            "turn": "right",
+            "street": "Commerce Park Dr",
+            "at": "Veterans Dr"
+          },
+          {
+            "turn": "left",
+            "street": "Bryne Dr",
+            "at": "Commerce Park Dr"
+          },
+          {
+            "turn": "end",
+            "street": "Bryne Dr",
+            "at": null,
+            "note": "a few unnamed turns into the centre lot"
+          }
+        ],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "barrie-g-1",
+        "test": "G",
+        "name": "Mapleview Dr W to Hwy 400 south and back via Commerce Park Dr",
+        "video": null,
+        "traced": true,
+        "routeSource": "Blog post with brief directions said to be reported by test-takers (2018); the highway portion is summarised, not turn-by-turn",
+        "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/05/barrie-g-road-test-route-1-maps.html",
+        "steps": [
+          {
+            "turn": "start",
+            "street": "Bryne Dr",
+            "at": null
+          },
+          {
+            "turn": "left",
+            "street": "Mapleview Dr W",
+            "at": "Bryne Dr"
+          },
+          {
+            "turn": "merge",
+            "street": "Hwy 400",
+            "at": null,
+            "note": "southbound toward Toronto"
+          },
+          {
+            "turn": "exit",
+            "street": "County Rd 53",
+            "at": null,
+            "note": "source only says the route uses County Rd 53 to reach Commerce Park Dr"
+          },
+          {
+            "turn": "straight",
+            "street": "Commerce Park Dr",
+            "at": null
+          },
+          {
+            "turn": "end",
+            "street": "Commerce Park Dr",
+            "at": null,
+            "note": "back to the centre"
+          }
+        ],
+        "manoeuvres": [
+          "highway merge (400)"
+        ],
+        "trickySpots": []
+      },
+      {
+        "id": "barrie-g2-4",
+        "test": "G2",
+        "name": "Barrie G2 route 1 (Orya Driving Academy video)",
+        "video": {
+          "youtubeId": "gEsamzP9qAc",
+          "url": "https://www.youtube.com/watch?v=gEsamzP9qAc",
+          "title": "Barrie G2 Road Test Route #1 || Pass Your Road Test With Confidence.",
+          "channel": "Orya Driving Academy",
+          "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "barrie-g2-5",
+        "test": "G2",
+        "name": "Barrie G2 route 2 (Orya Driving Academy video)",
+        "video": {
+          "youtubeId": "kCNDeRWca6I",
+          "url": "https://www.youtube.com/watch?v=kCNDeRWca6I",
+          "title": "Barrie G2 Road Test Route #2 || Pass Your Road Test on the first attempt.",
+          "channel": "Orya Driving Academy",
+          "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "barrie-g-2",
+        "test": "G",
+        "name": "Barrie G route 1 (Orya Driving Academy video)",
+        "video": {
+          "youtubeId": "2iglI_PhPM8",
+          "url": "https://www.youtube.com/watch?v=2iglI_PhPM8",
+          "title": "Barrie G Road Test Route #1 || Pass Your Road Test With Confidence.",
+          "channel": "Orya Driving Academy",
+          "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "barrie-g-3",
+        "test": "G",
+        "name": "Barrie full G route with tips (Evgeniy video)",
+        "video": {
+          "youtubeId": "M3ldfwAaRmc",
+          "url": "https://www.youtube.com/watch?v=M3ldfwAaRmc",
+          "title": "Barrie G Full Road Test - Full Route & Tips on How to Pass Your Driving Test",
+          "channel": "Evgeniy",
+          "channelUrl": "https://www.youtube.com/@EvgeniyC",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      }
+    ],
+    "examinerFocus": [
+      {
+        "point": "The reported Barrie G route takes Mapleview Dr W onto Highway 400 southbound, so be ready for a 400 merge soon after leaving the centre.",
+        "source": "https://canadiancarinsurance.blogspot.com/2018/05/barrie-g-road-test-route-1-maps.html"
+      },
+      {
+        "point": "All three reported G2 routes start with Mapleview Dr W and the Veterans Dr / Touchette Dr area, so expect residential turns and stops there.",
+        "source": "https://canadiancarinsurance.blogspot.com/2018/05/barrie-g2-road-test-route-2-maps.html"
+      },
+      {
+        "point": "Since 2022 Ontario's modified G test drops parallel parking, three-point turns and emergency stops; G2 candidates should still expect them.",
+        "source": "https://toronto.ctvnews.ca/ontario-s-modified-g-road-test-to-remain-in-place-indefinitely-1.5969933"
+      }
+    ],
+    "otherSources": [
+      {
+        "title": "YouTube: Barrie G2 Road Test - Full Route & Tips on How to Pass Your Driving Test (Evgeniy, verified via oEmbed)",
+        "url": "https://www.youtube.com/watch?v=XMrytASQGgg"
+      },
+      {
+        "title": "YouTube: Barrie G Road Test Route #3 || Guaranteed Pass. (Orya Driving Academy, seen in search only)",
+        "url": "https://www.youtube.com/watch?v=kVZXHGt9m0o"
+      },
+      {
+        "title": "Barrie G road test route 2 map (2018 blog, map image only)",
+        "url": "https://canadiancarinsurance.blogspot.com/2018/05/barrie-g-road-test-route-2-maps.html"
+      }
+    ]
+  },
+  {
+    "centreSlug": "orillia",
+    "researchedAt": "2026-12-14",
+    "searchNotes": "Web and YouTube-restricted searches; 9 Orillia videos seen, 5 confirmed via oEmbed. Watch pages rate-limited, so descriptions could not be read; video routes untraced. One written G route (2017 route-map blog, reported by test-takers) fetched; no written G2 route found. No first-hand forum account found.",
+    "routes": [
+      {
+        "id": "orillia-g-1",
+        "test": "G",
+        "name": "Downtown via Front St and Mississaga St, Hwy 11 north to Burnside Line and back",
+        "video": null,
+        "traced": true,
+        "routeSource": "Blog post with turn-by-turn directions said to be reported by test-takers (2017)",
+        "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2017/06/g-road-test-route-maps-orillia.html",
+        "steps": [
+          {
+            "turn": "start",
+            "street": "Laclie St",
+            "at": null,
+            "note": "head south toward Parkhurst Cres"
+          },
+          {
+            "turn": "straight",
+            "street": "Neywash St",
+            "at": null,
+            "note": "Laclie St continues as Neywash St"
+          },
+          {
+            "turn": "left",
+            "street": "Front St",
+            "at": "Neywash St"
+          },
+          {
+            "turn": "right",
+            "street": "Mississaga St E",
+            "at": "Front St"
+          },
+          {
+            "turn": "right",
+            "street": "West St N",
+            "at": "Mississaga St E"
+          },
+          {
+            "turn": "left",
+            "street": "Coldwater Rd W",
+            "at": "West St N",
+            "note": "follow signs for Hwy 12 W / Hwy 11"
+          },
+          {
+            "turn": "merge",
+            "street": "Hwy 11",
+            "at": null,
+            "note": "northbound toward Gravenhurst"
+          },
+          {
+            "turn": "exit",
+            "street": "Burnside Line",
+            "at": null,
+            "note": "exit 135"
+          },
+          {
+            "turn": "left",
+            "street": "West St N",
+            "at": null
+          },
+          {
+            "turn": "right",
+            "street": "Hwy 11",
+            "at": null,
+            "note": "ramp to Hwy 11 southbound toward Barrie"
+          },
+          {
+            "turn": "merge",
+            "street": "Hwy 11",
+            "at": null,
+            "note": "southbound"
+          },
+          {
+            "turn": "exit",
+            "street": "Coldwater Rd",
+            "at": null,
+            "note": "Hwy 12 W exit toward Coldwater Rd / Midland"
+          },
+          {
+            "turn": "left",
+            "street": "Hwy 12",
+            "at": null,
+            "note": "continues as Coldwater Rd W"
+          },
+          {
+            "turn": "left",
+            "street": "Westmount Dr N",
+            "at": "Coldwater Rd W"
+          },
+          {
+            "turn": "right",
+            "street": "Laclie St",
+            "at": "Westmount Dr N"
+          },
+          {
+            "turn": "end",
+            "street": "Laclie St",
+            "at": null,
+            "note": "back to the centre"
+          }
+        ],
+        "manoeuvres": [
+          "highway merge (Hwy 11)"
+        ],
+        "trickySpots": [
+          {
+            "where": "Downtown Orillia: Front St and Mississaga St E",
+            "why": "The written route runs through the downtown core early in the test, with short blocks, pedestrians and parked cars, before heading out to the highway.",
+            "source": "https://canadiancarinsurance.blogspot.com/2017/06/g-road-test-route-maps-orillia.html"
+          }
+        ]
+      },
+      {
+        "id": "orillia-g2-1",
+        "test": "G2",
+        "name": "Orillia G2 full route with examiner tips (Canadian Drivers video)",
+        "video": {
+          "youtubeId": "UoalxaY-2qo",
+          "url": "https://www.youtube.com/watch?v=UoalxaY-2qo",
+          "title": "Orillia G2 Road Test — REAL Full Route + Examiner Tips (Pass in 10 Minutes)",
+          "channel": "Canadian Drivers",
+          "channelUrl": "https://www.youtube.com/@Canadiandrivers",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "orillia-g2-2",
+        "test": "G2",
+        "name": "Orillia G2 route 1 (Orya Driving Academy video)",
+        "video": {
+          "youtubeId": "Vset3HZnHmY",
+          "url": "https://www.youtube.com/watch?v=Vset3HZnHmY",
+          "title": "Orillia G2 Road Test Route #1 || Pass Your Road Test On The First Try.",
+          "channel": "Orya Driving Academy",
+          "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "orillia-g-2",
+        "test": "G",
+        "name": "Orillia full G route with tips (Evgeniy video)",
+        "video": {
+          "youtubeId": "d5blEkoEr2o",
+          "url": "https://www.youtube.com/watch?v=d5blEkoEr2o",
+          "title": "Orillia G Full Road Test - Full Route & Tips on How to Pass Your Driving Test",
+          "channel": "Evgeniy",
+          "channelUrl": "https://www.youtube.com/@EvgeniyC",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "orillia-g-3",
+        "test": "G",
+        "name": "Orillia G route A (Divine Driving School video)",
+        "video": {
+          "youtubeId": "6y_P9HQ3KyE",
+          "url": "https://www.youtube.com/watch?v=6y_P9HQ3KyE",
+          "title": "ORILLIA G ROAD TEST ROUTE ( A )",
+          "channel": "DIVINE DRIVING SCHOOL INC.",
+          "channelUrl": "https://www.youtube.com/@DIVINEDRIVINGSCHOOLCANADA",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      }
+    ],
+    "examinerFocus": [
+      {
+        "point": "The reported Orillia G route uses Highway 11 in both directions with an exit and re-entry at Burnside Line, so practise ramp merges and highway lane changes.",
+        "source": "https://canadiancarinsurance.blogspot.com/2017/06/g-road-test-route-maps-orillia.html"
+      },
+      {
+        "point": "Since 2022 Ontario's modified G test drops parallel parking, three-point turns and emergency stops; G2 candidates should still expect them.",
+        "source": "https://toronto.ctvnews.ca/ontario-s-modified-g-road-test-to-remain-in-place-indefinitely-1.5969933"
+      }
+    ],
+    "otherSources": [
+      {
+        "title": "YouTube: ORILLIA G TEST ROUTE (B) (Divine Driving School, seen in search only)",
+        "url": "https://www.youtube.com/watch?v=kX-vGvC1rag"
+      },
+      {
+        "title": "YouTube: Orillia G2 Route One (seen in search only)",
+        "url": "https://www.youtube.com/watch?v=2VKD7xgOdyU"
+      }
+    ]
+  },
+  {
+    "centreSlug": "sudbury",
+    "researchedAt": "2026-12-14",
+    "searchNotes": "Web and YouTube-restricted searches; 4 Sudbury videos found and confirmed via oEmbed (watch pages rate-limited, descriptions unread). No route-map blog page exists for Sudbury. A May 2025 r/Sudbury thread (read through a Reddit mirror) describes the G loop by street name but not turn by turn, and says the direction varies by examiner, so it is recorded untraced.",
+    "routes": [
+      {
+        "id": "sudbury-g-1",
+        "test": "G",
+        "name": "Reported G loop: LaSalle Blvd, Barrydowne Rd, Maley Dr roundabout and the ramp toward Notre Dame Ave",
+        "video": null,
+        "traced": false,
+        "routeSource": "Reddit r/Sudbury thread (May 2025): commenters list the streets but not the turn order, and say examiners run it in either direction",
+        "routeSourceUrl": "https://www.reddit.com/r/Sudbury/comments/1kd8dzf/g_road_test/",
+        "steps": [],
+        "manoeuvres": [
+          "roundabout",
+          "highway-speed driving",
+          "reverse park at the centre"
+        ],
+        "trickySpots": [
+          {
+            "where": "Maley Dr roundabout",
+            "why": "Test-takers report a roundabout on Maley Dr in the G loop; yield to traffic already circulating and signal your exit.",
+            "source": "https://www.reddit.com/r/Sudbury/comments/1kd8dzf/g_road_test/"
+          },
+          {
+            "where": "End of the ramp toward Notre Dame Ave",
+            "why": "One commenter's examiner was strict about speed right after the ramp, so drop to the posted limit promptly.",
+            "source": "https://www.reddit.com/r/Sudbury/comments/1kd8dzf/g_road_test/"
+          }
+        ]
+      },
+      {
+        "id": "sudbury-g2-1",
+        "test": "G2",
+        "name": "Sudbury G2 test (A Canada Dream video)",
+        "video": {
+          "youtubeId": "gg2_KevisQE",
+          "url": "https://www.youtube.com/watch?v=gg2_KevisQE",
+          "title": "Road Test G2 en Sudbury",
+          "channel": "A CANADA DREAM",
+          "channelUrl": "https://www.youtube.com/@acanadadream",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "sudbury-g-2",
+        "test": "G",
+        "name": "Sudbury G test, part 2 of series (So You Think You Can Drive Academy)",
+        "video": {
+          "youtubeId": "m1jvJ3EVHWM",
+          "url": "https://www.youtube.com/watch?v=m1jvJ3EVHWM",
+          "title": "“Pass Your G2 Exit Test in Sudbury – Get That Full G License!” ~ P2",
+          "channel": "So You Think You Can Drive Academy",
+          "channelUrl": "https://www.youtube.com/@soyouthinkyoucandriveacademy",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "sudbury-g-3",
+        "test": "G",
+        "name": "Sudbury G test tips, part 5 (So You Think You Can Drive Academy)",
+        "video": {
+          "youtubeId": "-jjMQ7pTKXc",
+          "url": "https://www.youtube.com/watch?v=-jjMQ7pTKXc",
+          "title": "“Sudbury G Road Test: Insider Tips to Ace It First Time” ~ P5",
+          "channel": "So You Think You Can Drive Academy",
+          "channelUrl": "https://www.youtube.com/@soyouthinkyoucandriveacademy",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      },
+      {
+        "id": "sudbury-g-4",
+        "test": "G",
+        "name": "Sudbury G test tips, part 8 (So You Think You Can Drive Academy)",
+        "video": {
+          "youtubeId": "md3uY1DVLgE",
+          "url": "https://www.youtube.com/watch?v=md3uY1DVLgE",
+          "title": "“Sudbury G Road Test Hacks: Pass First Time, Guaranteed!” ~ P8",
+          "channel": "So You Think You Can Drive Academy",
+          "channelUrl": "https://www.youtube.com/@soyouthinkyoucandriveacademy",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      }
+    ],
+    "examinerFocus": [
+      {
+        "point": "Sudbury test-takers say the G test is mostly arterial and highway-speed driving with a roundabout, and finishes with reversing into a parking spot at the centre and then pulling into another spot.",
+        "source": "https://www.reddit.com/r/Sudbury/comments/1kd8dzf/g_road_test/"
+      },
+      {
+        "point": "Commenters stress making shoulder checks obvious and checking mirrors often, and asking the examiner to repeat any instruction you missed.",
+        "source": "https://www.reddit.com/r/Sudbury/comments/1kd8dzf/g_road_test/"
+      },
+      {
+        "point": "Experiences differ by examiner: one person was asked for a roadside stop, another said almost everything except the three-point turn was tested, so practise every manoeuvre.",
+        "source": "https://www.reddit.com/r/Sudbury/comments/1kd8dzf/g_road_test/"
+      },
+      {
+        "point": "Since 2022 Ontario's modified G test drops parallel parking, three-point turns and emergency stops; G2 candidates should still expect them.",
+        "source": "https://toronto.ctvnews.ca/ontario-s-modified-g-road-test-to-remain-in-place-indefinitely-1.5969933"
+      }
+    ],
+    "otherSources": []
+  },
+  {
+    "centreSlug": "north-bay",
+    "researchedAt": "2026-12-14",
+    "searchNotes": "Five web and YouTube-restricted searches found one North Bay route video (confirmed via oEmbed; description unreadable because YouTube watch pages were rate-limited). No route-map blog page, written route or forum account was found for North Bay. Test type of the video is not stated in its title.",
+    "routes": [
+      {
+        "id": "north-bay-road-1",
+        "test": "unknown",
+        "name": "North Bay drive test route and tips (pb2ca Group video)",
+        "video": {
+          "youtubeId": "3sJkvW8Ayd8",
+          "url": "https://www.youtube.com/watch?v=3sJkvW8Ayd8",
+          "title": "North Bay drive test route and tips",
+          "channel": "pb2ca Group",
+          "channelUrl": "https://www.youtube.com/@pb2cadrivingschool89",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      }
+    ],
+    "examinerFocus": [
+      {
+        "point": "Since 2022 Ontario's modified G test drops parallel parking, three-point turns and emergency stops; G2 candidates should still expect them.",
+        "source": "https://toronto.ctvnews.ca/ontario-s-modified-g-road-test-to-remain-in-place-indefinitely-1.5969933"
+      }
+    ],
+    "otherSources": []
+  },
+  {
+    "centreSlug": "thunder-bay",
+    "researchedAt": "2026-12-14",
+    "searchNotes": "Four web and YouTube-restricted searches found one Thunder Bay G route video and one general licensing vlog, both confirmed via oEmbed (descriptions unreadable because watch pages were rate-limited). No route-map blog page, written route or forum account was found.",
+    "routes": [
+      {
+        "id": "thunder-bay-g-1",
+        "test": "G",
+        "name": "Thunder Bay full G route (Mariam Fathima video)",
+        "video": {
+          "youtubeId": "9v4v2afRD-A",
+          "url": "https://www.youtube.com/watch?v=9v4v2afRD-A",
+          "title": "Thunder Bay G Test Full route | Canada | Driving Test | Ask Mariam Fathima",
+          "channel": "Mariam Fathima",
+          "channelUrl": "https://www.youtube.com/@AskMariamFathima",
+          "published": null,
+          "verified": true
+        },
+        "traced": false,
+        "routeSource": "video only; description could not be read",
+        "routeSourceUrl": null,
+        "steps": [],
+        "manoeuvres": [],
+        "trickySpots": []
+      }
+    ],
+    "examinerFocus": [
+      {
+        "point": "Since 2022 Ontario's modified G test drops parallel parking, three-point turns and emergency stops; G2 candidates should still expect them.",
+        "source": "https://toronto.ctvnews.ca/ontario-s-modified-g-road-test-to-remain-in-place-indefinitely-1.5969933"
+      }
+    ],
+    "otherSources": [
+      {
+        "title": "YouTube: Driving license in thunderbay, Canada (Aden Pinto - Canada; general vlog, not confirmed to show a test route)",
+        "url": "https://www.youtube.com/watch?v=4i8zGkwXWAk"
+      }
+    ]
+  },
+  {
+    "centreSlug": "sault-ste-marie",
+    "researchedAt": "2026-12-14",
+    "searchNotes": "Five web and YouTube-restricted searches found no Sault Ste Marie route video, written route or forum account. One general licensing vlog filmed in Sault Ste Marie was confirmed via oEmbed but its title does not indicate a test route, so it is listed under otherSources only.",
+    "routes": [],
+    "examinerFocus": [
+      {
+        "point": "Since 2022 Ontario's modified G test drops parallel parking, three-point turns and emergency stops; G2 candidates should still expect them.",
+        "source": "https://toronto.ctvnews.ca/ontario-s-modified-g-road-test-to-remain-in-place-indefinitely-1.5969933"
+      }
+    ],
+    "otherSources": [
+      {
+        "title": "YouTube: How to make a Driver's license in Onatrio canada, Sault Ste. Marie (Prajwal Simkhada; licensing process vlog, not a route)",
+        "url": "https://www.youtube.com/watch?v=GDxYdpiLLvE"
+      }
+    ]
+  }
+]

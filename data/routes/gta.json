@@ -1,0 +1,3203 @@
+[
+ {
+  "centreSlug": "brampton",
+  "researchedAt": "2026-12-14",
+  "searchNotes": "Searched web and YouTube-oriented queries for Brampton G2/G routes. The current DriveTest list gives Shoppers World (499 Main St S) as the Brampton centre; the opening of that site was reported by insauga in June 2026 while the older centre at 59 First Gulf Blvd was described as remaining open. Every written route found (canadiancarinsurance.blogspot.com, 2018) starts from the First Gulf Blvd centre, not Shoppers World, so treat them as practice routes for the area east of Kennedy Rd / Steeles Ave rather than routes from the Shoppers World site. The blog says its routes are suggestions and real test routes vary. One YouTube video (T3 Times) found via a 2021 test-experience blog and verified by oEmbed; its description could not be read (watch page rate-limited), so it is untraced. No video or written route for the Shoppers World site was found. A YouTube domain-restricted search then found 2026 videos labelled for the new 499 Main St S location (two G2 routes and at least one G route by Canada Driving Experts, plus a 2026 G route by AIAC Driving School); these were verified by oEmbed but their descriptions could not be read (watch pages blocked), so they are untraced. Videos titled for the new location are the best match for the current centre.",
+  "routes": [
+   {
+    "id": "brampton-g2-1",
+    "test": "G2",
+    "name": "Former First Gulf Blvd centre: Kennedy, Steeles and Bartley Bull Pkwy loop (blog practice route)",
+    "video": null,
+    "traced": true,
+    "routeSource": "blog post (canadiancarinsurance.blogspot.com, Brampton G2 route map, 2018); starts at the former 59 First Gulf Blvd centre",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/01/brampton-g2-road-test-route-maps.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "First Gulf Blvd",
+      "at": "former DriveTest centre",
+      "note": "turn right out of the lot, then right on First Gulf Blvd"
+     },
+     {
+      "turn": "right",
+      "street": "Kennedy Rd S",
+      "at": "end of curved section of First Gulf Blvd",
+      "note": "curved stretch passes a school zone"
+     },
+     {
+      "turn": "left",
+      "street": "Steeles Ave E",
+      "at": "Kennedy Rd S",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Orchard Dr",
+      "at": "Steeles Ave E",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Bartley Bull Pkwy",
+      "at": "Orchard Dr",
+      "note": "roadside stop, three-point turn and parallel park done here"
+     },
+     {
+      "turn": "right",
+      "street": "Rambler Rd S",
+      "at": "Bartley Bull Pkwy",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Kennedy Rd S",
+      "at": "Rambler Rd S",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Steeles Ave E",
+      "at": "Kennedy Rd S",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "First Gulf Blvd",
+      "at": "Steeles Ave E",
+      "note": null
+     },
+     {
+      "turn": "end",
+      "street": "First Gulf Blvd",
+      "at": "former DriveTest centre",
+      "note": "right into the centre"
+     }
+    ],
+    "manoeuvres": [
+     "roadside stop",
+     "three-point turn",
+     "parallel park"
+    ],
+    "trickySpots": [
+     {
+      "where": "Curved section of First Gulf Blvd before Kennedy Rd S",
+      "why": "School zone on the curve; slow down and watch for pedestrians",
+      "source": "https://canadiancarinsurance.blogspot.com/2018/01/brampton-g2-road-test-route-maps.html"
+     }
+    ]
+   },
+   {
+    "id": "brampton-g-1",
+    "test": "G",
+    "name": "Former First Gulf Blvd centre: Steeles, Tomken and Hwy 410 to Clark Blvd (blog practice route)",
+    "video": null,
+    "traced": true,
+    "routeSource": "blog post (canadiancarinsurance.blogspot.com, Brampton G route 2, 2018; turn-by-turn map directions); starts at the former First Gulf Blvd centre",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/04/brampton-g-road-test-route-2-maps.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "First Gulf Blvd",
+      "at": "toward Biscayne Crescent",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Steeles Ave E",
+      "at": "First Gulf Blvd",
+      "note": "keep left to stay on Steeles"
+     },
+     {
+      "turn": "right",
+      "street": "Tomken Rd",
+      "at": "Steeles Ave E",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Wilkinson Rd",
+      "at": "Tomken Rd",
+      "note": "then come back to Tomken Rd"
+     },
+     {
+      "turn": "right",
+      "street": "Tomken Rd",
+      "at": "Wilkinson Rd",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Steeles Ave E",
+      "at": "Tomken Rd",
+      "note": "from the second lane from the left"
+     },
+     {
+      "turn": "merge",
+      "street": "Hwy 410 N",
+      "at": "Steeles Ave E ramp",
+      "note": "ramp from the right lane"
+     },
+     {
+      "turn": "exit",
+      "street": "Clark Blvd",
+      "at": "Hwy 410",
+      "note": "turn left onto Clark Blvd from the left two lanes"
+     },
+     {
+      "turn": "merge",
+      "street": "Hwy 410 S",
+      "at": "Clark Blvd",
+      "note": "toward Toronto"
+     },
+     {
+      "turn": "exit",
+      "street": "Steeles Ave E",
+      "at": "Hwy 410",
+      "note": "right onto Steeles from the right two lanes"
+     },
+     {
+      "turn": "left",
+      "street": "Kennedy Rd S",
+      "at": "Steeles Ave E",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "First Gulf Blvd",
+      "at": "Kennedy Rd S",
+      "note": null
+     },
+     {
+      "turn": "end",
+      "street": "First Gulf Blvd",
+      "at": "former DriveTest centre",
+      "note": null
+     }
+    ],
+    "manoeuvres": [
+     "highway merge (410)",
+     "highway exit (410)"
+    ],
+    "trickySpots": [
+     {
+      "where": "Steeles Ave E & Tomken Rd",
+      "why": "Left turn from a multi-lane approach; the route specifies the second lane from the left",
+      "source": "https://canadiancarinsurance.blogspot.com/2018/04/brampton-g-road-test-route-2-maps.html"
+     }
+    ]
+   },
+   {
+    "id": "brampton-g-2",
+    "test": "G",
+    "name": "Former First Gulf Blvd centre: Hwy 410 / 407 to Hurontario, back via Bartley Bull Pkwy (blog practice route)",
+    "video": null,
+    "traced": true,
+    "routeSource": "blog post (canadiancarinsurance.blogspot.com, Brampton G route 3, 2018; turn-by-turn map directions). Note: this practice route uses Hwy 407, which is a toll road",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/04/brampton-g-road-test-route-3-maps.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "First Gulf Blvd",
+      "at": "toward Biscayne Crescent",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Steeles Ave E",
+      "at": "First Gulf Blvd",
+      "note": null
+     },
+     {
+      "turn": "merge",
+      "street": "Hwy 410 S",
+      "at": "Steeles Ave E",
+      "note": "toward Hwy 407"
+     },
+     {
+      "turn": "merge",
+      "street": "Hwy 407 W",
+      "at": "Hwy 410",
+      "note": "exit from the right two lanes"
+     },
+     {
+      "turn": "exit",
+      "street": "Hurontario St",
+      "at": "Hwy 407 exit 44",
+      "note": "right onto Hurontario St"
+     },
+     {
+      "turn": "straight",
+      "street": "Main St S",
+      "at": "Hurontario St becomes Main St S",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Bartley Bull Pkwy",
+      "at": "Main St S",
+      "note": "then right again to stay on Bartley Bull Pkwy"
+     },
+     {
+      "turn": "left",
+      "street": "Erindale Crescent",
+      "at": "Bartley Bull Pkwy",
+      "note": "loop back to Bartley Bull Pkwy"
+     },
+     {
+      "turn": "left",
+      "street": "Bartley Bull Pkwy",
+      "at": "Erindale Crescent",
+      "note": "toward Golf View Dr"
+     },
+     {
+      "turn": "right",
+      "street": "Orchard Dr",
+      "at": "Bartley Bull Pkwy",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Steeles Ave E",
+      "at": "Orchard Dr",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Kennedy Rd S",
+      "at": "Steeles Ave E",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "First Gulf Blvd",
+      "at": "Kennedy Rd S",
+      "note": null
+     },
+     {
+      "turn": "end",
+      "street": "First Gulf Blvd",
+      "at": "former DriveTest centre",
+      "note": null
+     }
+    ],
+    "manoeuvres": [
+     "highway merge (410)",
+     "highway-to-highway transfer (410 to 407)",
+     "highway exit (407)"
+    ],
+    "trickySpots": []
+   },
+   {
+    "id": "brampton-g2-2",
+    "test": "G2",
+    "name": "Brampton G2 route video by T3 Times",
+    "video": {
+     "youtubeId": "GhVyRNO6HSM",
+     "url": "https://www.youtube.com/watch?v=GhVyRNO6HSM",
+     "title": "Brampton G2 (G1 Exit) Driver's Test Route - Pass Your G2 Exam On 1st Attempt - Step By Step Guide",
+     "channel": "T3 Times",
+     "channelUrl": "https://www.youtube.com/@T3Times",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "video found via a 2021 test-experience blog post that called it similar to the real test route; streets not confirmed",
+    "routeSourceUrl": "https://codingtechlife.blogspot.com/2021/07",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "brampton-g2-3",
+    "test": "G2",
+    "name": "Shoppers World (499 Main St S) G2 route 1 video, 2026",
+    "video": {
+     "youtubeId": "Uj9ZciURlCI",
+     "url": "https://www.youtube.com/watch?v=Uj9ZciURlCI",
+     "title": "NEW Brampton G2 Test Route #1 (2026) | New DriveTest Centre | 499 Main St S Brampton",
+     "channel": "CANADA DRIVING EXPERTS",
+     "channelUrl": "https://www.youtube.com/@CANADADRIVINGEXPERTS",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=Uj9ZciURlCI",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "brampton-g2-4",
+    "test": "G2",
+    "name": "Shoppers World (499 Main St S) G2 route 2 video, 2026",
+    "video": {
+     "youtubeId": "n2_eRKr_BX0",
+     "url": "https://www.youtube.com/watch?v=n2_eRKr_BX0",
+     "title": "New Brampton G2 Road Test Route #2 (2026) | NEW DriveTest Location | 499 Main St S",
+     "channel": "CANADA DRIVING EXPERTS",
+     "channelUrl": "https://www.youtube.com/@CANADADRIVINGEXPERTS",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=n2_eRKr_BX0",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "brampton-g-3",
+    "test": "G",
+    "name": "New-location G route 1 video, 2026",
+    "video": {
+     "youtubeId": "m-0bsWPbtlU",
+     "url": "https://www.youtube.com/watch?v=m-0bsWPbtlU",
+     "title": "NEW BRAMPTON G TEST ROUTE #1 (2026) – New drive test location",
+     "channel": "CANADA DRIVING EXPERTS",
+     "channelUrl": "https://www.youtube.com/@CANADADRIVINGEXPERTS",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=m-0bsWPbtlU",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "brampton-g-4",
+    "test": "G",
+    "name": "G route video, 2026 (AIAC Driving School)",
+    "video": {
+     "youtubeId": "fAq567N47Zc",
+     "url": "https://www.youtube.com/watch?v=fAq567N47Zc",
+     "title": "New Brampton G Road Test Route 2026 |  Full Route | Pass Your G Test with Expert Tips",
+     "channel": "AIAC Driving School Inc.",
+     "channelUrl": "https://www.youtube.com/@aiacdrivingschool",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=fAq567N47Zc",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "brampton-g2-5",
+    "test": "G2",
+    "name": "G2 routes 1 and 2 video, Nov 2025 (title does not say which Brampton site)",
+    "video": {
+     "youtubeId": "_tBqz4fLxkI",
+     "url": "https://www.youtube.com/watch?v=_tBqz4fLxkI",
+     "title": "Brampton G2 Road Test Route #1 & #2 (November 2025)",
+     "channel": "CANADA DRIVING EXPERTS",
+     "channelUrl": "https://www.youtube.com/@CANADADRIVINGEXPERTS",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=_tBqz4fLxkI",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "brampton-g2-6",
+    "test": "G2",
+    "name": "G2 route 2 video (Orya Driving Academy)",
+    "video": {
+     "youtubeId": "8RltxRqZ6FA",
+     "url": "https://www.youtube.com/watch?v=8RltxRqZ6FA",
+     "title": "Brampton G2 Road Test Route #2 || Pass your road test on the first attempt. ",
+     "channel": "Orya Driving Academy",
+     "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=8RltxRqZ6FA",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   }
+  ],
+  "examinerFocus": [
+   {
+    "point": "A 2021 test-taker at the Brampton centre reported a left turn out of the centre followed by a three-point turn, parallel parking, uphill parking and forward parking, and lost marks for missed blind-spot checks",
+    "source": "https://codingtechlife.blogspot.com/2021/07"
+   },
+   {
+    "point": "Written G practice routes around the old First Gulf Blvd centre lean on Hwy 410 merges and exits at Steeles Ave and Clark Blvd",
+    "source": "https://canadiancarinsurance.blogspot.com/2018/04/brampton-g-road-test-route-2-maps.html"
+   },
+   {
+    "point": "Driving schools describe two separate G2 routes from the new 499 Main St S centre (2026), so practise both rather than one loop",
+    "source": "https://www.youtube.com/watch?v=n2_eRKr_BX0"
+   }
+  ],
+  "otherSources": [
+   {
+    "title": "insauga: Getting a driver's test in Brampton just got easier (Shoppers World site opening)",
+    "url": "https://www.insauga.com/getting-a-drivers-test-in-brampton-just-got-easier/"
+   },
+   {
+    "title": "UrbanToronto forum: G road test tips (2008 posts)",
+    "url": "https://urbantoronto.ca/forum/threads/g-road-test-tips.11920/page-2"
+   }
+  ]
+ },
+ {
+  "centreSlug": "mississauga",
+  "researchedAt": "2026-12-14",
+  "searchNotes": "Searched web and YouTube-oriented queries for Mississauga (255 Longside Dr) G2 and G routes; a YouTube domain-restricted search found about 10 videos, 4 of which were verified through oEmbed and listed; watch pages were blocked, so no descriptions were read and the videos are untraced. Written routes come from canadiancarinsurance.blogspot.com (G2 route post from 2019, with turn-by-turn directions; G post from 2018 whose comments from test-takers describe streets in order). These are unofficial, several years old, and the blog says real routes vary. A recent Reddit r/Ontariodrivetest post confirms an eastbound 401 to 410 highway section on a G test.",
+  "routes": [
+   {
+    "id": "mississauga-g2-1",
+    "test": "G2",
+    "name": "Maritz, Derry and McLaughlin loop through Arrowsmith Dr and Oaktree Cir",
+    "video": null,
+    "traced": true,
+    "routeSource": "blog post (canadiancarinsurance.blogspot.com, Mississauga G2 drivetest route, 2019; described as reported by test-takers)",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2019/01/mississauga-g2-drivetest-route.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "Longside Dr",
+      "at": "DriveTest centre",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Maritz Dr",
+      "at": "Longside Dr",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Derry Rd W",
+      "at": "Maritz Dr",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "McLaughlin Rd",
+      "at": "Derry Rd W",
+      "note": "source gives the direction of travel (southwest) but not the turn wording"
+     },
+     {
+      "turn": "left",
+      "street": "Arrowsmith Dr",
+      "at": "McLaughlin Rd",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Oaktree Cir",
+      "at": "Arrowsmith Dr",
+      "note": "loop around the crescent back toward Arrowsmith Dr"
+     },
+     {
+      "turn": "right",
+      "street": "Arrowsmith Dr",
+      "at": "Oaktree Cir",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "McLaughlin Rd",
+      "at": "Arrowsmith Dr",
+      "note": "first cross street"
+     },
+     {
+      "turn": "right",
+      "street": "Derry Rd W",
+      "at": "McLaughlin Rd",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Maritz Dr",
+      "at": "Derry Rd W",
+      "note": "first cross street (Derrycrest Dr / Maritz Dr)"
+     },
+     {
+      "turn": "right",
+      "street": "Longside Dr",
+      "at": "Maritz Dr",
+      "note": null
+     },
+     {
+      "turn": "end",
+      "street": "Longside Dr",
+      "at": "DriveTest centre",
+      "note": null
+     }
+    ],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "mississauga-g-1",
+    "test": "G",
+    "name": "Courtneypark and Hurontario to Hwy 401 West, Mavis and Bancroft residential section",
+    "video": null,
+    "traced": true,
+    "routeSource": "test-taker comment (Jan 3, 2019) on the canadiancarinsurance.blogspot.com Mississauga G practice route post",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/08/mississauga-drivetest-g-practice-route.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "Longside Dr",
+      "at": "DriveTest centre",
+      "note": "leave the lot toward Maritz Dr"
+     },
+     {
+      "turn": "right",
+      "street": "Maritz Dr",
+      "at": "all-way stop",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Courtneypark Dr",
+      "at": "Maritz Dr",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Hurontario St",
+      "at": "Courtneypark Dr",
+      "note": "move to the right lane with a signal; 80 km/h"
+     },
+     {
+      "turn": "merge",
+      "street": "Hwy 401 W",
+      "at": "Hurontario St",
+      "note": null
+     },
+     {
+      "turn": "exit",
+      "street": "Mavis Rd",
+      "at": "Hwy 401",
+      "note": "left onto Mavis Rd"
+     },
+     {
+      "turn": "right",
+      "street": "Bancroft Dr",
+      "at": "Mavis Rd (by a gas station)",
+      "note": "school zone on Bancroft"
+     },
+     {
+      "turn": "left",
+      "street": "Silken Laumann Way",
+      "at": "Bancroft Dr",
+      "note": "roadside stop and three-point turn here"
+     },
+     {
+      "turn": "right",
+      "street": "Bancroft Dr",
+      "at": "Silken Laumann Way",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Mavis Rd",
+      "at": "Bancroft Dr",
+      "note": null
+     },
+     {
+      "turn": "merge",
+      "street": "Hwy 401 E",
+      "at": "Mavis Rd",
+      "note": null
+     },
+     {
+      "turn": "exit",
+      "street": "Hurontario St",
+      "at": "Hwy 401 (Hurontario / Britannia exit)",
+      "note": "left turn at the ramp end"
+     },
+     {
+      "turn": "straight",
+      "street": "Hurontario St",
+      "at": "past World Dr",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Prologis Blvd",
+      "at": "Hurontario St",
+      "note": "then straight back to the centre"
+     },
+     {
+      "turn": "end",
+      "street": "Longside Dr",
+      "at": "DriveTest centre",
+      "note": null
+     }
+    ],
+    "manoeuvres": [
+     "highway merge (401)",
+     "highway exit (401)",
+     "roadside stop",
+     "three-point turn"
+    ],
+    "trickySpots": [
+     {
+      "where": "Hurontario St lane change before the 401",
+      "why": "The commenter says you must signal and be in the right lane early or it is a fail",
+      "source": "https://canadiancarinsurance.blogspot.com/2018/08/mississauga-drivetest-g-practice-route.html"
+     },
+     {
+      "where": "Bancroft Dr school zone",
+      "why": "Speed drops to 40 km/h in the school zone",
+      "source": "https://canadiancarinsurance.blogspot.com/2018/08/mississauga-drivetest-g-practice-route.html"
+     },
+     {
+      "where": "Hwy 401 off-ramp at Hurontario St",
+      "why": "Left turn off the ramp onto a 60 km/h stretch; commenter flags it as needing care",
+      "source": "https://canadiancarinsurance.blogspot.com/2018/08/mississauga-drivetest-g-practice-route.html"
+     }
+    ]
+   },
+   {
+    "id": "mississauga-g-2",
+    "test": "G",
+    "name": "Hwy 401 East to Hwy 410 North, Derry Rd and St Barbara Blvd residential section",
+    "video": null,
+    "traced": true,
+    "routeSource": "same test-taker comment (Jan 3, 2019) describing a second route on the canadiancarinsurance.blogspot.com Mississauga G post",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/08/mississauga-drivetest-g-practice-route.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "Longside Dr",
+      "at": "DriveTest centre",
+      "note": "same start as the first route, via Maritz Dr, Courtneypark Dr and Hurontario St"
+     },
+     {
+      "turn": "merge",
+      "street": "Hwy 401 E",
+      "at": "Hurontario St",
+      "note": null
+     },
+     {
+      "turn": "merge",
+      "street": "Hwy 410 N",
+      "at": "Hwy 401",
+      "note": null
+     },
+     {
+      "turn": "exit",
+      "street": "Derry Rd",
+      "at": "Hwy 410",
+      "note": "70 km/h on Derry"
+     },
+     {
+      "turn": "straight",
+      "street": "St Barbara Blvd",
+      "at": "Derry Rd",
+      "note": "parallel park, roadside stop and three-point turn here"
+     },
+     {
+      "turn": "left",
+      "street": "Panhellenic Dr",
+      "at": "St Barbara Blvd",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "St Barbara Blvd",
+      "at": "Panhellenic Dr",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Derry Rd",
+      "at": "St Barbara Blvd",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Maritz Dr",
+      "at": "Derry Rd",
+      "note": null
+     },
+     {
+      "turn": "end",
+      "street": "Longside Dr",
+      "at": "DriveTest centre",
+      "note": null
+     }
+    ],
+    "manoeuvres": [
+     "highway merge (401)",
+     "highway-to-highway transfer (401 to 410)",
+     "highway exit (410)",
+     "parallel park",
+     "roadside stop",
+     "three-point turn"
+    ],
+    "trickySpots": [
+     {
+      "where": "Hwy 401 entrance ramp from Hurontario St",
+      "why": "Commenters had trouble reaching highway speed on the merge because of slow vehicles ahead in the acceleration lane",
+      "source": "https://canadiancarinsurance.blogspot.com/2018/08/mississauga-drivetest-g-practice-route.html"
+     }
+    ]
+   },
+   {
+    "id": "mississauga-g2-2",
+    "test": "G2",
+    "name": "Longside G2 route video (1000 HORSE POWER)",
+    "video": {
+     "youtubeId": "_PUfr1Q3gOk",
+     "url": "https://www.youtube.com/watch?v=_PUfr1Q3gOk",
+     "title": "G2 Road Test Route - Mississauga Longside DriveTest Center - G2 Test Route",
+     "channel": "1000 HORSE POWER",
+     "channelUrl": "https://www.youtube.com/@10KHORSEPOWER",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=_PUfr1Q3gOk",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "mississauga-g2-3",
+    "test": "G2",
+    "name": "G2 full route video (Evgeniy)",
+    "video": {
+     "youtubeId": "K-g9kyLx7yU",
+     "url": "https://www.youtube.com/watch?v=K-g9kyLx7yU",
+     "title": "Mississauga G2 Road Test - Full Route & Tips on How to Pass Your Driving Test",
+     "channel": "Evgeniy",
+     "channelUrl": "https://www.youtube.com/@EvgeniyC",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=K-g9kyLx7yU",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "mississauga-g-3",
+    "test": "G",
+    "name": "Longside G route video (1000 HORSE POWER)",
+    "video": {
+     "youtubeId": "NMlhmvlGuXo",
+     "url": "https://www.youtube.com/watch?v=NMlhmvlGuXo",
+     "title": "G Road Test Route Mississauga Longside DriveTest Center G Test Route",
+     "channel": "1000 HORSE POWER",
+     "channelUrl": "https://www.youtube.com/@10KHORSEPOWER",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=NMlhmvlGuXo",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "mississauga-g-4",
+    "test": "G",
+    "name": "G route video, modified 2022 (Toronto Diaries)",
+    "video": {
+     "youtubeId": "aGUmDGajjgA",
+     "url": "https://www.youtube.com/watch?v=aGUmDGajjgA",
+     "title": "Mississauga Drive Test G Route | Modified 2022 | G Test Route Mississauga",
+     "channel": "Toronto Diaries",
+     "channelUrl": "https://www.youtube.com/@torontodiaries",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=aGUmDGajjgA",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   }
+  ],
+  "examinerFocus": [
+   {
+    "point": "G tests here commonly include Hwy 401 and Hwy 410; a recent passer described an eastbound 401 merge, a lane change onto the 410 ramp and another lane change on the 410",
+    "source": "https://www.reddit.com/r/Ontariodrivetest/comments/1jril4n/passed_g_test_mississauga/mlqaawv/"
+   },
+   {
+    "point": "Test-takers report the parking task at the end can switch, e.g. reversing into a spot during the test but being asked to park forward at the finish",
+    "source": "https://canadiancarinsurance.blogspot.com/2018/08/mississauga-drivetest-g-practice-route.html"
+   },
+   {
+    "point": "Residential streets near Mavis Rd and Derry Rd are reported for the roadside stop and three-point turn",
+    "source": "https://canadiancarinsurance.blogspot.com/2018/08/mississauga-drivetest-g-practice-route.html"
+   }
+  ],
+  "otherSources": [
+   {
+    "title": "Reddit r/Ontariodrivetest: Passed! G Test Mississauga",
+    "url": "https://www.reddit.com/r/Ontariodrivetest/comments/1jril4n/passed_g_test_mississauga/mlqaawv/"
+   },
+   {
+    "title": "drivingtest.ca: Mississauga DriveTest centre page (no route info)",
+    "url": "https://www.drivingtest.ca/testing-locations/driver-examination-centre-near-me/mississauga-drivetest-centre"
+   }
+  ]
+ },
+ {
+  "centreSlug": "oakville",
+  "researchedAt": "2026-12-14",
+  "searchNotes": "Searched general web and YouTube (domain-restricted search) for Oakville (2370 Wyecroft Rd) G2 and G routes; 10 YouTube results seen, 7 verified through oEmbed (title and channel). YouTube watch pages redirected to a block page, so no video descriptions, chapters or captions could be read; all videos are untraced. Written routes come from canadiancarinsurance.blogspot.com (G2 route from 2017 with turn-by-turn directions but unnamed residential streets for the manoeuvres; G route 1 with turn-by-turn directions using the QEW/403). The blog's G route 2 is a map image only. Blog routes are unofficial and several years old.",
+  "routes": [
+   {
+    "id": "oakville-g2-1",
+    "test": "G2",
+    "name": "Wyecroft, Third Line and Kings College Dr residential loop",
+    "video": null,
+    "traced": true,
+    "routeSource": "blog post (canadiancarinsurance.blogspot.com, Oakville G2 road test route map, 2017). The residential streets used for the manoeuvres are not named in the source",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2017/09/g2-road-test-route-maps-if-you-have-not.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "Wyecroft Rd",
+      "at": "DriveTest centre, heading toward Westgate Rd",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Third Line",
+      "at": "Wyecroft Rd",
+      "note": "from the middle lane"
+     },
+     {
+      "turn": "left",
+      "street": "Kings College Dr",
+      "at": "Third Line",
+      "note": "source gives direction of travel only; turn wording not stated"
+     },
+     {
+      "turn": "straight",
+      "street": "residential streets off Kings College Dr",
+      "at": null,
+      "note": "parallel park, three-point turn and roadside stop; streets not named in the source"
+     },
+     {
+      "turn": "straight",
+      "street": "Grainer Ct",
+      "at": "toward Blacksmith Ln",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Blacksmith Ln",
+      "at": "Grainer Ct",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Kings College Dr",
+      "at": "Blacksmith Ln",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Third Line",
+      "at": "Kings College Dr",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Wyecroft Rd",
+      "at": "Third Line",
+      "note": null
+     },
+     {
+      "turn": "end",
+      "street": "Wyecroft Rd",
+      "at": "DriveTest centre",
+      "note": null
+     }
+    ],
+    "manoeuvres": [
+     "parallel park",
+     "three-point turn",
+     "roadside stop"
+    ],
+    "trickySpots": [
+     {
+      "where": "Wyecroft Rd & Third Line",
+      "why": "The left turn onto Third Line is made from the middle lane, so lane choice matters early",
+      "source": "https://canadiancarinsurance.blogspot.com/2017/09/g2-road-test-route-maps-if-you-have-not.html"
+     }
+    ]
+   },
+   {
+    "id": "oakville-g-1",
+    "test": "G",
+    "name": "Bronte Rd, Bridge Rd and Rebecca St, then QEW west to Burloak and back",
+    "video": null,
+    "traced": true,
+    "routeSource": "blog post (canadiancarinsurance.blogspot.com, G road test route maps Oakville, route 1; turn-by-turn map directions, described as reported by test-takers)",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2017/06/g-road-test-route-maps-oakville.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "Wyecroft Rd",
+      "at": "DriveTest centre, heading toward Bronte Rd",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Bronte Rd",
+      "at": "Wyecroft Rd",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Wyatt St",
+      "at": "Bronte Rd",
+      "note": null
+     },
+     {
+      "turn": "straight",
+      "street": "Bridge Rd",
+      "at": "toward Ventura Dr and Sunset Dr",
+      "note": "source does not state how Wyatt St connects to Bridge Rd"
+     },
+     {
+      "turn": "right",
+      "street": "Sunset Dr",
+      "at": "Bridge Rd",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Rebecca St",
+      "at": "Sunset Dr",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Bronte Rd",
+      "at": "Rebecca St",
+      "note": null
+     },
+     {
+      "turn": "merge",
+      "street": "QEW / Hwy 403 W",
+      "at": "Bronte Rd ramp",
+      "note": "toward Hamilton, ramp from the right lane"
+     },
+     {
+      "turn": "exit",
+      "street": "Burloak Dr",
+      "at": "exit 109",
+      "note": "left onto Burloak Dr from the left two lanes"
+     },
+     {
+      "turn": "right",
+      "street": "Harvester Rd",
+      "at": "Burloak Dr",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Appleby Line",
+      "at": "Harvester Rd",
+      "note": null
+     },
+     {
+      "turn": "merge",
+      "street": "QEW / Hwy 403 E",
+      "at": "Appleby Line ramp",
+      "note": "toward Toronto"
+     },
+     {
+      "turn": "exit",
+      "street": "Bronte Rd",
+      "at": "QEW Bronte Road exit",
+      "note": "left onto Bronte Rd from the left lane"
+     },
+     {
+      "turn": "left",
+      "street": "Wyecroft Rd",
+      "at": "Bronte Rd",
+      "note": null
+     },
+     {
+      "turn": "end",
+      "street": "Wyecroft Rd",
+      "at": "DriveTest centre",
+      "note": null
+     }
+    ],
+    "manoeuvres": [
+     "highway merge (QEW)",
+     "highway exit (QEW)"
+    ],
+    "trickySpots": []
+   },
+   {
+    "id": "oakville-g2-2",
+    "test": "G2",
+    "name": "G2 route 1 video (Canada Driving Experts, Dec 2025)",
+    "video": {
+     "youtubeId": "r_L66v9Z8zs",
+     "url": "https://www.youtube.com/watch?v=r_L66v9Z8zs",
+     "title": "Oakville G2 Road Test Route #1 (December 2025)",
+     "channel": "CANADA DRIVING EXPERTS",
+     "channelUrl": "https://www.youtube.com/@CANADADRIVINGEXPERTS",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=r_L66v9Z8zs",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "oakville-g2-3",
+    "test": "G2",
+    "name": "G2 route 2 video (Canada Driving Experts, Dec 2025)",
+    "video": {
+     "youtubeId": "K-joWaLtWyI",
+     "url": "https://www.youtube.com/watch?v=K-joWaLtWyI",
+     "title": "Oakville G2 Road Test Route #2 (December 2025)",
+     "channel": "CANADA DRIVING EXPERTS",
+     "channelUrl": "https://www.youtube.com/@CANADADRIVINGEXPERTS",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=K-joWaLtWyI",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "oakville-g2-4",
+    "test": "G2",
+    "name": "G2 route 1 of 2 video (Evgeniy)",
+    "video": {
+     "youtubeId": "03BGIH1LAig",
+     "url": "https://www.youtube.com/watch?v=03BGIH1LAig",
+     "title": "Oakville G2 Road Test (Route 1 out of 2) - Full Route & Tips on How to Pass Your Driving Test",
+     "channel": "Evgeniy",
+     "channelUrl": "https://www.youtube.com/@EvgeniyC",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=03BGIH1LAig",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "oakville-g2-5",
+    "test": "G2",
+    "name": "G2 route 2 video (Orya Driving Academy, June 2025)",
+    "video": {
+     "youtubeId": "kgHPcPSY4d8",
+     "url": "https://www.youtube.com/watch?v=kgHPcPSY4d8",
+     "title": "Oakville G2 Test Route #2 || Updated June 2nd 2025",
+     "channel": "Orya Driving Academy",
+     "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=kgHPcPSY4d8",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "oakville-g-2",
+    "test": "G",
+    "name": "G route 2 video (Orya Driving Academy, June 2025)",
+    "video": {
+     "youtubeId": "0X_CCGJzoic",
+     "url": "https://www.youtube.com/watch?v=0X_CCGJzoic",
+     "title": "Oakville G Test Route #2 || Updated June 2nd 2025",
+     "channel": "Orya Driving Academy",
+     "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=0X_CCGJzoic",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "oakville-g-3",
+    "test": "G",
+    "name": "G route 2 video (AIAC Driving School)",
+    "video": {
+     "youtubeId": "UzFS3ikIu7Y",
+     "url": "https://www.youtube.com/watch?v=UzFS3ikIu7Y",
+     "title": "Oakville G Test Route no. 2 - Full G Road Test Route with Road Test Tips",
+     "channel": "AIAC Driving School Inc.",
+     "channelUrl": "https://www.youtube.com/@aiacdrivingschool",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=UzFS3ikIu7Y",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "oakville-g-4",
+    "test": "G",
+    "name": "G route video (Team Estee Xplorer)",
+    "video": {
+     "youtubeId": "ToLLNr87j0A",
+     "url": "https://www.youtube.com/watch?v=ToLLNr87j0A",
+     "title": "Oakville Drive Centre G Road Test - Exact Route",
+     "channel": "Team Estee Xplorer",
+     "channelUrl": "https://www.youtube.com/@TeamEsteeXplorer",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=ToLLNr87j0A",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   }
+  ],
+  "examinerFocus": [
+   {
+    "point": "Written G practice routes from this centre use the QEW between Bronte Rd and Burloak Dr / Appleby Line, so expect a highway merge, lane choice for exits and a return merge toward Toronto",
+    "source": "https://canadiancarinsurance.blogspot.com/2017/06/g-road-test-route-maps-oakville.html"
+   },
+   {
+    "point": "Local driving schools publish two separate G2 routes and at least two G routes for Oakville, with versions labelled June 2025 and December 2025, which suggests routes get updated",
+    "source": "https://www.youtube.com/watch?v=r_L66v9Z8zs"
+   }
+  ],
+  "otherSources": [
+   {
+    "title": "Oakville G road test practice route 2 (map image only)",
+    "url": "http://canadiancarinsurance.blogspot.com/2018/07/oakville-g-road-test-practice-route-2.html"
+   }
+  ]
+ },
+ {
+  "centreSlug": "burlington",
+  "researchedAt": "2026-12-14",
+  "searchNotes": "Searched general web and YouTube (domain-restricted) for Burlington (1250 Brant St) G2 and G routes; about 20 YouTube results seen across two searches, 4 verified via oEmbed and listed (2026 route videos). Watch pages were blocked, so no descriptions or chapters were read and videos are untraced. Written routes from canadiancarinsurance.blogspot.com (2018): G2 route 1 and the G route have turn-by-turn directions starting on N Service Rd near Brant St, consistent with the current Brant St location. G2 route 2's page is a map image only (its image file name refers to Etobicoke, so it may be mislabelled); route 3 not read. Blog routes are unofficial and may be out of date.",
+  "routes": [
+   {
+    "id": "burlington-g2-1",
+    "test": "G2",
+    "name": "N Service Rd, Industrial St, Pettit Rd and Mountainside Dr loop",
+    "video": null,
+    "traced": true,
+    "routeSource": "blog post (canadiancarinsurance.blogspot.com, Burlington G2 route 1, 2018; turn-by-turn map directions). The source does not show the final return to the centre or where manoeuvres happen",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/01/burlington-g2-road-test-route-maps.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "test centre lot",
+      "at": null,
+      "note": "head west, then right toward N Service Rd"
+     },
+     {
+      "turn": "left",
+      "street": "N Service Rd",
+      "at": "first cross street",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Industrial St",
+      "at": "N Service Rd",
+      "note": "toward Pettit Rd"
+     },
+     {
+      "turn": "left",
+      "street": "Pettit Rd",
+      "at": "Industrial St",
+      "note": "toward Mountainside Dr"
+     },
+     {
+      "turn": "right",
+      "street": "Mountainside Dr",
+      "at": "Pettit Rd",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Fisher Ave",
+      "at": "Mountainside Dr",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Mountainside Dr",
+      "at": "first cross street off Fisher Ave",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Stanley Dr",
+      "at": "Mountainside Dr",
+      "note": "toward Industrial St"
+     },
+     {
+      "turn": "right",
+      "street": "Industrial St",
+      "at": "Stanley Dr",
+      "note": "source ends here; return to centre not described"
+     }
+    ],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "burlington-g-1",
+    "test": "G",
+    "name": "Brant St and Leighland Rd, then QEW/403 east to Walkers Line and west to Guelph Line",
+    "video": null,
+    "traced": true,
+    "routeSource": "blog post (canadiancarinsurance.blogspot.com, Burlington G road test route, 2018; turn-by-turn map directions, described as reported by test-takers)",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/01/burlington-g-road-test-route-maps.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "test centre lot",
+      "at": null,
+      "note": "head west, then right toward N Service Rd"
+     },
+     {
+      "turn": "left",
+      "street": "N Service Rd",
+      "at": "first cross street",
+      "note": "west toward Industrial St"
+     },
+     {
+      "turn": "left",
+      "street": "Brant St",
+      "at": "N Service Rd",
+      "note": "toward Churchill Ave"
+     },
+     {
+      "turn": "right",
+      "street": "Leighland Rd",
+      "at": "Brant St",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Ryckman Common",
+      "at": "Leighland Rd",
+      "note": "loop back to Leighland Rd"
+     },
+     {
+      "turn": "left",
+      "street": "Leighland Rd",
+      "at": "Ryckman Common",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Brant St",
+      "at": "first cross street",
+      "note": null
+     },
+     {
+      "turn": "merge",
+      "street": "Hwy 403 E / QEW",
+      "at": "Brant St ramp",
+      "note": "toward Toronto"
+     },
+     {
+      "turn": "exit",
+      "street": "Walkers Line",
+      "at": "exit 105",
+      "note": "right lane; right onto Walkers Line from the right two lanes"
+     },
+     {
+      "turn": "left",
+      "street": "Harvester Rd",
+      "at": "Walkers Line",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Fraser Dr",
+      "at": "Harvester Rd",
+      "note": "then a left and straight on streets the source does not name, back toward Walkers Line"
+     },
+     {
+      "turn": "right",
+      "street": "Walkers Line",
+      "at": null,
+      "note": null
+     },
+     {
+      "turn": "merge",
+      "street": "QEW / Hwy 403 W",
+      "at": "Walkers Line ramp",
+      "note": "toward Hamilton"
+     },
+     {
+      "turn": "exit",
+      "street": "Guelph Line",
+      "at": "QEW",
+      "note": "right onto Guelph Line"
+     },
+     {
+      "turn": "right",
+      "street": "North Service Rd ramp",
+      "at": "Guelph Line",
+      "note": "slight right"
+     },
+     {
+      "turn": "left",
+      "street": "N Service Rd",
+      "at": null,
+      "note": "back toward the start"
+     },
+     {
+      "turn": "end",
+      "street": "test centre",
+      "at": null,
+      "note": null
+     }
+    ],
+    "manoeuvres": [
+     "highway merge (QEW/403)",
+     "highway exit (QEW/403)"
+    ],
+    "trickySpots": []
+   },
+   {
+    "id": "burlington-g2-2",
+    "test": "G2",
+    "name": "G2 route 1 video, 2026 (Canada Driving Experts)",
+    "video": {
+     "youtubeId": "_0XDKMNmlG4",
+     "url": "https://www.youtube.com/watch?v=_0XDKMNmlG4",
+     "title": "Burlington G2 Road Test Route #1 (2026)",
+     "channel": "CANADA DRIVING EXPERTS",
+     "channelUrl": "https://www.youtube.com/@CANADADRIVINGEXPERTS",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=_0XDKMNmlG4",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "burlington-g2-3",
+    "test": "G2",
+    "name": "G2 route 2 video, 2026 (Canada Driving Experts)",
+    "video": {
+     "youtubeId": "MJ4MP_Aajd8",
+     "url": "https://www.youtube.com/watch?v=MJ4MP_Aajd8",
+     "title": "Burlington G2 Road Test Route #2 (2026)",
+     "channel": "CANADA DRIVING EXPERTS",
+     "channelUrl": "https://www.youtube.com/@CANADADRIVINGEXPERTS",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=MJ4MP_Aajd8",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "burlington-g-2",
+    "test": "G",
+    "name": "G route 1 video, 2026 (Canada Driving Experts)",
+    "video": {
+     "youtubeId": "45ZL_zeGWXU",
+     "url": "https://www.youtube.com/watch?v=45ZL_zeGWXU",
+     "title": "Burlington Full G Road Test Route 1 (2026) | Real DriveTest Route + Highway Tips",
+     "channel": "CANADA DRIVING EXPERTS",
+     "channelUrl": "https://www.youtube.com/@CANADADRIVINGEXPERTS",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=45ZL_zeGWXU",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "burlington-g-3",
+    "test": "G",
+    "name": "G route 2 video, 2026 (Canada Driving Experts)",
+    "video": {
+     "youtubeId": "dOCK71XpG7o",
+     "url": "https://www.youtube.com/watch?v=dOCK71XpG7o",
+     "title": "Burlington Full G Road Test Route #2 (2026) | Real DriveTest Route + Highway Tips",
+     "channel": "CANADA DRIVING EXPERTS",
+     "channelUrl": "https://www.youtube.com/@CANADADRIVINGEXPERTS",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=dOCK71XpG7o",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   }
+  ],
+  "examinerFocus": [
+   {
+    "point": "Written G practice routes from Burlington use the QEW/403 in both directions, with exits at Walkers Line and Guelph Line, so expect two separate merges and lane choice for exits",
+    "source": "https://canadiancarinsurance.blogspot.com/2018/01/burlington-g-road-test-route-maps.html"
+   },
+   {
+    "point": "Driving schools publish two distinct 2026 G2 routes and two 2026 G routes for Burlington",
+    "source": "https://www.youtube.com/watch?v=MJ4MP_Aajd8"
+   }
+  ],
+  "otherSources": [
+   {
+    "title": "Burlington G2 route 2 (map image only; image file name refers to Etobicoke)",
+    "url": "https://canadiancarinsurance.blogspot.com/2018/01/burlington-g2-road-test-route-2-maps.html"
+   }
+  ]
+ },
+ {
+  "centreSlug": "newmarket",
+  "researchedAt": "2026-12-14",
+  "searchNotes": "Searched general web and YouTube (domain-restricted) for Newmarket (320 Harry Walker Pkwy S) G2 and G routes; about 10 YouTube results seen, 3 verified via oEmbed and listed. Watch pages were blocked, so no descriptions were read and videos are untraced. Written routes from canadiancarinsurance.blogspot.com (G2 route, and G route 1 with turn-by-turn directions using Hwy 404). Blog routes are unofficial and several years old; Orya Driving Academy's video titles indicate at least three G2 routes exist.",
+  "routes": [
+   {
+    "id": "newmarket-g2-1",
+    "test": "G2",
+    "name": "Stackhouse, Leslie and Gorham with residential section off Carlson Dr / Sparrow Rd",
+    "video": null,
+    "traced": true,
+    "routeSource": "blog post (canadiancarinsurance.blogspot.com, Newmarket G2 road test route map, 2018). Residential streets for the manoeuvres are not named",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/01/newmarket-g2-road-test-route-maps.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "Harry Walker Pkwy S",
+      "at": "DriveTest centre, heading north",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Stackhouse Rd",
+      "at": "Harry Walker Pkwy S",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Leslie St",
+      "at": "Stackhouse Rd",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Gorham St",
+      "at": "Leslie St",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Carlson Dr",
+      "at": "Gorham St",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Sparrow Rd",
+      "at": "first left off Carlson Dr",
+      "note": "nearby residential streets used for parallel park, three-point turn and roadside stop"
+     },
+     {
+      "turn": "right",
+      "street": "Carlson Dr",
+      "at": "Sparrow Rd",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Gorham St",
+      "at": "Carlson Dr",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Crowder Blvd",
+      "at": "Gorham St",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Leslie St",
+      "at": "Crowder Blvd",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Gorham St",
+      "at": "Leslie St",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Harry Walker Pkwy S",
+      "at": "Gorham St",
+      "note": null
+     },
+     {
+      "turn": "end",
+      "street": "Harry Walker Pkwy S",
+      "at": "DriveTest centre",
+      "note": null
+     }
+    ],
+    "manoeuvres": [
+     "parallel park",
+     "three-point turn",
+     "roadside stop"
+    ],
+    "trickySpots": []
+   },
+   {
+    "id": "newmarket-g-1",
+    "test": "G",
+    "name": "Davis Dr, Huron Heights residential section, then Hwy 404 north to Green Lane and back",
+    "video": null,
+    "traced": true,
+    "routeSource": "blog post (canadiancarinsurance.blogspot.com, G road test route maps Newmarket, route 1; turn-by-turn map directions)",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2017/06/g-road-test-route-maps-newmarket.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "Harry Walker Pkwy S",
+      "at": "DriveTest centre, heading north toward Gorham St",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Davis Dr",
+      "at": "Harry Walker Pkwy S",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Huron Heights Dr",
+      "at": "Davis Dr",
+      "note": "continues as Waratah Ave"
+     },
+     {
+      "turn": "right",
+      "street": "Leslie Valley Dr",
+      "at": "Waratah Ave",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Luesby Ln",
+      "at": "Leslie Valley Dr",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Krista Ct",
+      "at": "Luesby Ln",
+      "note": "three-point turn"
+     },
+     {
+      "turn": "left",
+      "street": "Luesby Ln",
+      "at": "Krista Ct",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Leslie Valley Dr",
+      "at": "Luesby Ln",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Waratah Ave",
+      "at": "Leslie Valley Dr",
+      "note": "continues as Huron Heights Dr"
+     },
+     {
+      "turn": "left",
+      "street": "Davis Dr",
+      "at": "Huron Heights Dr",
+      "note": null
+     },
+     {
+      "turn": "merge",
+      "street": "Hwy 404 N",
+      "at": "Davis Dr ramp",
+      "note": "ramp from the right lane"
+     },
+     {
+      "turn": "exit",
+      "street": "Green Lane E",
+      "at": "Hwy 404",
+      "note": "left onto Green Lane E from the middle lane"
+     },
+     {
+      "turn": "merge",
+      "street": "Hwy 404 S",
+      "at": "Green Lane E ramp",
+      "note": "toward Toronto"
+     },
+     {
+      "turn": "exit",
+      "street": "Davis Dr",
+      "at": "exit 51",
+      "note": "right onto Davis Dr W from the middle lane"
+     },
+     {
+      "turn": "left",
+      "street": "Harry Walker Pkwy S",
+      "at": "first cross street",
+      "note": null
+     },
+     {
+      "turn": "end",
+      "street": "Harry Walker Pkwy S",
+      "at": "DriveTest centre",
+      "note": null
+     }
+    ],
+    "manoeuvres": [
+     "three-point turn",
+     "highway merge (404)",
+     "highway exit (404)"
+    ],
+    "trickySpots": [
+     {
+      "where": "Hwy 404 N off-ramp at Green Lane E",
+      "why": "Left turn off the ramp from a middle lane, then holding the middle lane on Green Lane before the return ramp",
+      "source": "https://canadiancarinsurance.blogspot.com/2017/06/g-road-test-route-maps-newmarket.html"
+     }
+    ]
+   },
+   {
+    "id": "newmarket-g2-2",
+    "test": "G2",
+    "name": "G2 full route video (Evgeniy)",
+    "video": {
+     "youtubeId": "6ROngSMVDD8",
+     "url": "https://www.youtube.com/watch?v=6ROngSMVDD8",
+     "title": "Newmarket G2 Road Test - Full Route & Tips on How to Pass Your Driving Test",
+     "channel": "Evgeniy",
+     "channelUrl": "https://www.youtube.com/@EvgeniyC",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=6ROngSMVDD8",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "newmarket-g2-3",
+    "test": "G2",
+    "name": "G2 route 3 video (Orya Driving Academy)",
+    "video": {
+     "youtubeId": "CCtE08_A-MI",
+     "url": "https://www.youtube.com/watch?v=CCtE08_A-MI",
+     "title": "Newmarket G2 Test Route #3",
+     "channel": "Orya Driving Academy",
+     "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=CCtE08_A-MI",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "newmarket-g-2",
+    "test": "G",
+    "name": "G route 2 video (Orya Driving Academy)",
+    "video": {
+     "youtubeId": "KBgiDfsFxkk",
+     "url": "https://www.youtube.com/watch?v=KBgiDfsFxkk",
+     "title": "Newmarket G Road Test Route #2 || Get your G license on the first try.",
+     "channel": "Orya Driving Academy",
+     "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=KBgiDfsFxkk",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   }
+  ],
+  "examinerFocus": [
+   {
+    "point": "Written G practice route uses Hwy 404 between Davis Dr and Green Lane, so expect a merge, an exit with lane choice and a second merge back south",
+    "source": "https://canadiancarinsurance.blogspot.com/2017/06/g-road-test-route-maps-newmarket.html"
+   }
+  ],
+  "otherSources": [
+   {
+    "title": "Newmarket G route 2 (blog)",
+    "url": "https://canadiancarinsurance.blogspot.ca/2018/03/newmarket-g-road-test-route-maps-route-2.html"
+   },
+   {
+    "title": "Newmarket G route 3 (blog)",
+    "url": "https://canadiancarinsurance.blogspot.ca/2018/03/newmarket-g-road-test-route-maps-route-3.html"
+   }
+  ]
+ },
+ {
+  "centreSlug": "oshawa",
+  "researchedAt": "2026-12-14",
+  "searchNotes": "Searched general web and YouTube (domain-restricted) for Oshawa (Midtown Mall, 200 John St W) G2 and G routes; about 20 YouTube results seen, 4 verified via oEmbed and listed. Watch pages were blocked, so no descriptions were read and videos are untraced. One search result title refers to a temporary Oshawa location at some point, so older videos may start elsewhere. Written routes from canadiancarinsurance.blogspot.com (2018): both start by turning onto John St W, consistent with the current Midtown Mall site. Blog routes are unofficial and may be out of date.",
+  "routes": [
+   {
+    "id": "oshawa-g2-1",
+    "test": "G2",
+    "name": "John St W, Park Rd S and Frontenac Ave to the Grenfell St residential section",
+    "video": null,
+    "traced": true,
+    "routeSource": "blog post (canadiancarinsurance.blogspot.com, Oshawa G2 road test route map, 2018)",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/01/oshawa-g2-road-test-route-2-map.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "John St W",
+      "at": "DriveTest centre",
+      "note": "turn right out of the centre"
+     },
+     {
+      "turn": "left",
+      "street": "Park Rd S",
+      "at": "John St W",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Frontenac Ave",
+      "at": "Park Rd S",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Grenfell St",
+      "at": "Frontenac Ave",
+      "note": "residential area for parallel park, roadside stop and three-point turn"
+     },
+     {
+      "turn": "straight",
+      "street": "Grenfell St",
+      "at": null,
+      "note": "back on Grenfell St heading north"
+     },
+     {
+      "turn": "left",
+      "street": "King St W",
+      "at": "Grenfell St",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Park Rd S",
+      "at": "King St W",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "John St W",
+      "at": "Park Rd S",
+      "note": "centre is on the left"
+     },
+     {
+      "turn": "end",
+      "street": "John St W",
+      "at": "DriveTest centre",
+      "note": null
+     }
+    ],
+    "manoeuvres": [
+     "parallel park",
+     "roadside stop",
+     "three-point turn"
+    ],
+    "trickySpots": []
+   },
+   {
+    "id": "oshawa-g-1",
+    "test": "G",
+    "name": "Park Rd S, Simcoe St S and Drew St to Hwy 401 (exits 415 and 418), back via Bloor and Simcoe",
+    "video": null,
+    "traced": true,
+    "routeSource": "blog post (canadiancarinsurance.blogspot.com, Oshawa G road test route map, 2018). The source calls the highway the Hwy of Heroes, the name of this stretch of Hwy 401",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/01/oshawag-road-test-route-maps.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "John St W",
+      "at": "DriveTest centre",
+      "note": "turn right out of the centre"
+     },
+     {
+      "turn": "left",
+      "street": "Park Rd S",
+      "at": "John St W",
+      "note": "drive about seven blocks"
+     },
+     {
+      "turn": "left",
+      "street": "Tresane St",
+      "at": "Park Rd S",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Cubert St",
+      "at": "Tresane St",
+      "note": "then an immediate left"
+     },
+     {
+      "turn": "left",
+      "street": "Mill St",
+      "at": "Cubert St",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Simcoe St S",
+      "at": "Mill St",
+      "note": "cross Elena Ave"
+     },
+     {
+      "turn": "left",
+      "street": "First Ave",
+      "at": "Simcoe St S",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Drew St",
+      "at": "First Ave",
+      "note": "leads to the highway entrance"
+     },
+     {
+      "turn": "merge",
+      "street": "Hwy 401 (Highway of Heroes)",
+      "at": "Drew St",
+      "note": null
+     },
+     {
+      "turn": "exit",
+      "street": "Stevenson Rd S",
+      "at": "exit 415",
+      "note": "left onto Stevenson Rd S"
+     },
+     {
+      "turn": "merge",
+      "street": "Hwy 401 (Highway of Heroes)",
+      "at": "Stevenson Rd S",
+      "note": null
+     },
+     {
+      "turn": "exit",
+      "street": "Bloor St E",
+      "at": "exit 418",
+      "note": "right onto Bloor St E"
+     },
+     {
+      "turn": "right",
+      "street": "Simcoe St S",
+      "at": "Bloor St E",
+      "note": "north to John St W"
+     },
+     {
+      "turn": "left",
+      "street": "John St W",
+      "at": "Simcoe St S",
+      "note": null
+     },
+     {
+      "turn": "end",
+      "street": "John St W",
+      "at": "DriveTest centre",
+      "note": "right into the centre"
+     }
+    ],
+    "manoeuvres": [
+     "highway merge (401)",
+     "highway exit (401)"
+    ],
+    "trickySpots": []
+   },
+   {
+    "id": "oshawa-g2-2",
+    "test": "G2",
+    "name": "G2 routes 1 to 3 video (Orya Driving Academy)",
+    "video": {
+     "youtubeId": "TllaFVFmZCw",
+     "url": "https://www.youtube.com/watch?v=TllaFVFmZCw",
+     "title": "Oshawa G2 Road Test Routes #1,#2 and #3 || Guaranteed Pass. ",
+     "channel": "Orya Driving Academy",
+     "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=TllaFVFmZCw",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "oshawa-g2-3",
+    "test": "G2",
+    "name": "G2 full route video (Evgeniy)",
+    "video": {
+     "youtubeId": "aRbC8jtAE4c",
+     "url": "https://www.youtube.com/watch?v=aRbC8jtAE4c",
+     "title": "Oshawa G2 Road Test - Full Route & Tips on How to Pass Your Driving Test",
+     "channel": "Evgeniy",
+     "channelUrl": "https://www.youtube.com/@EvgeniyC",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=aRbC8jtAE4c",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "oshawa-g-2",
+    "test": "G",
+    "name": "G full route video (Evgeniy)",
+    "video": {
+     "youtubeId": "yCt1G3Ca-k0",
+     "url": "https://www.youtube.com/watch?v=yCt1G3Ca-k0",
+     "title": "Oshawa G Full Road Test - Full Route & Tips on How to Pass Your Driving Test",
+     "channel": "Evgeniy",
+     "channelUrl": "https://www.youtube.com/@EvgeniyC",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=yCt1G3Ca-k0",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "oshawa-g-3",
+    "test": "G",
+    "name": "G route 2 video, Oct 2025 (Next Step Driving)",
+    "video": {
+     "youtubeId": "mmYDY-kTV0Q",
+     "url": "https://www.youtube.com/watch?v=mmYDY-kTV0Q",
+     "title": "Oshawa G Drive test route - 2, October 2025 HD 4k",
+     "channel": "Next Step Driving",
+     "channelUrl": "https://www.youtube.com/@NextStepDriving",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=mmYDY-kTV0Q",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   }
+  ],
+  "examinerFocus": [
+   {
+    "point": "Written G practice route from Oshawa includes two separate Hwy 401 entries and exits (around exits 415 and 418), so short highway hops with quick merges are likely",
+    "source": "https://canadiancarinsurance.blogspot.com/2018/01/oshawag-road-test-route-maps.html"
+   },
+   {
+    "point": "Orya Driving Academy lists three distinct G2 routes for Oshawa",
+    "source": "https://www.youtube.com/watch?v=TllaFVFmZCw"
+   }
+  ],
+  "otherSources": []
+ },
+ {
+  "centreSlug": "toronto-downsview",
+  "researchedAt": "2026-12-14",
+  "searchNotes": "Searched general web and YouTube (domain-restricted) for Downsview (37 Carl Hall Rd) G2 and G routes; about 10 YouTube results seen, 3 verified via oEmbed and listed. Watch pages were blocked, so no descriptions were read and videos are untraced. Written routes from canadiancarinsurance.blogspot.com (2018): G2 route 1 (text partly garbled on the page, but the street order is clear) and the G route via Allen Rd, Hwy 401 and Keele St. G2 route 2 on that blog is behind a paywalled GPS page. Tricky-spot notes also from a 2026 DriveZee driving school article. All written routes are unofficial and may be out of date.",
+  "routes": [
+   {
+    "id": "toronto-downsview-g2-1",
+    "test": "G2",
+    "name": "Carl Hall, John Drury and Sheppard to the St Regis Crescent residential loop",
+    "video": null,
+    "traced": true,
+    "routeSource": "blog post (canadiancarinsurance.blogspot.com, Downsview G2 route 1, 2018; turn-by-turn map directions, some lines garbled on the page)",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/01/downsview-g2-road-test-route-maps.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "Carl Hall Rd",
+      "at": "DriveTest centre, heading west toward John Drury Dr",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "John Drury Dr",
+      "at": "Carl Hall Rd",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Sheppard Ave W",
+      "at": "John Drury Dr",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Tuscan Gate",
+      "at": "Sheppard Ave W",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "St Regis Crescent S",
+      "at": "Tuscan Gate",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "St Regis Crescent N",
+      "at": "St Regis Crescent S",
+      "note": "toward Bakersfield St"
+     },
+     {
+      "turn": "right",
+      "street": "Bakersfield St",
+      "at": "St Regis Crescent N",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "St Regis Crescent S",
+      "at": "Bakersfield St",
+      "note": "roadside stop, three-point turn and parallel park around 156 St Regis Crescent S"
+     },
+     {
+      "turn": "right",
+      "street": "Bakersfield St",
+      "at": "St Regis Crescent S",
+      "note": "south toward Sheppard Ave W"
+     },
+     {
+      "turn": "right",
+      "street": "Sheppard Ave W",
+      "at": "Bakersfield St",
+      "note": "turn direction partly garbled in the source"
+     },
+     {
+      "turn": "left",
+      "street": "John Drury Dr",
+      "at": "Sheppard Ave W",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Carl Hall Rd",
+      "at": "John Drury Dr",
+      "note": null
+     },
+     {
+      "turn": "end",
+      "street": "Carl Hall Rd",
+      "at": "DriveTest centre",
+      "note": null
+     }
+    ],
+    "manoeuvres": [
+     "roadside stop",
+     "three-point turn",
+     "parallel park"
+    ],
+    "trickySpots": [
+     {
+      "where": "Sheppard Ave W",
+      "why": "Posted 50 km/h but traffic often runs faster; candidates either creep or speed to keep up",
+      "source": "https://drivezee.ca/?p=2434"
+     }
+    ]
+   },
+   {
+    "id": "toronto-downsview-g-1",
+    "test": "G",
+    "name": "Sheppard and Allen Rd to Hwy 401 west, Keele St and the Victory Dr / Agate Rd residential section",
+    "video": null,
+    "traced": true,
+    "routeSource": "blog post (canadiancarinsurance.blogspot.com, Downsview G road test route maps, 2018; turn-by-turn map directions)",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/01/downsview-g-road-test-route-maps.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "Carl Hall Rd",
+      "at": "DriveTest centre, heading west",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "John Drury Dr",
+      "at": "Carl Hall Rd",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Sheppard Ave W",
+      "at": "John Drury Dr",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Allen Rd",
+      "at": "Sheppard Ave W",
+      "note": "toward Transit Rd"
+     },
+     {
+      "turn": "merge",
+      "street": "Hwy 401 W",
+      "at": "Allen Rd ramp",
+      "note": null
+     },
+     {
+      "turn": "exit",
+      "street": "Keele St",
+      "at": "Hwy 401 Keele Street exit",
+      "note": "right two lanes, keep right onto Keele St N"
+     },
+     {
+      "turn": "left",
+      "street": "Victory Dr",
+      "at": "Keele St",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Agate Rd",
+      "at": "Victory Dr",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Hallsport Crescent",
+      "at": "Agate Rd",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Agate Rd",
+      "at": "Hallsport Crescent",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Victory Dr",
+      "at": "Agate Rd",
+      "note": "first cross street"
+     },
+     {
+      "turn": "left",
+      "street": "Keele St",
+      "at": "Victory Dr",
+      "note": "north toward Paxtonia Blvd"
+     },
+     {
+      "turn": "right",
+      "street": "Sheppard Ave W",
+      "at": "Keele St",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "John Drury Dr",
+      "at": "Sheppard Ave W",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Carl Hall Rd",
+      "at": "John Drury Dr",
+      "note": null
+     },
+     {
+      "turn": "end",
+      "street": "Carl Hall Rd",
+      "at": "DriveTest centre",
+      "note": null
+     }
+    ],
+    "manoeuvres": [
+     "highway merge (401)",
+     "highway exit (401)"
+    ],
+    "trickySpots": [
+     {
+      "where": "Hwy 401 W entrance from Allen Rd",
+      "why": "The route merges onto Hwy 401 W and then needs the right two lanes for the Keele St exit, so the merge and the lane change come in quick succession",
+      "source": "https://canadiancarinsurance.blogspot.com/2018/01/downsview-g-road-test-route-maps.html"
+     }
+    ]
+   },
+   {
+    "id": "toronto-downsview-g2-2",
+    "test": "G2",
+    "name": "G2 route 1 video, 2026 (Canada Driving Experts)",
+    "video": {
+     "youtubeId": "DFWuGA7RiEY",
+     "url": "https://www.youtube.com/watch?v=DFWuGA7RiEY",
+     "title": "Downsview G2 Road Test Route #1 (2026)",
+     "channel": "CANADA DRIVING EXPERTS",
+     "channelUrl": "https://www.youtube.com/@CANADADRIVINGEXPERTS",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=DFWuGA7RiEY",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "toronto-downsview-g2-3",
+    "test": "G2",
+    "name": "G2 route 2 video (Orya Driving Academy)",
+    "video": {
+     "youtubeId": "WedZmhxsHho",
+     "url": "https://www.youtube.com/watch?v=WedZmhxsHho",
+     "title": "Downsview G2 Road Test Route #2 || Pass your road test on the first try.",
+     "channel": "Orya Driving Academy",
+     "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=WedZmhxsHho",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "toronto-downsview-g-2",
+    "test": "G",
+    "name": "G route video (1000 HORSE POWER)",
+    "video": {
+     "youtubeId": "-rU7gbRiSgM",
+     "url": "https://www.youtube.com/watch?v=-rU7gbRiSgM",
+     "title": "G Test Route Toronto Downsview DriveTest Center Route",
+     "channel": "1000 HORSE POWER",
+     "channelUrl": "https://www.youtube.com/@10KHORSEPOWER",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=-rU7gbRiSgM",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   }
+  ],
+  "examinerFocus": [
+   {
+    "point": "A driving school notes a 30 km/h zone right outside the centre's lot and frequent TTC bus interaction near the test area",
+    "source": "https://drivezee.ca/?p=2434"
+   },
+   {
+    "point": "Holding the posted speed on Sheppard Ave W despite faster traffic is called out as a common problem",
+    "source": "https://drivezee.ca/?p=2434"
+   }
+  ],
+  "otherSources": [
+   {
+    "title": "DriveZee: Toronto G2 Road Test Routes, toughest intersections and tips (2026)",
+    "url": "https://drivezee.ca/?p=2434"
+   },
+   {
+    "title": "Downsview G2 route 2 (blog, directions behind a paid GPS page)",
+    "url": "https://canadiancarinsurance.blogspot.com/2018/01/downsview-g2-road-test-route-2-maps.html"
+   }
+  ]
+ },
+ {
+  "centreSlug": "toronto-etobicoke",
+  "researchedAt": "2026-12-14",
+  "searchNotes": "Searched general web and YouTube (domain-restricted) for Etobicoke (5555 Eglinton Ave W) G2 and G routes; about 10 YouTube results seen, 4 verified via oEmbed and listed. Watch pages were blocked, so no descriptions were read and videos are untraced. Written routes from canadiancarinsurance.blogspot.com: G2 route 1 (2018) through the Explorer Dr / Matheson Blvd E / Shuttle Dr business area just west of the centre, and a route with a Hwy 427 section on a page whose title says G2 exit (i.e. G test) though its text also calls it a G2 test; it is recorded here as G because it includes a highway. Etobicoke G2 route 2 page not read. Tricky-spot notes also from a 2026 DriveZee driving school article. Written routes are unofficial and may be out of date.",
+  "routes": [
+   {
+    "id": "toronto-etobicoke-g2-1",
+    "test": "G2",
+    "name": "Eglinton, Explorer Dr and Matheson Blvd E loop with Shuttle Dr manoeuvres",
+    "video": null,
+    "traced": true,
+    "routeSource": "blog post (canadiancarinsurance.blogspot.com, G2 road test route 1 in Etobicoke, 2018)",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/01/g2-road-test-route-1-in-etobicoke.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "DriveTest centre lot",
+      "at": null,
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Eglinton Ave W",
+      "at": "centre exit",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Explorer Dr",
+      "at": "Eglinton Ave W",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Matheson Blvd E",
+      "at": "Explorer Dr",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Shuttle Dr",
+      "at": "Matheson Blvd E",
+      "note": "parallel park, three-point turn and roadside stop on the streets here"
+     },
+     {
+      "turn": "right",
+      "street": "Matheson Blvd E",
+      "at": "Shuttle Dr",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Orbitor Dr",
+      "at": "Matheson Blvd E",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Skymark Ave",
+      "at": "Orbitor Dr",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Satellite Dr",
+      "at": "Skymark Ave",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Eglinton Ave W",
+      "at": "Satellite Dr",
+      "note": "back to the centre"
+     },
+     {
+      "turn": "end",
+      "street": "Eglinton Ave W",
+      "at": "DriveTest centre",
+      "note": null
+     }
+    ],
+    "manoeuvres": [
+     "parallel park",
+     "three-point turn",
+     "roadside stop"
+    ],
+    "trickySpots": [
+     {
+      "where": "Eglinton Ave W",
+      "why": "Wide, fast arterial; left turns onto it from side streets need careful gap judgement",
+      "source": "https://drivezee.ca/?p=2434"
+     }
+    ]
+   },
+   {
+    "id": "toronto-etobicoke-g-1",
+    "test": "G",
+    "name": "Renforth, Eringate and Odessa residential section, Burnhamthorpe to Hwy 427 north and back on Eglinton",
+    "video": null,
+    "traced": true,
+    "routeSource": "blog post (canadiancarinsurance.blogspot.com, G road test route maps Etobicoke; turn-by-turn map directions; page title says G2 exit, text inconsistent)",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2017/06/g-road-test-route-maps-etobicoke.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "Eglinton Ave W",
+      "at": "heading northeast toward Satellite Dr",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Renforth Dr",
+      "at": "Eglinton Ave W",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Eringate Dr",
+      "at": "Renforth Dr",
+      "note": "east toward Odessa Ave"
+     },
+     {
+      "turn": "right",
+      "street": "Odessa Ave",
+      "at": "Eringate Dr",
+      "note": "loop back north to Eringate Dr"
+     },
+     {
+      "turn": "right",
+      "street": "Eringate Dr",
+      "at": "Odessa Ave",
+      "note": "keep left for Burnhamthorpe Rd E"
+     },
+     {
+      "turn": "left",
+      "street": "Burnhamthorpe Rd",
+      "at": "Eringate Dr",
+      "note": "from the left two lanes, heading east"
+     },
+     {
+      "turn": "merge",
+      "street": "Hwy 427 N",
+      "at": "Burnhamthorpe Rd ramp",
+      "note": "right lane for the ramp; keep left following signs for Hwy 27"
+     },
+     {
+      "turn": "right",
+      "street": "Eglinton Ave W",
+      "at": "Hwy 427 / Hwy 27",
+      "note": "southwest toward Renforth Dr and Orbitor Dr"
+     },
+     {
+      "turn": "left",
+      "street": "DriveTest centre",
+      "at": "Eglinton Ave W",
+      "note": null
+     },
+     {
+      "turn": "end",
+      "street": "Eglinton Ave W",
+      "at": "DriveTest centre",
+      "note": null
+     }
+    ],
+    "manoeuvres": [
+     "highway merge (427)",
+     "highway exit (427)"
+    ],
+    "trickySpots": [
+     {
+      "where": "Hwy 427 and Hwy 401 entrances near the centre",
+      "why": "A driving school flags heavy traffic around these highway entrances",
+      "source": "https://drivezee.ca/?p=2434"
+     }
+    ]
+   },
+   {
+    "id": "toronto-etobicoke-g2-2",
+    "test": "G2",
+    "name": "G2 route video, 2026 (Canada Driving Experts)",
+    "video": {
+     "youtubeId": "bFZyy5G_O7o",
+     "url": "https://www.youtube.com/watch?v=bFZyy5G_O7o",
+     "title": "Etobicoke G2 Road Test Route 2026| Real Test Tips ",
+     "channel": "CANADA DRIVING EXPERTS",
+     "channelUrl": "https://www.youtube.com/@CANADADRIVINGEXPERTS",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=bFZyy5G_O7o",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "toronto-etobicoke-g2-3",
+    "test": "G2",
+    "name": "G2 routes 1 and 2 video (Orya Driving Academy)",
+    "video": {
+     "youtubeId": "GjMqZk993Zc",
+     "url": "https://www.youtube.com/watch?v=GjMqZk993Zc",
+     "title": "Etobicoke G2 Road Test Routes #1 & #2| Guaranteed Pass. ",
+     "channel": "Orya Driving Academy",
+     "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=GjMqZk993Zc",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "toronto-etobicoke-g-2",
+    "test": "G",
+    "name": "G route 2 video, 2026 (Canada Driving Experts)",
+    "video": {
+     "youtubeId": "GBvVlR1yi7o",
+     "url": "https://www.youtube.com/watch?v=GBvVlR1yi7o",
+     "title": "Etobicoke Full G Road Test Route #2 Full Practice (2026)",
+     "channel": "CANADA DRIVING EXPERTS",
+     "channelUrl": "https://www.youtube.com/@CANADADRIVINGEXPERTS",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=GBvVlR1yi7o",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "toronto-etobicoke-g-3",
+    "test": "G",
+    "name": "G route video (1000 HORSE POWER)",
+    "video": {
+     "youtubeId": "ABQ5fqVKPD4",
+     "url": "https://www.youtube.com/watch?v=ABQ5fqVKPD4",
+     "title": "G TEST Route Etobicoke Centennial Park  DriveTest Centre",
+     "channel": "1000 HORSE POWER ",
+     "channelUrl": "https://www.youtube.com/@10KHORSEPOWER",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=ABQ5fqVKPD4",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   }
+  ],
+  "examinerFocus": [
+   {
+    "point": "A driving school recommends practising Eglinton Ave W between Renforth Dr and Mill Rd, and residential streets off Renforth Dr or Burnhamthorpe Rd",
+    "source": "https://drivezee.ca/?p=2434"
+   },
+   {
+    "point": "School and park traffic around Centennial Park is flagged as something to watch",
+    "source": "https://drivezee.ca/?p=2434"
+   }
+  ],
+  "otherSources": [
+   {
+    "title": "DriveZee: Toronto G2 Road Test Routes, toughest intersections and tips (2026)",
+    "url": "https://drivezee.ca/?p=2434"
+   },
+   {
+    "title": "Etobicoke G2 route 2 (blog, not read)",
+    "url": "https://canadiancarinsurance.blogspot.ca/2018/01/g2-road-test-route-2-in-etobicoke.html"
+   }
+  ]
+ },
+ {
+  "centreSlug": "toronto-metro-east",
+  "researchedAt": "2026-12-14",
+  "searchNotes": "Searched general web and YouTube (domain-restricted) for Metro East (1448 Lawrence Ave E) G2 and G routes; about 20 YouTube results seen, 4 verified via oEmbed and listed (one more, lZgsyg68BIo, failed oEmbed and was left out). Watch pages were blocked, so no descriptions were read and videos are untraced. Written routes from canadiancarinsurance.blogspot.com (2018): a G2 route (its written directions stop partway, inside the residential area west of Victoria Park Ave) and a G route using the Don Valley Pkwy between Lawrence Ave E and York Mills Rd. Tricky-spot notes also from a 2026 DriveZee article and a 2008 UrbanToronto forum post. Written routes are unofficial and may be out of date.",
+  "routes": [
+   {
+    "id": "toronto-metro-east-g2-1",
+    "test": "G2",
+    "name": "Lawrence Ave E and Victoria Park to the Sloane Ave / Wyndcliff Crescent residential area (partial)",
+    "video": null,
+    "traced": true,
+    "routeSource": "blog post (canadiancarinsurance.blogspot.com, Metro East G2 road test route maps, 2018; turn-by-turn map directions). The written directions end partway; the return to the centre is not described",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/01/metro-east-g2-road-test-route-maps.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "DriveTest centre lot",
+      "at": "heading south toward Lawrence Ave E",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Lawrence Ave E",
+      "at": "centre exit",
+      "note": "east toward Victoria Park Ave"
+     },
+     {
+      "turn": "right",
+      "street": "Victoria Park Ave",
+      "at": "Lawrence Ave E",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Sloane Ave",
+      "at": "Victoria Park Ave",
+      "note": "west toward Prestbury St"
+     },
+     {
+      "turn": "right",
+      "street": "Wyndcliff Crescent",
+      "at": "Sloane Ave",
+      "note": "toward Cobham Crescent"
+     },
+     {
+      "turn": "right",
+      "street": "Teak Ave",
+      "at": "Wyndcliff Crescent",
+      "note": "toward Carnforth Rd"
+     },
+     {
+      "turn": "left",
+      "street": "Carnforth Rd",
+      "at": "Teak Ave",
+      "note": "source directions end here"
+     }
+    ],
+    "manoeuvres": [],
+    "trickySpots": [
+     {
+      "where": "Lawrence Ave E at the centre exit",
+      "why": "Busy arterial; pulling out and settling into the right lane is one of the first things assessed",
+      "source": "https://drivezee.ca/?p=2434"
+     }
+    ]
+   },
+   {
+    "id": "toronto-metro-east-g-1",
+    "test": "G",
+    "name": "Lawrence and Underhill Dr loop, then Don Valley Pkwy north to York Mills and back south",
+    "video": null,
+    "traced": true,
+    "routeSource": "blog post (canadiancarinsurance.blogspot.com, Metro East G road test route maps, 2018; turn-by-turn map directions)",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2018/01/metro-east-g-road-test-route-maps.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "DriveTest centre lot",
+      "at": "heading west toward Lawrence Ave E",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Lawrence Ave E",
+      "at": "centre exit",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Underhill Dr",
+      "at": "Lawrence Ave E",
+      "note": "north toward Roanoke Rd"
+     },
+     {
+      "turn": "left",
+      "street": "Roanoke Rd",
+      "at": "first cross street",
+      "note": "east toward Nordic Pl"
+     },
+     {
+      "turn": "right",
+      "street": "Underhill Dr",
+      "at": "Roanoke Rd",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Lawrence Ave E",
+      "at": "Underhill Dr",
+      "note": "west; right lane for the DVP ramp"
+     },
+     {
+      "turn": "merge",
+      "street": "Don Valley Pkwy N",
+      "at": "Lawrence Ave E ramp",
+      "note": null
+     },
+     {
+      "turn": "exit",
+      "street": "York Mills Rd",
+      "at": "Don Valley Pkwy",
+      "note": "left onto York Mills Rd"
+     },
+     {
+      "turn": "left",
+      "street": "Don Valley Pkwy S ramp",
+      "at": "York Mills Rd",
+      "note": null
+     },
+     {
+      "turn": "merge",
+      "street": "Don Valley Pkwy S",
+      "at": "York Mills Rd",
+      "note": null
+     },
+     {
+      "turn": "exit",
+      "street": "Lawrence Ave E",
+      "at": "Don Valley Pkwy",
+      "note": "exit toward Victoria Park Ave, merge onto Lawrence Ave E heading east"
+     },
+     {
+      "turn": "end",
+      "street": "Lawrence Ave E",
+      "at": "toward Old Lawrence Ave",
+      "note": "source ends here"
+     }
+    ],
+    "manoeuvres": [
+     "highway merge (Don Valley Pkwy)",
+     "highway exit (Don Valley Pkwy)"
+    ],
+    "trickySpots": [
+     {
+      "where": "Don Valley Pkwy entrance ramp",
+      "why": "A 2008 forum post relays a test-taker's account that merging onto the DVP on the 'Vic Park' test route was a bit tricky (the post does not give a centre address)",
+      "source": "https://urbantoronto.ca/forum/threads/g-road-test-tips.11920/page-2"
+     }
+    ]
+   },
+   {
+    "id": "toronto-metro-east-g2-2",
+    "test": "G2",
+    "name": "G2 route 1 video (Orya Driving Academy)",
+    "video": {
+     "youtubeId": "GdKcsyzhHwM",
+     "url": "https://www.youtube.com/watch?v=GdKcsyzhHwM",
+     "title": "Metro East G2 Road Test Route #1|| Pass your G2 test first try ",
+     "channel": "Orya Driving Academy",
+     "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=GdKcsyzhHwM",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "toronto-metro-east-g2-3",
+    "test": "G2",
+    "name": "G2 full route video (Evgeniy)",
+    "video": {
+     "youtubeId": "Wpy8uPntoTQ",
+     "url": "https://www.youtube.com/watch?v=Wpy8uPntoTQ",
+     "title": "Metro East G2 Road Test - Full Exam with Route & Tips on How to Pass Your Driving Test in Toronto",
+     "channel": "Evgeniy",
+     "channelUrl": "https://www.youtube.com/@EvgeniyC",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=Wpy8uPntoTQ",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "toronto-metro-east-g-2",
+    "test": "G",
+    "name": "G route 1 video (Orya Driving Academy)",
+    "video": {
+     "youtubeId": "gqO8qix4w78",
+     "url": "https://www.youtube.com/watch?v=gqO8qix4w78",
+     "title": "Metro East G Road Test Route #1|| Pass your G test first try ",
+     "channel": "Orya Driving Academy",
+     "channelUrl": "https://www.youtube.com/@oryadrivingacademy",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=gqO8qix4w78",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "toronto-metro-east-g-3",
+    "test": "G",
+    "name": "G route 1 video, Sept 2025 (Proficient Driving Academy)",
+    "video": {
+     "youtubeId": "GYwWbAIsu8s",
+     "url": "https://www.youtube.com/watch?v=GYwWbAIsu8s",
+     "title": "Toronto Metro East G Road Test Route # 1 || Updated September 15/2025",
+     "channel": "Proficient Driving Academy",
+     "channelUrl": "https://www.youtube.com/@ProficientDrivingAcademy",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=GYwWbAIsu8s",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   }
+  ],
+  "examinerFocus": [
+   {
+    "point": "G routes from this centre have used the Don Valley Pkwy rather than the 401; practise short-ramp merges and exits at Lawrence Ave E and York Mills Rd",
+    "source": "https://canadiancarinsurance.blogspot.com/2018/01/metro-east-g-road-test-route-maps.html"
+   },
+   {
+    "point": "A driving school names Pharmacy Ave and Birchmount Rd as possible return roads on G2 routes",
+    "source": "https://drivezee.ca/?p=2434"
+   }
+  ],
+  "otherSources": [
+   {
+    "title": "DriveZee: Toronto G2 Road Test Routes, toughest intersections and tips (2026)",
+    "url": "https://drivezee.ca/?p=2434"
+   },
+   {
+    "title": "UrbanToronto forum: G road test tips (2008 posts)",
+    "url": "https://urbantoronto.ca/forum/threads/g-road-test-tips.11920/page-2"
+   }
+  ]
+ },
+ {
+  "centreSlug": "toronto-port-union",
+  "researchedAt": "2026-12-14",
+  "searchNotes": "Searched general web and YouTube (domain-restricted) for Port Union (91 Rylander Blvd) G2 and G routes; about 10 YouTube results seen, 5 verified via oEmbed and listed across two searches (avDJ5KWfqeI could not be checked because of fetch rate limits and was left out). Watch pages were blocked, so no descriptions were read and videos are untraced. Driving-school video titles indicate at least four G2 routes in 2026. The canadiancarinsurance.blogspot.com Port Union G2 page could not be fetched (client error). The G route page was read; its directions mix map summary lines with turns, so only the clearly ordered parts are traced and the ambiguous bits are flagged in notes. Tricky-spot notes also from a 2026 DriveZee article. Written routes are unofficial and may be out of date.",
+  "routes": [
+   {
+    "id": "toronto-port-union-g-1",
+    "test": "G",
+    "name": "Rylander, Sheppard and the Dean Park / Braymore residential area, then Hwy 401 west to Morningside and back east",
+    "video": null,
+    "traced": true,
+    "routeSource": "blog post (canadiancarinsurance.blogspot.com, G road test route maps Port Union; turn-by-turn map directions, partly garbled; the final turns back into the centre are not named)",
+    "routeSourceUrl": "https://canadiancarinsurance.blogspot.com/2017/06/g-road-test-route-maps-port-union.html",
+    "steps": [
+     {
+      "turn": "start",
+      "street": "Rylander Blvd",
+      "at": "DriveTest centre, heading north",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Rylander Blvd",
+      "at": "first cross street",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Durnford Rd",
+      "at": "Rylander Blvd",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Sheppard Ave E",
+      "at": "Durnford Rd",
+      "note": "source summarises the next stretch as passing Braymore Blvd, Sudbury Hall Dr and Dean Park Rd toward Meadowvale Rd"
+     },
+     {
+      "turn": "left",
+      "street": "Idagrove Gate",
+      "at": null,
+      "note": "source does not state which road Idagrove Gate is reached from"
+     },
+     {
+      "turn": "right",
+      "street": "Braymore Blvd",
+      "at": "Idagrove Gate",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Lovel Ave",
+      "at": "Braymore Blvd",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Dean Park Rd",
+      "at": "Lovel Ave",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Sudbury Hall Dr",
+      "at": "Dean Park Rd",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Dean Park Rd",
+      "at": "Sudbury Hall Dr",
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Meadowvale Rd",
+      "at": null,
+      "note": null
+     },
+     {
+      "turn": "merge",
+      "street": "Hwy 401 W",
+      "at": "Meadowvale Rd ramp",
+      "note": "ramp from the right lane"
+     },
+     {
+      "turn": "exit",
+      "street": "Morningside Ave",
+      "at": "exit 387",
+      "note": "second lane from the right for the exit, then left onto Morningside Ave"
+     },
+     {
+      "turn": "merge",
+      "street": "Hwy 401 E",
+      "at": "Morningside Ave ramp",
+      "note": "toward Kingston, right lane"
+     },
+     {
+      "turn": "exit",
+      "street": "Kingston Rd",
+      "at": "Hwy 401 exit toward Hwy 2 E",
+      "note": "right two lanes for the exit, then left onto Kingston Rd"
+     },
+     {
+      "turn": "left",
+      "street": "Sheppard Ave E",
+      "at": "Kingston Rd",
+      "note": "then back to Kingston Rd"
+     },
+     {
+      "turn": "right",
+      "street": "Kingston Rd",
+      "at": null,
+      "note": null
+     },
+     {
+      "turn": "right",
+      "street": "Rylander Blvd",
+      "at": "Kingston Rd",
+      "note": null
+     },
+     {
+      "turn": "left",
+      "street": "Carlisle Crescent",
+      "at": "Rylander Blvd",
+      "note": "last two turns into the centre are not named in the source"
+     },
+     {
+      "turn": "end",
+      "street": "Rylander Blvd",
+      "at": "DriveTest centre",
+      "note": null
+     }
+    ],
+    "manoeuvres": [
+     "highway merge (401)",
+     "highway exit (401)"
+    ],
+    "trickySpots": [
+     {
+      "where": "Hwy 401 W exit 387 to Morningside Ave",
+      "why": "The exit is taken from the second lane from the right, so the lane position has to be set up before the exit",
+      "source": "https://canadiancarinsurance.blogspot.com/2017/06/g-road-test-route-maps-port-union.html"
+     },
+     {
+      "where": "Hwy 401 entrance ramps near the centre",
+      "why": "A driving school flags high-speed merging near these ramps",
+      "source": "https://drivezee.ca/?p=2434"
+     }
+    ]
+   },
+   {
+    "id": "toronto-port-union-g2-1",
+    "test": "G2",
+    "name": "G2 route 1 video, 2026 (Canada Driving Experts)",
+    "video": {
+     "youtubeId": "iQkxfCYspQs",
+     "url": "https://www.youtube.com/watch?v=iQkxfCYspQs",
+     "title": "Port Union G2 Test Route #1 (2026)",
+     "channel": "CANADA DRIVING EXPERTS",
+     "channelUrl": "https://www.youtube.com/@CANADADRIVINGEXPERTS",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=iQkxfCYspQs",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "toronto-port-union-g2-2",
+    "test": "G2",
+    "name": "G2 route 2 video, 2026 (Canada Driving Experts)",
+    "video": {
+     "youtubeId": "FjW3KXD74mQ",
+     "url": "https://www.youtube.com/watch?v=FjW3KXD74mQ",
+     "title": "Port Union G2 Road Test Route #2 (2026)",
+     "channel": "CANADA DRIVING EXPERTS",
+     "channelUrl": "https://www.youtube.com/@CANADADRIVINGEXPERTS",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=FjW3KXD74mQ",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "toronto-port-union-g2-3",
+    "test": "G2",
+    "name": "G2 route 4 video, 2026 (Canada Driving Experts)",
+    "video": {
+     "youtubeId": "yxnkVgGchQM",
+     "url": "https://www.youtube.com/watch?v=yxnkVgGchQM",
+     "title": "Port Union G2 Test Route #4 (2026)",
+     "channel": "CANADA DRIVING EXPERTS",
+     "channelUrl": "https://www.youtube.com/@CANADADRIVINGEXPERTS",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=yxnkVgGchQM",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "toronto-port-union-g-2",
+    "test": "G",
+    "name": "G route 1 video, 2026 (Canada Driving Experts)",
+    "video": {
+     "youtubeId": "zAI_09ZGeL8",
+     "url": "https://www.youtube.com/watch?v=zAI_09ZGeL8",
+     "title": "Port Union Full G Road Test Route #1 (2026)",
+     "channel": "CANADA DRIVING EXPERTS",
+     "channelUrl": "https://www.youtube.com/@CANADADRIVINGEXPERTS",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=zAI_09ZGeL8",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   },
+   {
+    "id": "toronto-port-union-g-3",
+    "test": "G",
+    "name": "G route 2 video, 2026 (Canada Driving Experts)",
+    "video": {
+     "youtubeId": "MQkgA_0FaeE",
+     "url": "https://www.youtube.com/watch?v=MQkgA_0FaeE",
+     "title": "Port Union Full G Road Test Route #2 (2026)",
+     "channel": "CANADA DRIVING EXPERTS",
+     "channelUrl": "https://www.youtube.com/@CANADADRIVINGEXPERTS",
+     "published": null,
+     "verified": true
+    },
+    "traced": false,
+    "routeSource": "YouTube video (title and channel confirmed via oEmbed); description, chapters and captions could not be read because YouTube watch pages were blocked to the fetcher, so streets are not confirmed",
+    "routeSourceUrl": "https://www.youtube.com/watch?v=MQkgA_0FaeE",
+    "steps": [],
+    "manoeuvres": [],
+    "trickySpots": []
+   }
+  ],
+  "examinerFocus": [
+   {
+    "point": "A driving school says holding lane position and a steady speed on wide, lightly used suburban roads like Rylander Blvd and Sheppard Ave E is harder than it looks",
+    "source": "https://drivezee.ca/?p=2434"
+   },
+   {
+    "point": "The three-point turn is reported to be done on a quiet residential street",
+    "source": "https://drivezee.ca/?p=2434"
+   },
+   {
+    "point": "Driving schools publish four separate 2026 G2 routes for this centre, so practise more than one loop",
+    "source": "https://www.youtube.com/watch?v=yxnkVgGchQM"
+   }
+  ],
+  "otherSources": [
+   {
+    "title": "DriveZee: Toronto G2 Road Test Routes, toughest intersections and tips (2026)",
+    "url": "https://drivezee.ca/?p=2434"
+   },
+   {
+    "title": "Port Union G route 2 (blog, not read)",
+    "url": "https://canadiancarinsurance.blogspot.ca/2018/03/port-union-g-road-test-route-2-maps.html"
+   },
+   {
+    "title": "Port Union G route 3 (blog, not read)",
+    "url": "https://canadiancarinsurance.blogspot.ca/2018/03/port-union-g-road-test-route-3-maps.html"
+   }
+  ]
+ }
+]

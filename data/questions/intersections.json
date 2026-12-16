@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "int-001",
+    "section": "rules",
+    "topic": "right-of-way",
+    "question": "Two vehicles reach an uncontrolled intersection at the same moment, and the other car is on your right. Who should go first?",
+    "options": [
+      "You go first because you are on its left",
+      "The car on your right goes first",
+      "The larger of the two vehicles goes first",
+      "Whichever driver signals first goes first"
+    ],
+    "answer": 1,
+    "explanation": "With no signs or lights and a tie in arrival, the driver on the left yields to the driver on the right. Size and signalling earn no priority.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections"
+  },
+  {
+    "id": "int-002",
+    "section": "rules",
+    "topic": "right-of-way",
+    "question": "At an uncontrolled intersection, a car coming from your left clearly arrived before you did. What should happen?",
+    "options": [
+      "The car that arrived first goes first",
+      "You go first since it came from your left",
+      "You go first if you are driving straight",
+      "The car turning left must always wait"
+    ],
+    "answer": 0,
+    "explanation": "The yield-to-the-right rule only breaks ties. When one vehicle gets there first, it has the right-of-way, whichever side it came from.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections"
+  },
+  {
+    "id": "int-003",
+    "section": "rules",
+    "topic": "right-of-way",
+    "question": "Which description fits an uncontrolled intersection?",
+    "options": [
+      "It has a yield sign on just one of its roads",
+      "It has signals that flash amber all night",
+      "It has a stop sign on the side street only",
+      "It has no stop signs, yield signs or lights"
+    ],
+    "answer": 3,
+    "explanation": "An intersection is uncontrolled when nothing (no lights, stop signs or yield signs) tells drivers who goes. These are usually on quiet roads and need extra care.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections"
+  },
+  {
+    "id": "int-004",
+    "section": "rules",
+    "topic": "right-of-way",
+    "question": "You have signalled a left turn at an intersection. What right does your signal give you?",
+    "options": [
+      "None; you still wait until the way is clear",
+      "Priority over oncoming cars that go straight",
+      "The right to turn before pedestrians cross",
+      "Priority over any vehicle stopped behind you"
+    ],
+    "answer": 0,
+    "explanation": "A signal only tells others what you plan to do. It never gives you the right-of-way, so you still have to wait for a safe gap.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections"
+  },
+  {
+    "id": "int-005",
+    "section": "rules",
+    "topic": "right-of-way",
+    "question": "On a plain green light you want to turn left, but oncoming cars are approaching. What must you do?",
+    "options": [
+      "Turn ahead of them since you reached it first",
+      "Turn quickly before the oncoming cars get too close",
+      "Turn as long as your signal has been flashing",
+      "Wait for them to pass or turn, then go when clear"
+    ],
+    "answer": 3,
+    "explanation": "On a plain green you have no priority for a left turn. Let approaching traffic go through or turn and let pedestrians in your path finish crossing first.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections"
+  },
+  {
+    "id": "int-006",
+    "section": "rules",
+    "topic": "right-of-way",
+    "question": "You are turning right on a green light. A pedestrian is crossing the road you are turning onto. What do you do?",
+    "options": [
+      "Wait for the pedestrian to finish crossing your path",
+      "Turn behind the pedestrian if there seems to be room",
+      "Sound your horn so the pedestrian hurries across",
+      "Turn first, because your light is green as well"
+    ],
+    "answer": 0,
+    "explanation": "Drivers turning on a green must yield to pedestrians crossing in or approaching their path. A green light does not let you cut through a crosswalk in use.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections"
+  },
+  {
+    "id": "int-007",
+    "section": "rules",
+    "topic": "right-of-way",
+    "question": "You are driving out of a private driveway onto a city street. Who must you yield to?",
+    "options": [
+      "Only the traffic coming toward you from the left side",
+      "Only people on foot, as cars must let you out",
+      "Traffic on the street and people on the sidewalk",
+      "Nobody, as long as your signal is turned on"
+    ],
+    "answer": 2,
+    "explanation": "When entering a road from a driveway or private road, you give way both to vehicles on the road and to pedestrians on the sidewalk you cross.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections"
+  },
+  {
+    "id": "int-008",
+    "section": "rules",
+    "topic": "right-of-way",
+    "question": "You arrive at an intersection where the traffic lights are completely dark because of a power failure. How should you treat it?",
+    "options": [
+      "Like a flashing amber, slowing but not stopping",
+      "Like a green light for the busier of the roads",
+      "Like an all-way stop, stopping before you go",
+      "Like a red light that you must wait out fully"
+    ],
+    "answer": 2,
+    "explanation": "With the signals out, stop and treat the intersection as an all-way stop: yield to vehicles already in it and to those coming from your right.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "int-009",
+    "section": "rules",
+    "topic": "right-of-way",
+    "question": "You are about to turn right on a green light. A cyclist is riding straight through in the bike lane on your right. What should you do?",
+    "options": [
+      "Turn first, since the cyclist must yield to you",
+      "Speed up so you turn ahead of the cyclist",
+      "Let the cyclist go through before you turn",
+      "Sound the horn and then make the turn"
+    ],
+    "answer": 2,
+    "explanation": "Check your right blind spot before a right turn and let cyclists, mopeds and limited-speed motorcycles go straight through first.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-010",
+    "section": "rules",
+    "topic": "right-of-way",
+    "question": "Your light is green, but traffic on the main road is backed up through the far side of the intersection. What should you do if you are going straight?",
+    "options": [
+      "Stop before the intersection until there is room",
+      "Move into the intersection and wait there for space",
+      "Go ahead since your light is green anyway",
+      "Change lanes inside the intersection to pass"
+    ],
+    "answer": 0,
+    "explanation": "If traffic ahead blocks the intersection, stay back and wait until it clears so you do not end up stuck across it. This rule is aimed at through traffic, not turns.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections"
+  },
+  {
+    "id": "int-011",
+    "section": "rules",
+    "topic": "stop-signs",
+    "question": "At an intersection with stop signs on every corner, who gets to go first?",
+    "options": [
+      "The vehicle going straight on the wider road",
+      "The vehicle that is turning right",
+      "The first vehicle to come to a full stop",
+      "The vehicle with the most people inside"
+    ],
+    "answer": 2,
+    "explanation": "At an all-way stop, the order is set by who came to a complete stop first.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections"
+  },
+  {
+    "id": "int-012",
+    "section": "rules",
+    "topic": "stop-signs",
+    "question": "At an all-way stop, you and a car on your right come to a full stop at the same time. Who should go?",
+    "options": [
+      "You go first since it is on your right",
+      "The car on your right goes first",
+      "Whoever is turning left goes first",
+      "Whoever has the bigger vehicle goes"
+    ],
+    "answer": 1,
+    "explanation": "When two vehicles stop together at an all-way stop, the driver on the left yields to the one on the right.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections"
+  },
+  {
+    "id": "int-013",
+    "section": "rules",
+    "topic": "stop-signs",
+    "question": "What must you do at a stop sign when no other traffic or pedestrians are in sight?",
+    "options": [
+      "Slow down to a crawl and roll on through it",
+      "Stop only if the sign has a white stop line",
+      "Treat it like a yield sign and keep moving through",
+      "Come to a full stop, then go when it is clear"
+    ],
+    "answer": 3,
+    "explanation": "A stop sign always requires a complete stop, even when the road looks empty. Only then may you go, once the way is clear.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections"
+  },
+  {
+    "id": "int-014",
+    "section": "rules",
+    "topic": "stop-signs",
+    "question": "You stop at a stop sign. The cross street has no signs and a car is coming along it. What must you do?",
+    "options": [
+      "Pull out, because you have already stopped",
+      "Wait until it passes, since it does not stop",
+      "Pull out if the car is turning at its light",
+      "Wave it through, then pull out right behind"
+    ],
+    "answer": 1,
+    "explanation": "At a two-way stop, the cross traffic has no sign and does not stop. Stopping does not give you priority; you go only once the way is clear.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections"
+  },
+  {
+    "id": "int-015",
+    "section": "rules",
+    "topic": "stop-signs",
+    "question": "What does a yield sign require you to do?",
+    "options": [
+      "Stop fully every time, even when it is clear",
+      "Keep your speed; cross traffic must let you in",
+      "Slow down, stop if needed, and go when clear",
+      "Stop only if a pedestrian is waiting to cross"
+    ],
+    "answer": 2,
+    "explanation": "A yield sign means you give way to traffic and pedestrians, slowing or stopping as needed. You only have to stop when someone has the right-of-way ahead of you.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections"
+  },
+  {
+    "id": "int-016",
+    "section": "rules",
+    "topic": "stop-signs",
+    "question": "What does a flashing red light over an intersection mean?",
+    "options": [
+      "Stop fully, then go when it is safe",
+      "Slow down and go through carefully",
+      "Stop only if cross traffic is near",
+      "Wait there until it turns to green"
+    ],
+    "answer": 0,
+    "explanation": "A flashing red signal is treated like a stop sign: come to a complete stop and proceed only when it is safe.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "int-017",
+    "section": "rules",
+    "topic": "traffic-lights",
+    "question": "What does a solid green light allow you to do?",
+    "options": [
+      "Go without checking for vehicles or people",
+      "Go straight only, with turns not allowed",
+      "Go after yielding to anyone already crossing",
+      "Go only after a brief stop at the stop line"
+    ],
+    "answer": 2,
+    "explanation": "On a green you may go straight or turn, but you must first yield to vehicles and pedestrians already in the intersection, and to pedestrians crossing when you turn.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "int-018",
+    "section": "rules",
+    "topic": "traffic-lights",
+    "question": "The light turns amber as you approach. What is the correct action?",
+    "options": [
+      "Speed up so you clear the intersection before red shows",
+      "Stop if you can do it safely; if not, go with care",
+      "Stop at once, even if a hard brake is needed",
+      "Keep going, as amber means the same as green"
+    ],
+    "answer": 1,
+    "explanation": "Amber warns that red is coming. Stop if you can safely; if you are too close to stop safely, continue through with caution.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "int-019",
+    "section": "rules",
+    "topic": "traffic-lights",
+    "question": "As you approach, you notice the light ahead has been green for a long time. What should you be ready to do?",
+    "options": [
+      "Speed up to beat the change",
+      "Change lanes to get through",
+      "Stop if it changes to amber",
+      "Flash your lights to warn others"
+    ],
+    "answer": 2,
+    "explanation": "A green that has been on for a while may change soon, so be prepared to stop when it turns amber.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-through-intersections"
+  },
+  {
+    "id": "int-020",
+    "section": "rules",
+    "topic": "traffic-lights",
+    "question": "What must you do at a solid red light when you are going straight?",
+    "options": [
+      "Stop, then go if no cross traffic is coming",
+      "Slow down and go if the crossing is empty",
+      "Stop only when cars are crossing in front",
+      "Stop fully and wait for green and a clear path"
+    ],
+    "answer": 3,
+    "explanation": "A red light means stop completely and stay stopped until the light turns green and the intersection is clear.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "int-021",
+    "section": "rules",
+    "topic": "traffic-lights",
+    "question": "How many demerit points does running a red light carry in Ontario?",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "Ontario lists running a red light at 3 demerit points, plus a fine.",
+    "sourceUrl": "https://www.ontario.ca/page/driving-near-pedestrian-crossovers-and-school-crossings"
+  },
+  {
+    "id": "int-022",
+    "section": "rules",
+    "topic": "traffic-lights",
+    "question": "What does a flashing green light or advance green arrow allow you to do?",
+    "options": [
+      "Turn left, go straight or turn right from the proper lane",
+      "Only turn right while all the oncoming traffic stays stopped",
+      "Only go straight; left turns wait for a later light",
+      "Make a U-turn ahead of all oncoming traffic"
+    ],
+    "answer": 0,
+    "explanation": "An advance green lets you turn left, go straight or turn right from the proper lane while oncoming traffic faces a red.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "int-023",
+    "section": "rules",
+    "topic": "traffic-lights",
+    "question": "A pedestrian waits at the curb when your light shows a flashing green. There is no pedestrian signal. What is true?",
+    "options": [
+      "The pedestrian has priority and may cross now",
+      "The pedestrian should not start crossing yet",
+      "The pedestrian may cross if they push a button",
+      "You must stop and wave the pedestrian across"
+    ],
+    "answer": 1,
+    "explanation": "Pedestrians must not cross on a flashing green or a left-turn green arrow unless a pedestrian signal tells them to.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "int-024",
+    "section": "rules",
+    "topic": "traffic-lights",
+    "question": "You are in the left-turn lane facing a red light with a green left arrow. What may you do?",
+    "options": [
+      "Turn left only once oncoming traffic stops fully",
+      "Turn left, as oncoming left-turners may also do",
+      "Go straight through or turn left as you choose",
+      "Wait, because the red light means you must stop"
+    ],
+    "answer": 1,
+    "explanation": "A green left arrow with a red light lets you turn left from the left-turn lane. Oncoming drivers may have their own arrow and turn at the same time.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "int-025",
+    "section": "rules",
+    "topic": "traffic-lights",
+    "question": "During a left turn on a green arrow, the arrow changes to amber before you start turning. What should you do?",
+    "options": [
+      "Start the turn quickly before the arrow ends",
+      "Turn, since the amber arrow means go slower",
+      "Pull past the stop line and wait for a gap",
+      "Do not start the turn; stop if you safely can"
+    ],
+    "answer": 3,
+    "explanation": "An amber arrow means the green for other traffic is about to come. Don't begin your turn: stop if you can safely, or finish it with care if you cannot stop.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "int-026",
+    "section": "rules",
+    "topic": "traffic-lights",
+    "question": "At a fully protected left turn, your green arrow has ended and through traffic now has a green light. What may you do?",
+    "options": [
+      "Turn left once the oncoming cars leave you a big gap",
+      "Turn left if you signal before the stop line",
+      "Turn left from the through lane instead of waiting",
+      "Not start a left turn; wait for the next arrow"
+    ],
+    "answer": 3,
+    "explanation": "At a fully protected left turn, left-turners get a red once through traffic gets its green. You may not begin a left turn then.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "int-027",
+    "section": "rules",
+    "topic": "traffic-lights",
+    "question": "You are waiting in the intersection to turn left on a green, and the light turns red before a gap appears. What should you do?",
+    "options": [
+      "Back up behind the stop line right away",
+      "Stay in the intersection until next green",
+      "Go straight instead of making the turn",
+      "Finish the turn once it is safe to do so"
+    ],
+    "answer": 3,
+    "explanation": "If the light changes while you are already in the intersection, complete your turn when it is safe rather than staying there or reversing.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "int-028",
+    "section": "rules",
+    "topic": "traffic-lights",
+    "question": "What does a flashing amber light over an intersection mean?",
+    "options": [
+      "Go through with caution",
+      "Stop fully, then go on",
+      "Pedestrians only may go",
+      "The light will go red"
+    ],
+    "answer": 0,
+    "explanation": "A flashing amber signal warns you to approach and drive through with care. It does not require a stop.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "int-029",
+    "section": "rules",
+    "topic": "traffic-lights",
+    "question": "Above the regular lights you see a dark round signal showing a white vertical bar. What does it mean?",
+    "options": [
+      "All traffic may go straight through the junction",
+      "Pedestrians may start crossing in all directions",
+      "Transit vehicles may go; others must yield to them",
+      "Cyclists get a head start before the green light"
+    ],
+    "answer": 2,
+    "explanation": "That is a transit priority signal. It lets buses or streetcars go straight or turn while conflicting traffic faces red, and others must yield to them.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "int-030",
+    "section": "rules",
+    "topic": "traffic-lights",
+    "question": "A pedestrian began crossing on a walk signal, and the signal now shows a flashing hand while they are still in the road. What must you do?",
+    "options": [
+      "Go, since the flashing hand ends their turn",
+      "Sound your horn so they speed up to the curb",
+      "Drive around them if there is enough space",
+      "Let them finish crossing before you move"
+    ],
+    "answer": 3,
+    "explanation": "Pedestrians already crossing keep the right-of-way when the hand appears; the signal only tells new pedestrians not to start.",
+    "sourceUrl": "https://www.ontario.ca/book/export/html/139819"
+  },
+  {
+    "id": "int-031",
+    "section": "rules",
+    "topic": "traffic-lights",
+    "question": "When may you turn right on a red light in Ontario?",
+    "options": [
+      "Without stopping, as long as no traffic is coming",
+      "Only when a green right-turn arrow is also showing",
+      "Never, as all turns must wait for the green light",
+      "After a full stop when clear, unless a sign forbids it"
+    ],
+    "answer": 3,
+    "explanation": "Right turns on red are allowed unless a sign prohibits them, but only after a complete stop and once the way is clear.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "int-032",
+    "section": "rules",
+    "topic": "traffic-lights",
+    "question": "You have stopped at a red light to turn right. A pedestrian is crossing the road you will enter. What do you do?",
+    "options": [
+      "Wait for the pedestrian to clear your path",
+      "Turn now, as red-light turns have priority",
+      "Turn into the far lane to go around them",
+      "Creep forward to show you are about to go"
+    ],
+    "answer": 0,
+    "explanation": "A right turn on red is only allowed when the way is clear. You must yield to pedestrians and other traffic first.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "int-033",
+    "section": "rules",
+    "topic": "traffic-lights",
+    "question": "When is a left turn on a red light allowed in Ontario?",
+    "options": [
+      "From a two-way road onto a one-way road",
+      "From a one-way road onto a one-way road",
+      "From any road if no traffic is coming",
+      "Never, under any conditions at all"
+    ],
+    "answer": 1,
+    "explanation": "A left on red is legal only from a one-way road onto another one-way road, after a full stop and once the way is clear.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-034",
+    "section": "rules",
+    "topic": "turns",
+    "question": "Where should you start and finish a right turn on a road with no special markings?",
+    "options": [
+      "In the centre of the road you leave",
+      "Close to the right side of the road",
+      "Close to the centre line of the road",
+      "In whichever lane has the least traffic"
+    ],
+    "answer": 1,
+    "explanation": "Unless signs or markings say otherwise, begin and end a right turn close to the right side, finishing in the right-hand lane of the new road.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-035",
+    "section": "rules",
+    "topic": "turns",
+    "question": "You turn left from a two-way road onto another two-way road. Which lanes should you use?",
+    "options": [
+      "From the right curb lane into the left curb lane",
+      "From the lane by the centre line into the lane right of it",
+      "From the lane by the centre line into the right curb lane",
+      "From any lane into whichever lane is the most open"
+    ],
+    "answer": 1,
+    "explanation": "Turn from the lane nearest the centre line into the lane just right of the new road's centre line, then move to the curb lane when it is safe.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-036",
+    "section": "rules",
+    "topic": "turns",
+    "question": "You turn left from a two-way road onto a one-way road. Which lane should you end up in?",
+    "options": [
+      "The left curb lane",
+      "The right curb lane",
+      "The centre lane",
+      "Any open lane"
+    ],
+    "answer": 0,
+    "explanation": "From the lane nearest the centre line, turn into the left curb lane of the one-way road.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-037",
+    "section": "rules",
+    "topic": "turns",
+    "question": "You turn left from a one-way road onto a two-way road. Where should you start and finish?",
+    "options": [
+      "From the right curb lane into the lane by the left curb",
+      "From the centre lane into the right curb lane directly",
+      "From the left curb lane into the far right curb lane",
+      "From the left curb lane into the lane right of the centre line"
+    ],
+    "answer": 3,
+    "explanation": "Start in the left curb lane of the one-way road and finish just right of the centre line of the two-way road, then move right when safe.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-038",
+    "section": "rules",
+    "topic": "turns",
+    "question": "You turn left from one one-way road onto another one-way road. Which lanes should you use?",
+    "options": [
+      "From the right curb lane into the left curb lane",
+      "From the left curb lane into the left curb lane",
+      "From the left curb lane into the right curb lane",
+      "From the centre lane into the centre lane"
+    ],
+    "answer": 1,
+    "explanation": "Between two one-way roads, turn from the left curb lane into the left curb lane.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-039",
+    "section": "rules",
+    "topic": "turns",
+    "question": "You are stopped in the intersection, waiting to turn left. How should your front wheels be pointed?",
+    "options": [
+      "Turned to the left so you are ready to go",
+      "Turned right toward the near curb",
+      "Straight ahead until you start to turn",
+      "At whatever angle you parked them"
+    ],
+    "answer": 2,
+    "explanation": "Keep your wheels straight while you wait. If you are hit from behind with them turned left, you could be pushed into oncoming traffic.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-040",
+    "section": "rules",
+    "topic": "turns",
+    "question": "You and an oncoming driver are both turning left at the same intersection. How should the turns be made?",
+    "options": [
+      "Each car swings wide past the other's rear",
+      "The driver on the right turns, the other waits",
+      "Each car turns to the left of the other",
+      "Both drivers wait for the light to turn amber"
+    ],
+    "answer": 2,
+    "explanation": "When two vehicles turn left facing each other, each one turns to the left of the other once it has yielded as needed.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-041",
+    "section": "rules",
+    "topic": "turns",
+    "question": "A motorcycle ahead of you in the left lane is waiting to turn left. What should you do if you also want to turn left?",
+    "options": [
+      "Pull up beside it and turn at the same time",
+      "Pass it on its right side and turn ahead of it",
+      "Wait behind it until it has moved out of the way",
+      "Flash your lights to ask the rider to hurry up"
+    ],
+    "answer": 2,
+    "explanation": "Do not pull alongside a motorcycle, bicycle or moped that is turning left. Wait until it has moved on before you go.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-042",
+    "section": "rules",
+    "topic": "turns",
+    "question": "How should you use a centre two-way left-turn lane?",
+    "options": [
+      "Drive in it for a long stretch to save some time",
+      "Use it to pass slower drivers in your lane",
+      "Enter it shortly before your turn, never to pass",
+      "Stop in it to let a passenger out of the car"
+    ],
+    "answer": 2,
+    "explanation": "Signal and move into the shared centre lane just before your turn, ease forward to your turning point and turn when clear. It is never a passing lane.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-043",
+    "section": "rules",
+    "topic": "turns",
+    "question": "At a multi-lane intersection, lane markings show two left-turn lanes and you are in the right one of the pair. Where should you finish your turn?",
+    "options": [
+      "In the matching lane, keeping your position",
+      "In the far left lane of the new road",
+      "In the right curb lane of the new road",
+      "In whichever lane of the new road is the emptiest"
+    ],
+    "answer": 0,
+    "explanation": "In a marked turning lane, follow the markings and keep your lane position through the turn so you do not cut across the car turning beside you.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-044",
+    "section": "rules",
+    "topic": "turns",
+    "question": "When should you finish braking for a turn?",
+    "options": [
+      "Before you start turning the steering wheel",
+      "While you turn the steering wheel",
+      "Only after the turn is fully completed",
+      "About halfway through the turn itself"
+    ],
+    "answer": 0,
+    "explanation": "Slow down before the turn and finish braking before you steer, then accelerate gently as you complete it.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-045",
+    "section": "rules",
+    "topic": "roundabouts",
+    "question": "In which direction does traffic move in an Ontario roundabout?",
+    "options": [
+      "Clockwise, keeping to the left of the centre island",
+      "Counter-clockwise, to the right of the centre island",
+      "Either way, depending on which exit you need",
+      "Straight across the centre island when it is clear"
+    ],
+    "answer": 1,
+    "explanation": "Traffic circulates counter-clockwise and keeps to the right of the central island.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-046",
+    "section": "rules",
+    "topic": "roundabouts",
+    "question": "Who has the right-of-way when you are entering a roundabout?",
+    "options": [
+      "Vehicles already in the roundabout",
+      "Vehicles entering from the main road",
+      "Vehicles that are about to exit",
+      "Whoever reaches the yield line first"
+    ],
+    "answer": 0,
+    "explanation": "Vehicles already circulating have the right-of-way. Look left, and yield or stop at the yield sign until there is a safe gap.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-047",
+    "section": "rules",
+    "topic": "roundabouts",
+    "question": "You want to turn left at a two-lane roundabout. Which lane should you approach in?",
+    "options": [
+      "The left lane",
+      "The right lane",
+      "Either lane",
+      "The shoulder"
+    ],
+    "answer": 0,
+    "explanation": "As at a normal intersection, use the left lane to turn left. Never enter from the right lane if you plan to turn left.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-048",
+    "section": "rules",
+    "topic": "roundabouts",
+    "question": "At a two-lane roundabout, what movements may you make from the right entry lane?",
+    "options": [
+      "Turn right or go straight",
+      "Turn left or go straight",
+      "Turn left or make a U-turn",
+      "Turn right or turn left"
+    ],
+    "answer": 0,
+    "explanation": "The right lane is for turning right or going straight. The left lane is for turning left or going straight.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-049",
+    "section": "rules",
+    "topic": "roundabouts",
+    "question": "A car is already circulating in the roundabout lane next to where you would enter. What should you do?",
+    "options": [
+      "Enter beside it so you both move along",
+      "Speed up to get in ahead of that car",
+      "Wait rather than enter right beside it",
+      "Enter, but sound your horn as you go"
+    ],
+    "answer": 2,
+    "explanation": "Don't enter directly beside a vehicle already in the roundabout; it may be about to exit across your path. Wait for a proper gap.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-050",
+    "section": "rules",
+    "topic": "roundabouts",
+    "question": "Once you are inside a multi-lane roundabout, which is correct?",
+    "options": [
+      "Change lanes freely to get closer to your exit",
+      "Stay in your lane and do not stop without need",
+      "Stop inside to let waiting cars enter ahead",
+      "Pass slower vehicles on their right side"
+    ],
+    "answer": 1,
+    "explanation": "Inside a roundabout, keep your lane and do not stop unless you must to avoid a collision.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-051",
+    "section": "rules",
+    "topic": "roundabouts",
+    "question": "You are in the inside lane of a roundabout and miss your exit. What should you do?",
+    "options": [
+      "Keep going around until you reach it again",
+      "Cut across the outer lane to make the exit",
+      "Stop and wait for a gap to change lanes",
+      "Reverse a short way back to the exit"
+    ],
+    "answer": 0,
+    "explanation": "Never change lanes or stop to grab a missed exit. Simply go around again and exit properly.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-052",
+    "section": "rules",
+    "topic": "roundabouts",
+    "question": "When should you turn on your right signal to leave a roundabout?",
+    "options": [
+      "Once you pass the exit before yours",
+      "As soon as you enter the roundabout",
+      "Only after you have left the roundabout",
+      "When you are halfway around the island"
+    ],
+    "answer": 0,
+    "explanation": "Signal right after you pass the exit just before the one you want, so other drivers know you are leaving.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-053",
+    "section": "rules",
+    "topic": "roundabouts",
+    "question": "A large truck is approaching and entering a roundabout ahead of you. What should you expect and do?",
+    "options": [
+      "It may use both lanes, so give it extra room",
+      "It must stay in one lane, so drive beside it",
+      "It has to yield to every car in the roundabout",
+      "It must avoid the apron, so pass on its left"
+    ],
+    "answer": 0,
+    "explanation": "Trucks and buses may swing wide, need both lanes or ride on the mountable apron of the centre island. Give them plenty of space and don't drive beside them.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-054",
+    "section": "rules",
+    "topic": "roundabouts",
+    "question": "You are already inside a roundabout when an emergency vehicle with its siren on approaches. What should you do?",
+    "options": [
+      "Stop right where you are inside the roundabout",
+      "Pull onto the centre island to let it go by",
+      "Go around again until the vehicle has passed",
+      "Exit at your exit, then pull over past the island"
+    ],
+    "answer": 3,
+    "explanation": "Do not stop in the roundabout. Leave at your intended exit, clear the traffic island, then pull over to let the emergency vehicle pass.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-055",
+    "section": "rules",
+    "topic": "roundabouts",
+    "question": "An emergency vehicle with lights flashing comes up behind you before you enter a roundabout. What should you do?",
+    "options": [
+      "Enter the roundabout quickly to make room",
+      "Pull to the right if you can and let it pass",
+      "Stop on the yield line and stay in your lane",
+      "Follow it closely through the roundabout"
+    ],
+    "answer": 1,
+    "explanation": "If you have not yet entered, pull over to the right where possible and wait until the emergency vehicle has gone by.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-056",
+    "section": "rules",
+    "topic": "roundabouts",
+    "question": "Where should you watch especially for pedestrians as you enter a roundabout?",
+    "options": [
+      "On the central island of the circle",
+      "Only at the far side of each exit",
+      "At the crossing near the yield line",
+      "Nowhere, as they use a separate route"
+    ],
+    "answer": 2,
+    "explanation": "Slow down and look for pedestrians crossing at the yield line on your way in, and again as you exit.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-057",
+    "section": "rules",
+    "topic": "pedestrians",
+    "question": "A pedestrian is using a pedestrian crossover. When may you drive through?",
+    "options": [
+      "Once they have passed the lane that you are driving in",
+      "Once they have reached the sidewalk on the far side",
+      "Once they reach the middle of the road",
+      "As soon as they look at you to signal it is fine"
+    ],
+    "answer": 1,
+    "explanation": "At a pedestrian crossover, drivers must wait until pedestrians have crossed the whole road and are safely on the sidewalk.",
+    "sourceUrl": "https://www.ontario.ca/page/driving-near-pedestrian-crossovers-and-school-crossings"
+  },
+  {
+    "id": "int-058",
+    "section": "rules",
+    "topic": "pedestrians",
+    "question": "How close to a pedestrian crossover is it illegal to pass another vehicle?",
+    "options": [
+      "Within 10 metres",
+      "Within 30 metres",
+      "Within 50 metres",
+      "Within 100 metres"
+    ],
+    "answer": 1,
+    "explanation": "You must not pass any vehicle within 30 metres of a pedestrian crossover, because the other vehicle may be hiding a pedestrian.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping"
+  },
+  {
+    "id": "int-059",
+    "section": "rules",
+    "topic": "pedestrians",
+    "question": "How many demerit points can you get for failing to yield to a pedestrian at a crossover?",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "Failing to yield at a crosswalk, school crossing or pedestrian crossover can bring up to a $1,000 fine and 4 demerit points.",
+    "sourceUrl": "https://www.ontario.ca/page/driving-near-pedestrian-crossovers-and-school-crossings"
+  },
+  {
+    "id": "int-060",
+    "section": "rules",
+    "topic": "pedestrians",
+    "question": "A school crossing guard holds up a stop sign. When may you continue?",
+    "options": [
+      "As soon as the children reach the centre line",
+      "When the guard lowers the sign a little bit",
+      "When the children and guard have cleared the road",
+      "Once the children are out of your own lane"
+    ],
+    "answer": 2,
+    "explanation": "Stop before the crossing and stay stopped until everyone, including the guard, has cleared the entire roadway.",
+    "sourceUrl": "https://www.ontario.ca/page/driving-near-pedestrian-crossovers-and-school-crossings"
+  },
+  {
+    "id": "int-061",
+    "section": "rules",
+    "topic": "pedestrians",
+    "question": "Do the rules for yielding at pedestrian crossovers apply to cyclists?",
+    "options": [
+      "Yes, cyclists must stop and wait the same way",
+      "No, cyclists may ride through if it is clear",
+      "Only if the cyclist is riding on the sidewalk",
+      "Only during school hours on weekday mornings"
+    ],
+    "answer": 0,
+    "explanation": "Drivers and cyclists alike must stop and wait until pedestrians have fully crossed at crossovers and school crossings.",
+    "sourceUrl": "https://www.ontario.ca/page/driving-near-pedestrian-crossovers-and-school-crossings"
+  },
+  {
+    "id": "int-062",
+    "section": "rules",
+    "topic": "pedestrians",
+    "question": "What happens to traffic fines in a signed community safety zone?",
+    "options": [
+      "They are halved",
+      "They are doubled",
+      "They stay the same",
+      "They are tripled"
+    ],
+    "answer": 1,
+    "explanation": "Community safety zones are signed areas of special risk, often near schools, and fines for traffic offences there are doubled.",
+    "sourceUrl": "https://www.ontario.ca/page/driving-near-pedestrian-crossovers-and-school-crossings"
+  },
+  {
+    "id": "int-063",
+    "section": "rules",
+    "topic": "railway-crossings",
+    "question": "A train is approaching a railway crossing. How far back must you stop?",
+    "options": [
+      "At least 2 metres from the nearest rail or gate",
+      "At least 5 metres from the nearest rail or gate",
+      "At least 15 metres from the nearest rail",
+      "Right at the edge of the closest rail"
+    ],
+    "answer": 1,
+    "explanation": "Stop at least five metres from the nearest rail or gate when a train is coming.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping"
+  },
+  {
+    "id": "int-064",
+    "section": "rules",
+    "topic": "railway-crossings",
+    "question": "A train has passed, but the crossing gate is still rising and the lights are flashing. What should you do?",
+    "options": [
+      "Drive under the gate as soon as it starts going up",
+      "Drive around the gate if it looks clear",
+      "Go as soon as the train has gone out of your view",
+      "Wait until the lights stop and the gate is up"
+    ],
+    "answer": 3,
+    "explanation": "Never go around, under or through a gate that is down, lowering or rising. Wait until the lights stop flashing and the gate is fully up.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping"
+  },
+  {
+    "id": "int-065",
+    "section": "rules",
+    "topic": "railway-crossings",
+    "question": "Traffic is backed up on the far side of a railway crossing. When should you start across?",
+    "options": [
+      "Only when you have room to clear the tracks fully",
+      "As soon as no train can be seen in either direction",
+      "When the car ahead of you has started across",
+      "Right away, then wait on the tracks if needed"
+    ],
+    "answer": 0,
+    "explanation": "Never stop on the tracks. Make sure there is room for your whole vehicle on the other side before you start across.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping"
+  },
+  {
+    "id": "int-066",
+    "section": "rules",
+    "topic": "railway-crossings",
+    "question": "You drive a manual transmission car over a railway crossing. What should you avoid?",
+    "options": [
+      "Looking both ways before crossing",
+      "Slowing down as you approach it",
+      "Listening for a train with windows down",
+      "Shifting gears while on the tracks"
+    ],
+    "answer": 3,
+    "explanation": "Don't change gears while crossing, as a stall on the tracks could be deadly.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping"
+  },
+  {
+    "id": "int-067",
+    "section": "rules",
+    "topic": "railway-crossings",
+    "question": "About how far can a train need to stop when it brakes in an emergency?",
+    "options": [
+      "About 100 metres",
+      "About 300 metres or so",
+      "Up to 2 kilometres",
+      "Under 50 metres"
+    ],
+    "answer": 2,
+    "explanation": "A train under full emergency braking can need up to two kilometres to stop, so never try to beat one to a crossing.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping"
+  },
+  {
+    "id": "int-068",
+    "section": "rules",
+    "topic": "railway-crossings",
+    "question": "Which vehicles must stop at every railway crossing, whether or not it has signals?",
+    "options": [
+      "Pickup trucks",
+      "Motorcycles",
+      "Taxis",
+      "School buses"
+    ],
+    "answer": 3,
+    "explanation": "School buses must stop at all railway crossings. Most other buses and public vehicles must stop at crossings without gates, lights or stop signs.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping"
+  },
+  {
+    "id": "int-069",
+    "section": "rules",
+    "topic": "railway-crossings",
+    "question": "Your vehicle stalls on a railway crossing. What should you do first?",
+    "options": [
+      "Stay inside and keep trying to restart it",
+      "Get out and try to push it off the tracks",
+      "Turn on your hazard lights and wait for a tow truck",
+      "Get everyone out and away, then call for help"
+    ],
+    "answer": 3,
+    "explanation": "If you are stuck on a crossing, get everyone out and well away from the vehicle and tracks, then contact the authorities.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping"
+  },
+  {
+    "id": "int-070",
+    "section": "rules",
+    "topic": "signalling",
+    "question": "Your turn signals have stopped working. How do you signal a left turn by hand?",
+    "options": [
+      "Left arm bent up at the elbow",
+      "Left arm bent down at the elbow",
+      "Right arm held straight out",
+      "Left arm held straight out"
+    ],
+    "answer": 3,
+    "explanation": "For a left turn, hold your left arm straight out the window.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along"
+  },
+  {
+    "id": "int-071",
+    "section": "rules",
+    "topic": "signalling",
+    "question": "Which hand signal shows that a driver is turning right?",
+    "options": [
+      "Left arm out and held straight",
+      "Left arm out and bent downward",
+      "Left arm out and bent upward",
+      "Left arm waved forward and back"
+    ],
+    "answer": 2,
+    "explanation": "A driver signals a right turn by extending the left arm and bending it up at a right angle.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along"
+  },
+  {
+    "id": "int-072",
+    "section": "rules",
+    "topic": "signalling",
+    "question": "Which hand signal shows that a driver is slowing down or stopping?",
+    "options": [
+      "Left arm out and bent upward",
+      "Left arm out and held straight",
+      "Left arm out and bent downward",
+      "Left arm raised above the roof"
+    ],
+    "answer": 2,
+    "explanation": "To show you are slowing or stopping, extend your left arm and bend it down at a right angle.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along"
+  },
+  {
+    "id": "int-073",
+    "section": "rules",
+    "topic": "signalling",
+    "question": "You are about to pull away from a parked spot at the curb. What should you do?",
+    "options": [
+      "Move out, then signal once in the lane",
+      "Sound the horn and then pull out slowly",
+      "Signal, check that it is clear, then move",
+      "Pull out quickly so other traffic can see you"
+    ],
+    "answer": 2,
+    "explanation": "Signal before leaving a parked position, but signalling is not enough: confirm the way is clear and move only when it is safe.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along"
+  },
+  {
+    "id": "int-074",
+    "section": "rules",
+    "topic": "u-turns",
+    "question": "Before making a U-turn, how far must you be able to see in both directions?",
+    "options": [
+      "At least 50 metres",
+      "At least 150 metres",
+      "At least 100 metres",
+      "At least 250 metres"
+    ],
+    "answer": 1,
+    "explanation": "Never make a U-turn unless you can see at least 150 metres in both directions, and check first for signs that prohibit it.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-075",
+    "section": "rules",
+    "topic": "u-turns",
+    "question": "Where is it unsafe and not allowed to make a U-turn?",
+    "options": [
+      "On a straight, quiet street",
+      "Where you can see far both ways",
+      "On or near a railway crossing",
+      "Where no sign forbids turning"
+    ],
+    "answer": 2,
+    "explanation": "U-turns are not allowed on curves, on or near railway crossings or hilltops, or near bridges or tunnels that block your view.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-076",
+    "section": "rules",
+    "topic": "u-turns",
+    "question": "What is the correct way to begin a U-turn on a street where it is allowed?",
+    "options": [
+      "Signal right, pull over and stop, then signal left",
+      "Signal left and swing out from the right lane",
+      "Stop in your lane and turn on your hazards",
+      "Signal right and turn sharply from the left lane"
+    ],
+    "answer": 0,
+    "explanation": "Signal right, check behind you, pull to the right side and stop. Then signal left and turn sharply into the opposite lane once traffic is clear both ways.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "int-077",
+    "section": "rules",
+    "topic": "stopping-position",
+    "question": "You must stop at a red light and there is a painted stop line. Where should you stop?",
+    "options": [
+      "Past the crosswalk",
+      "At the stop line",
+      "In the intersection",
+      "At the far curb"
+    ],
+    "answer": 1,
+    "explanation": "When a stop line is marked, stop at it.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping"
+  },
+  {
+    "id": "int-078",
+    "section": "rules",
+    "topic": "stopping-position",
+    "question": "There is no stop line, but there is a crosswalk. Where do you stop for a stop sign or red light?",
+    "options": [
+      "In the middle of the crosswalk",
+      "Past the crosswalk, near the curb",
+      "At the far side of the intersection",
+      "At the crosswalk, marked or not"
+    ],
+    "answer": 3,
+    "explanation": "With no stop line, stop at the crosswalk, whether or not it is painted.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping"
+  },
+  {
+    "id": "int-079",
+    "section": "rules",
+    "topic": "stopping-position",
+    "question": "There is no stop line or crosswalk, but there is a sidewalk. Where should you stop?",
+    "options": [
+      "Across the sidewalk itself",
+      "Two car lengths back",
+      "Partway into the intersection",
+      "At the edge of the sidewalk"
+    ],
+    "answer": 3,
+    "explanation": "With no stop line or crosswalk, stop at the edge of the sidewalk.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping"
+  },
+  {
+    "id": "int-080",
+    "section": "rules",
+    "topic": "stopping-position",
+    "question": "There is no stop line, crosswalk or sidewalk. Where should you stop?",
+    "options": [
+      "Inside the intersection itself",
+      "At the centre of the cross road",
+      "Next to the stop sign post only",
+      "At the edge of the intersection"
+    ],
+    "answer": 3,
+    "explanation": "When there is nothing else to guide you, stop at the edge of the intersection and wait until the way is clear.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping"
+  }
+]

@@ -1,0 +1,1187 @@
+[
+  {
+    "id": "share-001",
+    "section": "rules",
+    "topic": "pedestrians",
+    "question": "A pedestrian waiting at the curb is holding a white cane. What does this most likely tell you?",
+    "options": [
+      "The person is asking traffic to speed up",
+      "The person may be blind or have low vision",
+      "The person is signalling for a ride or taxi",
+      "The person is a crossing guard on duty"
+    ],
+    "answer": 1,
+    "explanation": "A white cane (or a guide dog) is used by people who are blind or have a visual impairment. Give them extra time and room, and never assume they can see your vehicle.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-002",
+    "section": "rules",
+    "topic": "pedestrians",
+    "question": "Why should you take extra care around pedestrians with visual impairments when driving a hybrid or electric vehicle?",
+    "options": [
+      "These vehicles are very quiet, and many such pedestrians rely on sound",
+      "These vehicles are much wider than most gas-powered cars and trucks",
+      "Drivers of these vehicles must yield only at signalized intersections",
+      "These vehicles cannot stop as quickly as other cars"
+    ],
+    "answer": 0,
+    "explanation": "Hybrids and electric cars make little noise when slowing or stopping. People who cannot see well often listen for engine sounds, so they may not know you are there.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-003",
+    "section": "rules",
+    "topic": "pedestrians",
+    "question": "At a pedestrian crossover, a person has stepped out from the far side of the road. When may you drive on?",
+    "options": [
+      "As soon as the person has cleared the half of the road you are on",
+      "After waiting a full three seconds, whether or not they have finished crossing",
+      "As soon as the person is no longer directly in front of your car",
+      "Only after the person has crossed the whole road and reached the sidewalk"
+    ],
+    "answer": 3,
+    "explanation": "At pedestrian crossovers and school crossings with a guard, you must wait until pedestrians are completely across the entire roadway, not just your half.",
+    "sourceUrl": "https://www.ontario.ca/page/driving-near-pedestrian-crossovers-and-school-crossings"
+  },
+  {
+    "id": "share-004",
+    "section": "rules",
+    "topic": "pedestrians",
+    "question": "You are approaching a crosswalk and the car in the next lane has stopped in front of it. What should you do?",
+    "options": [
+      "Do not pass it; it may be stopped for someone crossing",
+      "Pass it slowly, since you have the right-of-way",
+      "Pass it quickly before the pedestrian reaches your lane",
+      "Sound your horn so the driver moves along"
+    ],
+    "answer": 0,
+    "explanation": "A vehicle stopped at a crosswalk may be hiding a pedestrian from your view. Passing it puts that person at serious risk.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-005",
+    "section": "rules",
+    "topic": "pedestrians",
+    "question": "How should you treat a person using a motorized wheelchair or medical scooter on the road or at a crossing?",
+    "options": [
+      "As a cyclist who must ride in the bike lane",
+      "As a slow-moving vehicle you may pass at will",
+      "As a motor vehicle that must obey all signs",
+      "As a pedestrian, with the same right-of-way"
+    ],
+    "answer": 3,
+    "explanation": "The handbook treats people using motorized wheelchairs and medical scooters as pedestrians, so give them the same care and right-of-way.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-006",
+    "section": "rules",
+    "topic": "cyclists",
+    "question": "When passing a cyclist in Ontario, how much space must you leave where it is practical to do so?",
+    "options": [
+      "At least 1 metre",
+      "At least 50 centimetres",
+      "At least 30 centimetres",
+      "At least 3 metres"
+    ],
+    "answer": 0,
+    "explanation": "Ontario law requires at least one metre between your vehicle and a cyclist when passing, where practical. Changing lanes to pass is even better when you can.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-007",
+    "section": "rules",
+    "topic": "cyclists",
+    "question": "What can a driver face for failing to leave at least 1 metre when passing a cyclist?",
+    "options": [
+      "An automatic 90-day licence suspension",
+      "A warning only, with no fine",
+      "A fine and 2 demerit points",
+      "A fine and 6 demerit points"
+    ],
+    "answer": 2,
+    "explanation": "Not leaving the required one metre when passing a cyclist can bring a fine and two demerit points.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-008",
+    "section": "rules",
+    "topic": "cyclists",
+    "question": "You have parked on a busy street and want to get out. What should you do before opening your door?",
+    "options": [
+      "Open the door slowly, since cyclists must always stop for you",
+      "Open the door quickly so you are not in traffic long",
+      "Check your mirrors and look over your shoulder for cyclists",
+      "Honk once so any cyclists know you are getting out"
+    ],
+    "answer": 2,
+    "explanation": "Opening a door into a cyclist's path (dooring) causes serious crashes. Look behind and check mirrors and blind spots before you open the door.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-009",
+    "section": "rules",
+    "topic": "cyclists",
+    "question": "You need to turn right, and a bike lane marked with a solid white line runs along the curb. What should you do?",
+    "options": [
+      "Move into the bike lane a full block early and drive in it until you turn",
+      "Speed up to get ahead of any cyclist before turning",
+      "Signal, check for cyclists, and enter the bike lane only when it is safe",
+      "Turn from the regular lane without checking the bike lane"
+    ],
+    "answer": 2,
+    "explanation": "Bike lanes are reserved for cyclists. Before turning right across one, signal, check your mirror and right blind spot, and move in only when no cyclist is there.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-010",
+    "section": "rules",
+    "topic": "cyclists",
+    "question": "What do pavement markings showing a bicycle with two chevrons (arrows) above it mean?",
+    "options": [
+      "The lane is shared by cyclists and drivers, so expect bikes",
+      "Only bicycles may use this lane at all times",
+      "The lane is a passing lane reserved for faster motor vehicles",
+      "Bicycles are banned from this section of road"
+    ],
+    "answer": 0,
+    "explanation": "These markings, called sharrows, show a lane that drivers and cyclists share. Watch for cyclists and give them room.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-011",
+    "section": "rules",
+    "topic": "cyclists",
+    "question": "At a traffic signal, you see a painted bike box ahead of the stop line. Where should you stop on a red light?",
+    "options": [
+      "Inside the bike box, as close to the light as possible",
+      "Inside the bike box only if no cyclists are waiting",
+      "Behind the bike box, never inside it",
+      "Past the bike box, so cyclists can stop behind you"
+    ],
+    "answer": 2,
+    "explanation": "A bike box gives cyclists a visible space ahead of traffic at a light. Drivers must stop behind it.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-012",
+    "section": "rules",
+    "topic": "cyclists",
+    "question": "A cyclist ahead of you holds their right arm straight out to the side. What are they signalling?",
+    "options": [
+      "That they are stopping",
+      "A right turn",
+      "That you may pass them",
+      "A left turn"
+    ],
+    "answer": 1,
+    "explanation": "A cyclist can signal a right turn by holding the right arm straight out. Give them space to make the turn.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-013",
+    "section": "rules",
+    "topic": "motorcycles",
+    "question": "How much of a traffic lane is a motorcycle entitled to use?",
+    "options": [
+      "Only the right half of the lane",
+      "Whatever space cars leave open",
+      "Only the left half of the lane",
+      "The full lane, just like a car"
+    ],
+    "answer": 3,
+    "explanation": "Motorcycles are entitled to a full lane. Never squeeze past a motorcycle in the same lane.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-014",
+    "section": "rules",
+    "topic": "motorcycles",
+    "question": "An oncoming motorcycle has its right turn signal on. You want to turn left in front of it. What should you do?",
+    "options": [
+      "Turn right away, since the signal means it will turn",
+      "Make sure the rider is actually turning before you go",
+      "Sound your horn and turn before it reaches you",
+      "Flash your headlights and then turn in front of it"
+    ],
+    "answer": 1,
+    "explanation": "Many motorcycle signals do not switch off by themselves, so a rider may have forgotten to cancel it. Wait until you are sure the motorcycle is turning.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-015",
+    "section": "rules",
+    "topic": "motorcycles",
+    "question": "How should your following distance behind a motorcycle compare with your distance behind a car?",
+    "options": [
+      "It can be about half the usual two-second gap, since motorcycles are small",
+      "It should be the same as behind any vehicle",
+      "It should be greater than the usual two-second gap",
+      "It only matters at speeds above 80 km/h"
+    ],
+    "answer": 2,
+    "explanation": "Keep at least two seconds behind any vehicle, and leave more room behind motorcycles, which can stop quickly and are easy to lose sight of.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along"
+  },
+  {
+    "id": "share-016",
+    "section": "rules",
+    "topic": "large-vehicles",
+    "question": "You are driving behind a transport truck. How can you tell whether the truck driver can see you?",
+    "options": [
+      "If you can't see the driver's face in their mirror, they can't see you",
+      "If your headlights are on, the driver can always see you",
+      "If you are within one car length, you are clearly visible",
+      "If you are directly behind the trailer, you are in the driver's full view"
+    ],
+    "answer": 0,
+    "explanation": "Large trucks have big blind spots on both sides and behind. If you cannot see the driver's face in their side mirror, assume you are hidden.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-017",
+    "section": "rules",
+    "topic": "large-vehicles",
+    "question": "A large truck ahead signals a right turn but first swings out to the left. What should you do?",
+    "options": [
+      "Pass it on the right before it completes the turn",
+      "Sound your horn to warn it that you are passing",
+      "Stay well back and do not move into the space it leaves",
+      "Pull up beside it on the right so you can turn at the same time"
+    ],
+    "answer": 2,
+    "explanation": "Large vehicles often swing wide to make a right turn. Moving into the gap on its right can get you trapped and crushed as it turns.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-018",
+    "section": "rules",
+    "topic": "large-vehicles",
+    "question": "You are stopped behind a large truck on an uphill grade. Why should you leave extra room in front of you?",
+    "options": [
+      "Trucks are not allowed to move until you back up",
+      "The truck may roll back when its driver releases the brakes",
+      "The truck may need to make a three-point turn",
+      "Leaving extra room lets you pass the truck more quickly afterward"
+    ],
+    "answer": 1,
+    "explanation": "Large vehicles can roll backward when starting from a stop. Leave plenty of space so they do not hit you.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-019",
+    "section": "rules",
+    "topic": "large-vehicles",
+    "question": "You have just passed a transport truck on the highway. When should you move back into its lane?",
+    "options": [
+      "Whenever you like, since trucks stop faster than cars",
+      "Right away, as close to its front bumper as you can",
+      "Only when there is plenty of room, not right in front of it",
+      "Only after slowing down so that the truck can catch up to you"
+    ],
+    "answer": 2,
+    "explanation": "Heavy trucks need much more distance to stop than cars. Cutting in close leaves the driver no room to brake if you slow down.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-020",
+    "section": "rules",
+    "topic": "large-vehicles",
+    "question": "A city bus in a bus bay is flashing its left turn signal to pull back into traffic. What should drivers in the next lane do?",
+    "options": [
+      "Speed up so the bus waits until they have passed",
+      "Change lanes into the bus bay behind the bus",
+      "Honk to warn the bus that the lane is occupied",
+      "Let the bus pull back into the lane"
+    ],
+    "answer": 3,
+    "explanation": "When a bus in a bay signals to leave, approaching drivers in the next lane must allow it to re-enter traffic.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-021",
+    "section": "rules",
+    "topic": "school-buses",
+    "question": "A school bus ahead has its overhead amber (yellow) lights flashing. What does this mean?",
+    "options": [
+      "The bus has finished loading children and you may now pass it",
+      "The bus is about to stop, so slow down and get ready to stop",
+      "The bus driver wants you to pass on the left quickly",
+      "The bus is broken down and you should go around it"
+    ],
+    "answer": 1,
+    "explanation": "Flashing amber lights warn that the bus is preparing to stop. Slow down and be ready to stop, whether you are behind it or coming toward it.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-022",
+    "section": "rules",
+    "topic": "school-buses",
+    "question": "On a two-lane road without a median, a school bus stops with red lights flashing and its stop arm out. Who must stop?",
+    "options": [
+      "Traffic in both directions",
+      "Only traffic coming toward the bus",
+      "Only drivers with passengers under 16",
+      "Only traffic behind the bus"
+    ],
+    "answer": 0,
+    "explanation": "When the red lights flash or the stop arm is out, drivers approaching from either direction must stop, unless the road is divided by a median.",
+    "sourceUrl": "https://www.ontario.ca/page/school-bus-safety"
+  },
+  {
+    "id": "share-023",
+    "section": "rules",
+    "topic": "school-buses",
+    "question": "You come up behind a school bus that has stopped with its red lights flashing. How far back must you stop?",
+    "options": [
+      "At least 10 metres",
+      "At least 20 metres",
+      "At least 50 metres",
+      "At least 5 metres"
+    ],
+    "answer": 1,
+    "explanation": "Drivers behind a stopped school bus with flashing red lights must stop at least 20 metres away, and stay stopped until the bus moves or the lights stop flashing and the arm folds back.",
+    "sourceUrl": "https://www.ontario.ca/page/school-bus-safety"
+  },
+  {
+    "id": "share-024",
+    "section": "rules",
+    "topic": "school-buses",
+    "question": "How many demerit points does a first conviction for passing a stopped school bus with its red lights flashing carry?",
+    "options": [
+      "3 demerit points",
+      "6 demerit points",
+      "2 demerit points",
+      "4 demerit points"
+    ],
+    "answer": 1,
+    "explanation": "Illegally passing a stopped school bus brings 6 demerit points, along with a fine of $400 to $2,000 for a first offence.",
+    "sourceUrl": "https://www.ontario.ca/page/school-bus-safety"
+  },
+  {
+    "id": "share-025",
+    "section": "rules",
+    "topic": "streetcars",
+    "question": "On a two-way street, which side must you normally use to pass a moving streetcar?",
+    "options": [
+      "Either side",
+      "The left side",
+      "The side with less traffic",
+      "The right side"
+    ],
+    "answer": 3,
+    "explanation": "You must pass streetcars on the right. Passing on the left is allowed only on a one-way road.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions"
+  },
+  {
+    "id": "share-026",
+    "section": "rules",
+    "topic": "streetcars",
+    "question": "When are you allowed to pass a streetcar on its left side?",
+    "options": [
+      "When you are in a hurry and the way is clear",
+      "When the streetcar is stopped at a light",
+      "When the streetcar is going under 30 km/h",
+      "When you are driving on a one-way road"
+    ],
+    "answer": 3,
+    "explanation": "Streetcars are normally passed on the right. The exception is a one-way road, where passing on the left is permitted.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions"
+  },
+  {
+    "id": "share-027",
+    "section": "rules",
+    "topic": "streetcars",
+    "question": "A streetcar has stopped and passengers are getting on and off with no separate loading platform. Where must you stop?",
+    "options": [
+      "At least 20 metres behind the back of the streetcar",
+      "Anywhere, as long as you slow to 20 km/h",
+      "Beside the streetcar's front doors",
+      "At least 2 metres behind the streetcar's rear doors"
+    ],
+    "answer": 3,
+    "explanation": "Stop at least two metres behind the rear doors so passengers can safely cross between the streetcar and the curb.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions"
+  },
+  {
+    "id": "share-028",
+    "section": "rules",
+    "topic": "streetcars",
+    "question": "A streetcar stop has a raised safety island where passengers wait. How should you drive past it?",
+    "options": [
+      "At a reasonable speed, ready for people to move suddenly",
+      "By stopping fully and waiting for a wave to go",
+      "At the posted speed, since passengers are protected",
+      "Only after the streetcar has fully left the stop and closed its doors"
+    ],
+    "answer": 0,
+    "explanation": "At a stop with a set-aside passenger area, the two-metre rule does not apply, but pass at a reasonable speed and watch for pedestrians stepping off.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-029",
+    "section": "rules",
+    "topic": "emergency-vehicles",
+    "question": "An ambulance with its siren on and lights flashing is coming up behind you on a two-way street. What should you do?",
+    "options": [
+      "Stop right where you are in your lane",
+      "Pull over to the left side of the road and stop there",
+      "Signal, move to the right, clear of intersections, and stop",
+      "Speed up so you stay well ahead of the ambulance until it turns"
+    ],
+    "answer": 2,
+    "explanation": "Move as far right as practical, out of any intersection, and stop until it passes. Then check that the way is clear and signal before merging back.",
+    "sourceUrl": "https://www.ontario.ca/page/driving-near-emergency-vehicles"
+  },
+  {
+    "id": "share-030",
+    "section": "rules",
+    "topic": "emergency-vehicles",
+    "question": "You are already in an intersection when you hear a siren and see a fire truck approaching. What should you do?",
+    "options": [
+      "Reverse back out of the intersection to the stop line",
+      "Turn left quickly to get yourself out of the fire truck's way",
+      "Stop in the middle of the intersection right away",
+      "Continue straight through, then pull to the right and stop"
+    ],
+    "answer": 3,
+    "explanation": "Do not stop or turn left in an intersection. Go straight through, then pull over to the right and stop.",
+    "sourceUrl": "https://www.ontario.ca/page/driving-near-emergency-vehicles"
+  },
+  {
+    "id": "share-031",
+    "section": "rules",
+    "topic": "emergency-vehicles",
+    "question": "You are on a one-way street, a police car with siren and lights is approaching, and you cannot pull right. What may you do?",
+    "options": [
+      "Keep driving at the speed limit",
+      "Turn into the nearest driveway",
+      "Stop in your lane where you are",
+      "Pull over to the left side and stop"
+    ],
+    "answer": 3,
+    "explanation": "On a one-way street you may move to the left side of the road if you cannot move to the right.",
+    "sourceUrl": "https://www.ontario.ca/page/driving-near-emergency-vehicles"
+  },
+  {
+    "id": "share-032",
+    "section": "rules",
+    "topic": "emergency-vehicles",
+    "question": "How close may you legally follow a fire truck or ambulance that is responding to a call?",
+    "options": [
+      "No closer than 150 metres",
+      "No closer than 50 metres",
+      "No closer than 300 metres",
+      "No closer than 30 metres"
+    ],
+    "answer": 0,
+    "explanation": "It is illegal to follow within 150 metres of a fire vehicle or ambulance that is responding to a call.",
+    "sourceUrl": "https://www.ontario.ca/page/driving-near-emergency-vehicles"
+  },
+  {
+    "id": "share-033",
+    "section": "rules",
+    "topic": "emergency-vehicles",
+    "question": "On a multi-lane highway, you are approaching a tow truck stopped on the shoulder with its lights flashing. What does the law require?",
+    "options": [
+      "Pass it on the shoulder side so the other lanes stay clear for traffic",
+      "Slow down and, if it is safe, move over to leave a lane between you",
+      "Stop in your lane until the tow truck driver waves you on",
+      "Keep your speed and stay in the lane next to the shoulder"
+    ],
+    "answer": 1,
+    "explanation": "Ontario's move-over law covers police, fire, ambulance and tow trucks stopped with lights flashing. Slow down and leave a lane between you and them when it is safe.",
+    "sourceUrl": "https://www.ontario.ca/page/driving-near-emergency-vehicles"
+  },
+  {
+    "id": "share-034",
+    "section": "rules",
+    "topic": "farm-machinery",
+    "question": "What is the usual top speed of farm machinery on public roads?",
+    "options": [
+      "About 80 km/h",
+      "About 40 km/h",
+      "About 60 km/h",
+      "About 20 km/h"
+    ],
+    "answer": 1,
+    "explanation": "Farm machinery usually tops out at about 40 km/h, and is often slower when pulling equipment. Expect to come up on it quickly.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-035",
+    "section": "rules",
+    "topic": "farm-machinery",
+    "question": "You see an orange-and-red triangular sign on the back of a vehicle ahead. What should you do?",
+    "options": [
+      "Keep your speed, because the vehicle will pull over",
+      "Slow down, stay well back, and pass only when it is safe",
+      "Honk so the driver knows you are coming up behind",
+      "Pass right away before any oncoming traffic has a chance to appear"
+    ],
+    "answer": 1,
+    "explanation": "This slow-moving vehicle sign marks farm machinery and horse-drawn vehicles. Slow down early and wait for a safe place to pass.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-036",
+    "section": "rules",
+    "topic": "farm-machinery",
+    "question": "At what times of year should you expect farm machinery on rural roads even after dark?",
+    "options": [
+      "During the planting and harvest seasons",
+      "Never, since it is banned at night",
+      "Only during the middle of winter",
+      "Only on long weekends in the summer months"
+    ],
+    "answer": 0,
+    "explanation": "During planting and harvest, farmers often move machinery on roads after dark, so watch for slow vehicles on rural roads at night.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-037",
+    "section": "rules",
+    "topic": "horse-drawn-vehicles",
+    "question": "A horse-drawn buggy is coming toward you on a narrow rural road. What should you do?",
+    "options": [
+      "Move toward the centre line to pass it",
+      "Flash your high beams to warn the driver",
+      "Sound your horn so the horse sees you",
+      "Move to the far right of your lane"
+    ],
+    "answer": 3,
+    "explanation": "When meeting a horse-drawn vehicle, move to the far right of your lane to give it as much room as possible.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-038",
+    "section": "rules",
+    "topic": "horse-drawn-vehicles",
+    "question": "When passing a horse-drawn vehicle travelling in your direction, what is the main thing to keep in mind?",
+    "options": [
+      "Tap your horn as you pass so the driver knows you are there",
+      "Leave as much space as you can so you don't startle the horse",
+      "Pass as closely as possible to finish the pass sooner",
+      "Speed up sharply so you spend less time beside the horse"
+    ],
+    "answer": 1,
+    "explanation": "Horses can be frightened by passing cars. Slow down, wait for a safe spot and give the buggy as much room as possible.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "share-039",
+    "section": "rules",
+    "topic": "construction-zones",
+    "question": "What happens to speeding fines in a construction zone when workers are present?",
+    "options": [
+      "They stay the same",
+      "They are cut in half",
+      "They are doubled",
+      "They are waived"
+    ],
+    "answer": 2,
+    "explanation": "Speeding fines are doubled in construction zones when workers are present.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations"
+  },
+  {
+    "id": "share-040",
+    "section": "rules",
+    "topic": "construction-zones",
+    "question": "Which of these should you avoid while driving through a construction zone?",
+    "options": [
+      "Obeying the lower posted speed limit",
+      "Watching for sudden stops ahead",
+      "Changing lanes within the zone",
+      "Following a traffic-control person's signs"
+    ],
+    "answer": 2,
+    "explanation": "In a construction zone, stay in your lane, obey reduced limits and signs, and expect traffic ahead to stop suddenly.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations"
+  },
+  {
+    "id": "share-041",
+    "section": "rules",
+    "topic": "construction-zones",
+    "question": "Your lane is blocked by road work and nobody is directing traffic. What should you do?",
+    "options": [
+      "Flash your lights so oncoming traffic stops for you",
+      "Drive on the shoulder to get around the blocked lane",
+      "Yield to vehicles coming from the opposite direction",
+      "Go first, since you were there before oncoming cars"
+    ],
+    "answer": 2,
+    "explanation": "If your lane is blocked and no one is controlling traffic, let drivers coming the other way go first.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations"
+  },
+  {
+    "id": "share-042",
+    "section": "rules",
+    "topic": "construction-zones",
+    "question": "A traffic-control person in a work zone holds up a sign reading STOP. What must you do?",
+    "options": [
+      "Slow down and pass if the road looks clear",
+      "Stop briefly, then continue if no workers move",
+      "Stop and stay stopped until they signal you to go",
+      "Treat it as advice only, since it is not a road sign"
+    ],
+    "answer": 2,
+    "explanation": "Disobeying a STOP or SLOW sign displayed by a traffic-control person is an offence. Follow their directions until they let you move.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations"
+  },
+  {
+    "id": "share-043",
+    "section": "rules",
+    "topic": "winter-driving",
+    "question": "What colour are the flashing lights on snow plows and other winter maintenance vehicles in Ontario?",
+    "options": [
+      "Blue",
+      "Red",
+      "Green",
+      "Purple"
+    ],
+    "answer": 0,
+    "explanation": "Snow plows use flashing blue lights, which can be seen from about 150 metres away.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "share-044",
+    "section": "rules",
+    "topic": "winter-driving",
+    "question": "On a freeway, several snow plows are working side by side, staggered across the lanes. What should you do?",
+    "options": [
+      "Stay behind them and never try to pass between them",
+      "Pass all of them by using the right-hand paved shoulder",
+      "Flash your lights so they pull over for you",
+      "Pass between them where the gap looks widest"
+    ],
+    "answer": 0,
+    "explanation": "There is not enough room between staggered plows, and the ridge of snow between them can make you lose control. Never pass a working plow.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "share-045",
+    "section": "rules",
+    "topic": "winter-driving",
+    "question": "Why should you give a snow plow extra room on the right side of the road?",
+    "options": [
+      "Plows always turn right without signalling first",
+      "Some plows have a wing that reaches up to 3 metres to the right",
+      "Plows spread their salt only on the right-hand shoulder of the road",
+      "Plows must stop on the right every 500 metres"
+    ],
+    "answer": 1,
+    "explanation": "Some plows have a side wing extending up to three metres to the right, so they are wider and slower than they look.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "share-046",
+    "section": "rules",
+    "topic": "winter-driving",
+    "question": "Where does ice usually form first in cold weather?",
+    "options": [
+      "On bridges, overpasses and shaded parts of the road",
+      "On sunny stretches of road with heavy traffic",
+      "In the middle of busy, well-lit intersections",
+      "On roads that were salted by crews earlier in the day"
+    ],
+    "answer": 0,
+    "explanation": "Bridges, overpasses and shady spots freeze before other parts of the road. Be suspicious of pavement that looks black and shiny.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "share-047",
+    "section": "rules",
+    "topic": "winter-driving",
+    "question": "Which symbol on a tire shows it is designed for severe snow conditions?",
+    "options": [
+      "A three-peak mountain with a snowflake",
+      "A single raindrop inside a circle",
+      "A sun with a line through it",
+      "The letters M and S printed on their own"
+    ],
+    "answer": 0,
+    "explanation": "Look for the three-peak mountain snowflake symbol. Winter tires can shorten braking distances by up to 25%.",
+    "sourceUrl": "https://www.ontario.ca/page/winter-driving"
+  },
+  {
+    "id": "share-048",
+    "section": "rules",
+    "topic": "skids",
+    "question": "Your car begins to skid on a slippery road. Which way should you steer?",
+    "options": [
+      "In the direction you want the car to go",
+      "Do not steer; hold the wheel perfectly still",
+      "In the opposite direction of where you want to go",
+      "Hard to the left, then hard to the right"
+    ],
+    "answer": 0,
+    "explanation": "Look and steer where you want the vehicle to go, and avoid oversteering, which can send you into a spin.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "share-049",
+    "section": "rules",
+    "topic": "skids",
+    "question": "What should you do with your feet as soon as your vehicle starts to skid?",
+    "options": [
+      "Pump the gas pedal quickly",
+      "Slam on the brakes and hold them down",
+      "Ease off the accelerator or brake",
+      "Press the accelerator to the floor"
+    ],
+    "answer": 2,
+    "explanation": "Easing off the pedal lets the tires regain grip. On very slippery roads, shifting to neutral can also help. Brake gently once you have control.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "share-050",
+    "section": "rules",
+    "topic": "skids",
+    "question": "Your car has anti-lock brakes (ABS) and you must stop suddenly. How should you brake?",
+    "options": [
+      "Pump the brake pedal rapidly until you stop",
+      "Press hard and hold it down, even if the pedal pulses",
+      "Press lightly at first, then let go as soon as the pedal pulses",
+      "Use only the parking brake to avoid a skid"
+    ],
+    "answer": 1,
+    "explanation": "With ABS, press hard and hold; the system prevents wheel lock-up. A pulsing pedal is normal, so do not release or pump it.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "share-051",
+    "section": "rules",
+    "topic": "hydroplaning",
+    "question": "What is hydroplaning?",
+    "options": [
+      "When your tires ride up on a layer of water and lose contact with the road",
+      "When your brakes overheat and fade after a long downhill drive in heavy rain",
+      "When water splashed by trucks blocks your view of the road ahead",
+      "When rain makes your windshield fog up from the inside of the car"
+    ],
+    "answer": 0,
+    "explanation": "On wet roads, tires can ride on top of water instead of gripping the pavement, which makes steering and braking very hard.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "share-052",
+    "section": "rules",
+    "topic": "hydroplaning",
+    "question": "Which of these best helps prevent hydroplaning?",
+    "options": [
+      "Keep good tire tread and slow down on wet roads",
+      "Let some air out of your tires before it rains",
+      "Use cruise control to keep a steady wet-road speed",
+      "Drive closer to the vehicle ahead to use its tracks"
+    ],
+    "answer": 0,
+    "explanation": "Good tread and lower speeds keep your tires in contact with the road. Cruise control should not be used on wet or slippery roads.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "share-053",
+    "section": "rules",
+    "topic": "hydroplaning",
+    "question": "You had to drive through a flooded section of road. What should you do afterward?",
+    "options": [
+      "Test your brakes in a safe spot to make sure they work",
+      "Turn off the engine at once and wait an hour",
+      "Pump the gas pedal hard to clear the water out of the engine",
+      "Drive faster for a while so the brakes dry out"
+    ],
+    "answer": 0,
+    "explanation": "Water can stop your brakes from working properly. Once it is safe, test them; if the car pulls or the pedal feels spongy, have them fixed right away.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "share-054",
+    "section": "rules",
+    "topic": "fog",
+    "question": "Which headlights should you use when driving in fog?",
+    "options": [
+      "High beams",
+      "No lights at all",
+      "Parking lights only",
+      "Low beams"
+    ],
+    "answer": 3,
+    "explanation": "High beams reflect off the fog and make it harder to see. Use low beams, plus fog lights if your vehicle has them.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "share-055",
+    "section": "rules",
+    "topic": "fog",
+    "question": "In thick fog, what should you use as a guide to stay on the road?",
+    "options": [
+      "The headlights of oncoming cars",
+      "The right edge of the road",
+      "The taillights of the car ahead",
+      "The centre line of the road"
+    ],
+    "answer": 1,
+    "explanation": "Following the centre line can draw you toward oncoming traffic. Use the right edge of the road as your guide.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "share-056",
+    "section": "rules",
+    "topic": "fog",
+    "question": "The fog becomes so thick that you can barely see. What should you do?",
+    "options": [
+      "Speed up to get through the fog bank as quickly as possible",
+      "Stop in your lane and switch on your high beams so other drivers see you",
+      "Pull completely off the road, keep low beams on and turn on hazards",
+      "Follow the car ahead closely and copy whatever it does"
+    ],
+    "answer": 2,
+    "explanation": "Never stop on the travelled part of the road in fog. Get fully off the road and make sure your vehicle can be seen.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "share-057",
+    "section": "rules",
+    "topic": "night-driving",
+    "question": "When must you switch from high beams to low beams for an oncoming vehicle?",
+    "options": [
+      "Within 30 metres of it",
+      "Within 150 metres of it",
+      "Within 60 metres of it",
+      "Within 300 metres of it"
+    ],
+    "answer": 1,
+    "explanation": "Use low beams when you are within 150 metres of an oncoming vehicle so you do not blind its driver.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "share-058",
+    "section": "rules",
+    "topic": "night-driving",
+    "question": "You are following another vehicle at night. How close can you get before you must use low beams?",
+    "options": [
+      "20 metres",
+      "60 metres",
+      "300 metres",
+      "150 metres"
+    ],
+    "answer": 1,
+    "explanation": "Switch to low beams when you are within 60 metres behind another vehicle, so your lights do not glare in its mirrors.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "share-059",
+    "section": "rules",
+    "topic": "night-driving",
+    "question": "An oncoming car's headlights are glaring in your eyes. Where should you look?",
+    "options": [
+      "Down at your dashboard until the car passes",
+      "At the centre line, a little to the left of the lights",
+      "Straight into the lights until they pass you",
+      "Up, beyond, and slightly to the right of the lights"
+    ],
+    "answer": 3,
+    "explanation": "Looking slightly to the right edge of your lane lets you keep track of the road without being blinded.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "share-060",
+    "section": "rules",
+    "topic": "fatigue",
+    "question": "According to the handbook, when do collisions involving drowsy drivers peak?",
+    "options": [
+      "Between 10 p.m. and midnight only, every day",
+      "Between 6 and 9 a.m., and between 5 and 7 p.m.",
+      "Between 2 and 6 a.m., and between 2 and 4 p.m.",
+      "Between 9 a.m. and noon, and between 7 and 9 p.m."
+    ],
+    "answer": 2,
+    "explanation": "Drowsy-driving collisions are most common in the early morning hours and in mid-afternoon.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations"
+  },
+  {
+    "id": "share-061",
+    "section": "rules",
+    "topic": "fatigue",
+    "question": "Which of these is a warning sign that you are too tired to drive?",
+    "options": [
+      "You cannot remember the last few kilometres you drove",
+      "You feel slightly hungry after an hour of driving",
+      "You check your mirrors every few seconds",
+      "You notice traffic slowing ahead of you"
+    ],
+    "answer": 0,
+    "explanation": "Signs of drowsiness include frequent yawning, drifting from your lane, missed signals and not remembering recent kilometres.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations"
+  },
+  {
+    "id": "share-062",
+    "section": "rules",
+    "topic": "fatigue",
+    "question": "You notice you are yawning a lot and drifting in your lane. What is the best thing to do?",
+    "options": [
+      "Drink a coffee and keep driving without stopping",
+      "Pull off to a safe, well-lit place, lock the doors and nap",
+      "Turn up the radio and keep driving to your destination",
+      "Open the windows and drive a little faster to get home"
+    ],
+    "answer": 1,
+    "explanation": "Caffeine, loud music and fresh air do not replace sleep. Stop somewhere safe and rest.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations"
+  },
+  {
+    "id": "share-063",
+    "section": "rules",
+    "topic": "aggressive-driving",
+    "question": "An angry driver is following you and you feel threatened. Where should you drive?",
+    "options": [
+      "Onto the shoulder so you can talk it out",
+      "To a police station or busy public place",
+      "To a quiet side road to let them pass",
+      "Straight home as quickly as you can"
+    ],
+    "answer": 1,
+    "explanation": "If you feel threatened, stay in your car with the doors locked, call police, and go somewhere public. Do not lead the other driver to your home.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations"
+  },
+  {
+    "id": "share-064",
+    "section": "rules",
+    "topic": "aggressive-driving",
+    "question": "Another driver is making rude gestures at you in traffic. What is the best response?",
+    "options": [
+      "Get out at the next light to settle the matter",
+      "Make a gesture back so they know you saw them",
+      "Brake hard in front of them to show them a lesson",
+      "Avoid eye contact and keep your distance from them"
+    ],
+    "answer": 3,
+    "explanation": "Responding can escalate the situation. Avoid eye contact or gestures and stay away from erratic drivers.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations"
+  },
+  {
+    "id": "share-065",
+    "section": "rules",
+    "topic": "aggressive-driving",
+    "question": "When you need to use your horn to alert another driver, how should you use it?",
+    "options": [
+      "With a light tap rather than a long blast",
+      "With repeated loud blasts to be sure",
+      "Never; the horn may not be used at all",
+      "With a long, steady blast every time"
+    ],
+    "answer": 0,
+    "explanation": "A short, light tap gets attention without seeming aggressive. Long blasts can provoke other drivers.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations"
+  },
+  {
+    "id": "share-066",
+    "section": "rules",
+    "topic": "emergencies",
+    "question": "Your brake pedal suddenly goes to the floor. What should you try first?",
+    "options": [
+      "Turn off the engine right away to slow the car",
+      "Shift straight into reverse to stop the car",
+      "Steer onto the grass and wait for the car to stop",
+      "Pump the brake pedal to try to build up pressure"
+    ],
+    "answer": 3,
+    "explanation": "Pumping the brake pedal may restore hydraulic pressure for a short time.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-emergencies"
+  },
+  {
+    "id": "share-067",
+    "section": "rules",
+    "topic": "emergencies",
+    "question": "Your brakes have failed and pumping the pedal did not help. What should you do next?",
+    "options": [
+      "Pull the parking brake as hard and fast as you can and let go",
+      "Turn the key off and pull it out of the ignition",
+      "Apply the parking brake firmly while holding its release button",
+      "Shift into park while the car is still moving at speed"
+    ],
+    "answer": 2,
+    "explanation": "Applying the parking brake gently but firmly, while holding the release, lets you control the stop without locking the wheels.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-emergencies"
+  },
+  {
+    "id": "share-068",
+    "section": "rules",
+    "topic": "emergencies",
+    "question": "Your accelerator pedal sticks while you are driving. What should you try first?",
+    "options": [
+      "Reach down with your hand to pull up the pedal",
+      "Turn off the ignition and remove the key at once",
+      "Pump the brakes rapidly until the engine stops",
+      "Slip your foot under the pedal to try to lift it"
+    ],
+    "answer": 3,
+    "explanation": "Try to free the pedal with your foot. Never reach down with your hands while the vehicle is moving.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-emergencies"
+  },
+  {
+    "id": "share-069",
+    "section": "rules",
+    "topic": "emergencies",
+    "question": "Your accelerator is stuck and you cannot free it. What should you do?",
+    "options": [
+      "Shift into reverse so the car slows down as quickly as possible",
+      "Keep driving normally until the car runs out of fuel and stops",
+      "Turn sharply onto the nearest side street",
+      "Turn on hazards, shift to neutral and stop off the road"
+    ],
+    "answer": 3,
+    "explanation": "In neutral the engine can no longer drive the wheels. Stop safely, turn off the ignition and call for help rather than driving on.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-emergencies"
+  },
+  {
+    "id": "share-070",
+    "section": "rules",
+    "topic": "emergencies",
+    "question": "Your right wheels drop off the edge of the pavement onto the gravel shoulder. What should you do?",
+    "options": [
+      "Speed up to pull the car back onto the pavement right away",
+      "Let go of the wheel so the car can straighten itself out",
+      "Brake hard and yank the wheel back onto the pavement right away",
+      "Grip the wheel, ease off the gas, then steer back when in control"
+    ],
+    "answer": 3,
+    "explanation": "Avoid hard braking and sudden steering. Slow down first, then steer back onto the pavement once the vehicle is under control.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-emergencies"
+  },
+  {
+    "id": "share-071",
+    "section": "rules",
+    "topic": "emergencies",
+    "question": "A front tire blows out while you are driving. What should you do?",
+    "options": [
+      "Steer sharply toward the shoulder and brake at the same time",
+      "Speed up so the car stays stable until you reach an exit",
+      "Steer firmly, ease off the gas, and stop off the road",
+      "Brake as hard as you can and hold the steering wheel loosely"
+    ],
+    "answer": 2,
+    "explanation": "Expect the steering to pull and vibrate. Steer firmly where you want to go while slowing down, then stop safely off the road.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-emergencies"
+  },
+  {
+    "id": "share-072",
+    "section": "rules",
+    "topic": "emergencies",
+    "question": "After a crash, you see that one of the vehicles is on fire. What should you do?",
+    "options": [
+      "Drive the burning vehicle over to the side of the road",
+      "Open the hood to see where the fire is coming from",
+      "Get everyone out and move them well away from the vehicles",
+      "Keep everyone inside their vehicles until firefighters arrive"
+    ],
+    "answer": 2,
+    "explanation": "If a vehicle is on fire, get people out and keep them well clear. Keep smoking, matches and flares away from the vehicles.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-emergencies"
+  },
+  {
+    "id": "share-073",
+    "section": "rules",
+    "topic": "emergencies",
+    "question": "Your vehicle stalls on a railway crossing. What is the first thing you should do?",
+    "options": [
+      "Stay inside and keep trying to restart the engine",
+      "Get out and try to push the car off the tracks",
+      "Get everyone out and away from the tracks right away",
+      "Turn on your hazards and wait for the train to stop"
+    ],
+    "answer": 2,
+    "explanation": "A train can need up to 2 km to stop. Get everyone out immediately, move to a safe place away from the tracks, then contact the authorities.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping"
+  },
+  {
+    "id": "share-074",
+    "section": "rules",
+    "topic": "emergencies",
+    "question": "Your car develops a problem on a freeway. What should you do?",
+    "options": [
+      "Keep driving slowly in the right lane until the car stops by itself",
+      "Turn on hazards, move to the shoulder, and stay inside with doors locked",
+      "Stop in your lane and walk along the freeway to find help nearby",
+      "Stop in your lane and raise the hood so other drivers know you need help"
+    ],
+    "answer": 1,
+    "explanation": "Never stop in a driving lane. Get onto the shoulder at the first sign of trouble, leave by the door away from traffic if needed, and wait in the locked car for help.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-emergencies"
+  },
+  {
+    "id": "share-075",
+    "section": "rules",
+    "topic": "animals",
+    "question": "You spot a deer standing near the edge of the road ahead. What should you do?",
+    "options": [
+      "Speed up to pass before it moves",
+      "Stop on the shoulder to watch it",
+      "Slow down and sound your horn",
+      "Flash your high beams repeatedly"
+    ],
+    "answer": 2,
+    "explanation": "Slow down and use your horn to scare the animal off. Do not stop to watch it, and stay in your vehicle.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations"
+  },
+  {
+    "id": "share-076",
+    "section": "rules",
+    "topic": "animals",
+    "question": "A moose steps into your lane. Why should you avoid trying to drive around it?",
+    "options": [
+      "Its movements are unpredictable and it may step into your new path",
+      "Moose will always stay perfectly still once they are on the road",
+      "It is illegal to swerve on any road with a posted speed limit",
+      "Moose always run toward the shoulder, so you should drive there"
+    ],
+    "answer": 0,
+    "explanation": "Animals can move suddenly in any direction. The handbook advises slowing down rather than trying to drive around them.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations"
+  },
+  {
+    "id": "share-077",
+    "section": "rules",
+    "topic": "animals",
+    "question": "You are driving at night through an area with deer crossing signs. What should you watch for?",
+    "options": [
+      "Only animals already standing in the middle of your lane",
+      "Shining eyes at the roadside, and more animals behind the first",
+      "Nothing different, since animals avoid roads after dark",
+      "Animals only on the left side of the road, near oncoming cars"
+    ],
+    "answer": 1,
+    "explanation": "Scan from shoulder to shoulder and slow down, especially at night. Eyes reflecting your headlights are an early warning, and animals often travel in groups.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations"
+  },
+  {
+    "id": "share-078",
+    "section": "rules",
+    "topic": "defensive-driving",
+    "question": "Defensive driving is built on three main ideas. What are they?",
+    "options": [
+      "Horn use, high beams and signals",
+      "Speed, power and quick reflexes",
+      "Following closely, passing and merging",
+      "Visibility, space and communication"
+    ],
+    "answer": 3,
+    "explanation": "Defensive (strategic) driving means spotting dangers early and acting to avoid them, based on visibility, space and communication.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/safe-and-responsible-driving"
+  },
+  {
+    "id": "share-080",
+    "section": "rules",
+    "topic": "defensive-driving",
+    "question": "What is meant by \"overdriving your headlights\" at night?",
+    "options": [
+      "Driving at night with one headlight burned out on a dark country road",
+      "Driving with headlights on during bright daylight hours",
+      "Driving with high beams on when cars are coming toward you",
+      "Driving so fast you cannot stop within the area your lights show"
+    ],
+    "answer": 3,
+    "explanation": "If your stopping distance is longer than the distance lit by your low beams, you cannot stop in time for something you see too late.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  }
+]

@@ -1,0 +1,1187 @@
+[
+  {
+    "id": "road-001",
+    "section": "rules",
+    "topic": "speed-limits",
+    "question": "You are driving through a town and see no speed limit signs. What is the highest speed you may legally drive?",
+    "options": [
+      "40 km/h",
+      "50 km/h",
+      "60 km/h",
+      "70 km/h"
+    ],
+    "answer": 1,
+    "explanation": "When no limit is posted, Ontario sets a 50 km/h maximum inside cities, towns and villages. Lower speeds may still be needed for conditions.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along"
+  },
+  {
+    "id": "road-002",
+    "section": "rules",
+    "topic": "speed-limits",
+    "question": "On a rural road outside any city, town or village with no posted limit, what is the maximum speed?",
+    "options": [
+      "60 km/h",
+      "80 km/h",
+      "90 km/h",
+      "100 km/h"
+    ],
+    "answer": 1,
+    "explanation": "Outside built-up areas the default maximum is 80 km/h when no sign says otherwise. 90 or 100 km/h applies only where it is posted.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along"
+  },
+  {
+    "id": "road-003",
+    "section": "rules",
+    "topic": "speed-limits",
+    "question": "Heavy rain is falling on a road posted at 80 km/h. How should you choose your speed?",
+    "options": [
+      "Set cruise control at the posted limit",
+      "Slow below the limit so you can stop safely",
+      "Match the fastest vehicle in your lane",
+      "Hold 80 km/h since it is the legal limit"
+    ],
+    "answer": 1,
+    "explanation": "A posted limit is the most you may drive in good conditions. In bad weather, heavy traffic or work zones you must drive slower so you can always stop safely.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along"
+  },
+  {
+    "id": "road-005",
+    "section": "rules",
+    "topic": "speed-limits",
+    "question": "How many demerit points does a driver get for speeding 16 to 29 km/h over the limit?",
+    "options": [
+      "2 points",
+      "3 points",
+      "4 points",
+      "6 points"
+    ],
+    "answer": 1,
+    "explanation": "Going 16 to 29 km/h over costs 3 demerit points. The penalty rises to 4 points at 30 to 49 km/h over and 6 points at 50 km/h or more.",
+    "sourceUrl": "https://www.ontario.ca/page/understanding-demerit-points"
+  },
+  {
+    "id": "road-006",
+    "section": "rules",
+    "topic": "speed-limits",
+    "question": "A small speed sign is posted under a curve warning sign. What does it tell you?",
+    "options": [
+      "The new limit after the curve ends",
+      "The highest safe speed for that curve",
+      "The speed limit for trucks only",
+      "The lowest speed allowed on the curve"
+    ],
+    "answer": 1,
+    "explanation": "A speed tab under a curve warning shows the maximum safe speed for taking that curve. It does not set a minimum or a truck-only limit.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "road-007",
+    "section": "rules",
+    "topic": "following-distance",
+    "question": "Under ideal driving conditions, what is the minimum following distance behind the vehicle ahead?",
+    "options": [
+      "At least one car length",
+      "At least two seconds",
+      "At least half a second",
+      "At least one second"
+    ],
+    "answer": 1,
+    "explanation": "Ontario teaches a gap of at least two seconds behind the vehicle in front. That is a minimum for good conditions, so add more time when conditions are worse.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along"
+  },
+  {
+    "id": "road-008",
+    "section": "rules",
+    "topic": "following-distance",
+    "question": "How do you measure your following gap using the time method?",
+    "options": [
+      "Count car lengths between you and the car ahead in your mirror",
+      "Divide your speed in km/h by ten to get a gap in metres",
+      "Count seconds after you pass a fixed point until the car ahead brakes",
+      "Count seconds from when the car ahead passes a fixed point until you reach it"
+    ],
+    "answer": 3,
+    "explanation": "Pick a fixed roadside marker. When the rear of the vehicle ahead passes it, start counting; if you reach the marker before two seconds, you are too close.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along"
+  },
+  {
+    "id": "road-009",
+    "section": "rules",
+    "topic": "following-distance",
+    "question": "Which statement about the two-second following rule is correct?",
+    "options": [
+      "It is the maximum gap allowed in city traffic",
+      "It no longer applies once you pass 80 km/h",
+      "It only applies to drivers following trucks",
+      "It is a minimum that applies only in ideal conditions"
+    ],
+    "answer": 3,
+    "explanation": "Two seconds is the least space you should keep, and only when conditions are ideal. Increase the gap in bad weather and behind motorcycles, large trucks or heavy loads.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along"
+  },
+  {
+    "id": "road-010",
+    "section": "rules",
+    "topic": "following-distance",
+    "question": "A large truck is ahead of you in the next lane. You cannot see the driver's face in the truck's side mirror. What does that mean?",
+    "options": [
+      "The truck driver probably cannot see you",
+      "The truck is about to turn right",
+      "The truck driver is signalling you to pass",
+      "You are at a safe distance from the truck"
+    ],
+    "answer": 0,
+    "explanation": "If you cannot see the truck driver's face in their mirror, you are in one of the truck's large blind spots. Move to where the driver can see you.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "road-011",
+    "section": "rules",
+    "topic": "lane-position",
+    "question": "On a road with two or more lanes in your direction, you are driving slower than most traffic. Where should you be?",
+    "options": [
+      "Straddling two lanes to stay visible",
+      "In whichever lane is least busy",
+      "In the right-hand lane",
+      "In the far left lane"
+    ],
+    "answer": 2,
+    "explanation": "Slower traffic keeps right on multi-lane roads. The left lanes are for passing and for vehicles turning left.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along"
+  },
+  {
+    "id": "road-012",
+    "section": "rules",
+    "topic": "lane-position",
+    "question": "How should you use the far left lane of a multi-lane freeway?",
+    "options": [
+      "Only when driving under the speed limit",
+      "As your normal lane for long trips",
+      "Only for exiting on the left side",
+      "To pass slower traffic, then move back right"
+    ],
+    "answer": 3,
+    "explanation": "The far left lane is for passing vehicles moving slower than the limit. Once you have passed, return to the right rather than staying in it.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/freeway-driving"
+  },
+  {
+    "id": "road-013",
+    "section": "rules",
+    "topic": "lane-position",
+    "question": "On a freeway with three or more lanes in each direction, which lane are large trucks generally not allowed to use?",
+    "options": [
+      "The acceleration lane",
+      "Any centre lane",
+      "The far left lane",
+      "The far right lane"
+    ],
+    "answer": 2,
+    "explanation": "Many freeways with three or more lanes per direction ban large trucks from the far left lane. If a truck behind you wants to pass from the next lane, move right when you can.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions"
+  },
+  {
+    "id": "road-014",
+    "section": "rules",
+    "topic": "lane-position",
+    "question": "The centre lane of a road is marked as a two-way left-turn lane. Which use is allowed?",
+    "options": [
+      "Parking briefly to drop off a passenger",
+      "Driving straight through traffic jams",
+      "Passing a slow vehicle ahead of you",
+      "Waiting there to make a left turn"
+    ],
+    "answer": 3,
+    "explanation": "A two-way left-turn lane lets drivers from both directions wait to turn left without holding up traffic. It must never be used for passing.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "road-015",
+    "section": "rules",
+    "topic": "lane-changes",
+    "question": "Besides checking your mirrors, what must you do before changing lanes?",
+    "options": [
+      "Look over your shoulder into your blind spot",
+      "Tap your horn to warn drivers behind",
+      "Brake lightly to open a bigger gap",
+      "Flash your high beams at the next lane"
+    ],
+    "answer": 0,
+    "explanation": "Mirrors leave blind spots, so a quick shoulder check is needed before moving over. Then signal and steer gradually into the new lane.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions"
+  },
+  {
+    "id": "road-016",
+    "section": "rules",
+    "topic": "lane-changes",
+    "question": "What should your speed do while you change lanes?",
+    "options": [
+      "Change only after braking hard",
+      "Drop well below the speed of traffic",
+      "Stay steady or increase gently",
+      "Come almost to a stop first"
+    ],
+    "answer": 2,
+    "explanation": "Slowing down during a lane change disrupts traffic behind you. Hold your speed or ease it up slightly as you move over.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions"
+  },
+  {
+    "id": "road-017",
+    "section": "rules",
+    "topic": "lane-changes",
+    "question": "On most cars, where are the blind spots that mirrors do not show?",
+    "options": [
+      "Straight behind the rear window",
+      "Directly in front of the bumper",
+      "Under the side mirrors only",
+      "At the rear left and rear right"
+    ],
+    "answer": 3,
+    "explanation": "The usual blind spots sit behind you to the left and to the right. Turn your head to check them, because side mirrors cover only a narrow angle.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive"
+  },
+  {
+    "id": "road-018",
+    "section": "rules",
+    "topic": "lane-changes",
+    "question": "Where should you avoid changing lanes?",
+    "options": [
+      "In or near an intersection",
+      "On any road with a broken white line",
+      "On straight stretches of highway",
+      "Anywhere the limit is above 50 km/h"
+    ],
+    "answer": 0,
+    "explanation": "Changing lanes in or close to an intersection is risky because turning traffic, pedestrians and signals all compete for your attention.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions"
+  },
+  {
+    "id": "road-019",
+    "section": "rules",
+    "topic": "lane-changes",
+    "question": "You are about to move from the right lane to the middle lane of a three-lane road. What extra check is needed?",
+    "options": [
+      "Confirm the middle lane is marked with a broken yellow line",
+      "Make sure the car directly ahead of you has its brakes on",
+      "Check that the right lane behind you has no parked cars",
+      "Watch for a car in the far lane moving into the middle lane"
+    ],
+    "answer": 3,
+    "explanation": "Before you move over, recheck for drivers coming fast from behind and for anyone two lanes over who may be heading for the same space.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions"
+  },
+  {
+    "id": "road-020",
+    "section": "rules",
+    "topic": "lane-changes",
+    "question": "About how often should you check your mirrors during normal driving?",
+    "options": [
+      "Only when you plan to turn",
+      "Only when you hear a siren",
+      "Every minute or so",
+      "Every five seconds or so"
+    ],
+    "answer": 3,
+    "explanation": "Regular mirror checks, about every five seconds, keep you aware of traffic behind and beside you so you are not surprised.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along"
+  },
+  {
+    "id": "road-021",
+    "section": "rules",
+    "topic": "passing",
+    "question": "After passing a vehicle, when is it safe to move back into its lane?",
+    "options": [
+      "As soon as your rear bumper clears its front",
+      "When you see its whole front in your inside mirror",
+      "Once you are one car length ahead of it",
+      "When its driver flashes the headlights at you"
+    ],
+    "answer": 1,
+    "explanation": "Wait until the entire front of the passed vehicle shows in your inside rear-view mirror, then signal and return. Cutting back sooner can force the other driver to brake.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions"
+  },
+  {
+    "id": "road-022",
+    "section": "rules",
+    "topic": "passing",
+    "question": "Within what distance of a bridge, viaduct or tunnel are you not allowed to pass by going left of the centre line?",
+    "options": [
+      "10 metres",
+      "15 metres",
+      "20 metres",
+      "30 metres"
+    ],
+    "answer": 3,
+    "explanation": "Passing on the left of the centre line is not allowed within 30 metres of a bridge, viaduct or tunnel, where space and sight lines are limited.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions"
+  },
+  {
+    "id": "road-023",
+    "section": "rules",
+    "topic": "passing",
+    "question": "You are nearing the top of a hill on a two-lane road and a slow car is ahead. What should you do?",
+    "options": [
+      "Stay behind it until you can see far enough ahead",
+      "Pass quickly so you finish before reaching the top",
+      "Pass it by moving onto the right shoulder instead",
+      "Sound your horn and pass as you go over the crest"
+    ],
+    "answer": 0,
+    "explanation": "Passing is not allowed approaching the crest of a hill or a curve where you cannot see oncoming traffic. If in doubt, do not pass.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions"
+  },
+  {
+    "id": "road-024",
+    "section": "rules",
+    "topic": "passing",
+    "question": "When are you allowed to use a paved right shoulder to pass?",
+    "options": [
+      "To pass a vehicle turning left",
+      "To get around a traffic jam",
+      "To overtake a vehicle merging onto a road",
+      "To pass any slow vehicle in traffic"
+    ],
+    "answer": 0,
+    "explanation": "The right shoulder may be used only to get around a left-turning vehicle, and only if the shoulder is paved. You may never pass on the left shoulder.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions"
+  },
+  {
+    "id": "road-025",
+    "section": "rules",
+    "topic": "passing",
+    "question": "Which of these is a situation where passing on the right is generally allowed?",
+    "options": [
+      "Passing on the right of a car at a crossover",
+      "Overtaking a streetcar on a two-way street",
+      "Using the left shoulder on a highway",
+      "Passing a school bus with red lights flashing"
+    ],
+    "answer": 1,
+    "explanation": "Passing on the right is generally allowed on multi-lane or one-way roads, around a left-turning vehicle, and when overtaking a streetcar. Streetcars are passed on the right unless the road is one-way.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions"
+  },
+  {
+    "id": "road-026",
+    "section": "rules",
+    "topic": "passing",
+    "question": "While you are passing, the other driver speeds up. What should you do?",
+    "options": [
+      "Hold your position beside the vehicle",
+      "Drop back and return to your original lane",
+      "Accelerate harder to finish the pass",
+      "Sound your horn until the driver slows"
+    ],
+    "answer": 1,
+    "explanation": "Do not race another driver. Ease off, fall back, and return to your lane when it is safe.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions"
+  },
+  {
+    "id": "road-027",
+    "section": "rules",
+    "topic": "passing",
+    "question": "You are passing a car at night. When should you switch to your high beams?",
+    "options": [
+      "Just before you pull out to pass",
+      "Once you are alongside the car you are passing",
+      "Only after you have returned to your lane",
+      "As you come up behind the car"
+    ],
+    "answer": 1,
+    "explanation": "Use low beams as you approach so you do not dazzle the driver ahead. Switch to high beams when you are alongside, then return when you can see their whole front in your mirror.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions"
+  },
+  {
+    "id": "road-028",
+    "section": "rules",
+    "topic": "passing",
+    "question": "A moving snow plow is clearing the lane ahead of you. When may you pass it?",
+    "options": [
+      "Whenever its blue lights are off",
+      "Never while it is moving",
+      "On the right if the shoulder is paved",
+      "Once you have flashed your headlights"
+    ],
+    "answer": 1,
+    "explanation": "Do not pass a moving snow plow under any conditions. On freeways, never try to drive between plows working in a staggered line.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions"
+  },
+  {
+    "id": "road-029",
+    "section": "rules",
+    "topic": "passing",
+    "question": "How should you pass a cyclist riding in your lane?",
+    "options": [
+      "Change lanes, leaving at least one metre",
+      "Share the lane and pass close at low speed",
+      "Pass close on the right side of the cyclist",
+      "Sound your horn and pass within the lane"
+    ],
+    "answer": 0,
+    "explanation": "Pass cyclists by changing lanes, not by squeezing past in the same lane. Leave at least one metre of space where practical; failing to can bring a fine and 2 demerit points.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "road-030",
+    "section": "rules",
+    "topic": "being-passed",
+    "question": "Another driver signals and starts to pass you. What must you avoid doing?",
+    "options": [
+      "Staying in your own lane",
+      "Checking your mirrors",
+      "Keeping a steady speed",
+      "Speeding up while they pass"
+    ],
+    "answer": 3,
+    "explanation": "Speeding up while someone is passing you is both dangerous and against the law. Hold your speed or ease off so the pass can finish safely.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions"
+  },
+  {
+    "id": "road-031",
+    "section": "rules",
+    "topic": "being-passed",
+    "question": "On an undivided two-lane road, a driver has moved into the oncoming lane to pass you. What should you do?",
+    "options": [
+      "Brake hard and stop so they can cut in quickly",
+      "Move toward the centre line so they cannot cut in",
+      "Keep right in your lane and be ready to slow",
+      "Speed up so they have to drop back behind you"
+    ],
+    "answer": 2,
+    "explanation": "Keep right in your lane and be prepared to slow down so the passing driver can get back in ahead of you.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-positions"
+  },
+  {
+    "id": "road-032",
+    "section": "rules",
+    "topic": "pavement-markings",
+    "question": "What does a yellow line on the road tell you?",
+    "options": [
+      "It separates lanes going in the same direction",
+      "It marks a lane reserved for buses and taxis",
+      "It separates traffic going in opposite directions",
+      "It shows where parking is allowed at the curb"
+    ],
+    "answer": 2,
+    "explanation": "Yellow lines divide traffic moving in opposite directions. White lines divide lanes moving the same way.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings"
+  },
+  {
+    "id": "road-033",
+    "section": "rules",
+    "topic": "pavement-markings",
+    "question": "What does a white lane line between two lanes tell you?",
+    "options": [
+      "Traffic on both sides moves the same way",
+      "Traffic on each side moves in opposite ways",
+      "The road ahead is a school zone",
+      "The lane to the right is for parking"
+    ],
+    "answer": 0,
+    "explanation": "White lane lines separate lanes of traffic travelling in the same direction.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings"
+  },
+  {
+    "id": "road-034",
+    "section": "rules",
+    "topic": "pavement-markings",
+    "question": "There is a solid line on the left side of your lane. What does it mean?",
+    "options": [
+      "Your lane is about to end",
+      "Passing is not safe here",
+      "You may pass if the road looks clear",
+      "The lane is reserved for buses"
+    ],
+    "answer": 1,
+    "explanation": "A solid line on your left signals that passing is unsafe. Stay in your lane.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings"
+  },
+  {
+    "id": "road-035",
+    "section": "rules",
+    "topic": "pavement-markings",
+    "question": "When a broken yellow line is on your left, what may you do?",
+    "options": [
+      "Park on the left side of the road facing traffic",
+      "Pass at any time without needing to check ahead",
+      "Pass if the way is clear and enough broken line remains",
+      "Make a U-turn across the line whenever you like"
+    ],
+    "answer": 2,
+    "explanation": "A broken yellow line on your left allows passing, but only when the way is clear and there are enough broken lines ahead to finish the pass safely.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings"
+  },
+  {
+    "id": "road-036",
+    "section": "rules",
+    "topic": "pavement-markings",
+    "question": "Wide, closely spaced broken lines (continuity lines) appear on the left of your lane. What does that tell you?",
+    "options": [
+      "Your lane is ending or exiting ahead",
+      "Passing is not allowed for 1 km",
+      "Your lane continues unaffected",
+      "A bus stop is just ahead"
+    ],
+    "answer": 0,
+    "explanation": "Continuity lines on your left mean your lane will end or exit; change lanes if you want to keep going straight. When they are on your right, your lane continues.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings"
+  },
+  {
+    "id": "road-037",
+    "section": "rules",
+    "topic": "pavement-markings",
+    "question": "A white arrow is painted in your lane at an intersection. What does it mean?",
+    "options": [
+      "It marks where pedestrians cross",
+      "It shows the direction of the nearest exit",
+      "It is a suggested direction only",
+      "You may only go in the direction it points"
+    ],
+    "answer": 3,
+    "explanation": "A lane arrow limits that lane to the movement shown. If it points left only, you may not go straight from that lane.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings"
+  },
+  {
+    "id": "road-038",
+    "section": "rules",
+    "topic": "pavement-markings",
+    "question": "What do two solid lines leading around a bridge pier or concrete island do?",
+    "options": [
+      "Show a lane reserved for bicycles",
+      "Guide traffic around the fixed object",
+      "Mark the start of a passing zone",
+      "Mark an area where you may stop"
+    ],
+    "answer": 1,
+    "explanation": "Two solid lines steer drivers around fixed hazards such as piers or islands, which may also carry yellow and black warning markings.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings"
+  },
+  {
+    "id": "road-039",
+    "section": "rules",
+    "topic": "reserved-lanes",
+    "question": "On provincial highways, how many people must be in a car to use a high-occupancy vehicle (HOV) lane?",
+    "options": [
+      "At least two, including the driver",
+      "At least four, including the driver",
+      "At least three, including the driver",
+      "At least two, not counting the driver"
+    ],
+    "answer": 0,
+    "explanation": "Provincial HOV lanes need a minimum of two people, the driver plus at least one passenger, unless the vehicle is one of the exempt types.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/freeway-driving"
+  },
+  {
+    "id": "road-040",
+    "section": "rules",
+    "topic": "reserved-lanes",
+    "question": "When are HOV lanes on Ontario's provincial highways in effect?",
+    "options": [
+      "Only during weekday rush hours",
+      "Only between 6 a.m. and 7 p.m.",
+      "24 hours a day, every day",
+      "Only on weekends and holidays"
+    ],
+    "answer": 2,
+    "explanation": "Provincial HOV lanes are reserved around the clock, seven days a week.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/freeway-driving"
+  },
+  {
+    "id": "road-041",
+    "section": "rules",
+    "topic": "reserved-lanes",
+    "question": "How may you enter or leave a provincial HOV lane?",
+    "options": [
+      "By crossing the striped buffer anywhere",
+      "At any point where traffic is light",
+      "Only at the very end of the highway",
+      "Only at marked entry and exit zones"
+    ],
+    "answer": 3,
+    "explanation": "Crossing the striped buffer to get in or out is illegal and unsafe. Use the designated access points, which are marked with signs and broken lines.",
+    "sourceUrl": "https://www.ontario.ca/page/high-occupancy-vehicle-hov-lanes"
+  },
+  {
+    "id": "road-042",
+    "section": "rules",
+    "topic": "reserved-lanes",
+    "question": "Which vehicle may use a provincial HOV lane with only the driver on board?",
+    "options": [
+      "A vehicle with an Ontario green licence plate",
+      "A minivan that is towing a small trailer",
+      "A pickup truck making a short local trip",
+      "A regular car being driven late at night"
+    ],
+    "answer": 0,
+    "explanation": "Eligible plug-in hybrid and battery-electric vehicles with green plates may use HOV lanes with any number of occupants. Ordinary cars and trucks need at least two people.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/freeway-driving"
+  },
+  {
+    "id": "road-043",
+    "section": "rules",
+    "topic": "reserved-lanes",
+    "question": "What does a reserved lane sign with a white diamond symbol tell drivers?",
+    "options": [
+      "The lane is only for certain types of vehicles",
+      "The lane is closed for road work",
+      "The lane is for slow-moving traffic",
+      "The lane is for vehicles about to exit"
+    ],
+    "answer": 0,
+    "explanation": "Reserved lane signs limit a lane to certain vehicles, such as buses, taxis, carpools or bicycles, either all the time or at set hours shown on the sign.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "road-044",
+    "section": "rules",
+    "topic": "reserved-lanes",
+    "question": "You need to turn right at a corner where there is a bicycle lane. What should you do?",
+    "options": [
+      "Turn from your lane and let cyclists stop for you",
+      "Drive in the bike lane for the whole block first",
+      "Sound your horn so cyclists clear out of the lane",
+      "Check your blind spot, then enter the bike lane and turn"
+    ],
+    "answer": 3,
+    "explanation": "You may need to enter or cross a bike lane to turn right. Check your mirrors and right blind spot first so you do not cut off a cyclist.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "road-045",
+    "section": "rules",
+    "topic": "reserved-lanes",
+    "question": "A municipal bus in a bus bay begins flashing its left turn signals. What must you do?",
+    "options": [
+      "Let the bus back into traffic",
+      "Move into the bus bay behind it",
+      "Sound your horn to warn the driver",
+      "Speed up to pass before it pulls out"
+    ],
+    "answer": 0,
+    "explanation": "When a bus leaving a bus bay flashes its left signals, drivers coming up behind must allow it to re-enter traffic.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "road-046",
+    "section": "rules",
+    "topic": "freeway-driving",
+    "question": "What is the acceleration lane at a freeway entrance used for?",
+    "options": [
+      "Driving slowly to read exit signs",
+      "Building up speed to match freeway traffic",
+      "Passing slow vehicles on the freeway",
+      "Stopping to wait for a large gap"
+    ],
+    "answer": 1,
+    "explanation": "Use the acceleration lane to reach the speed of freeway traffic, then signal and merge smoothly into a safe gap.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/freeway-driving"
+  },
+  {
+    "id": "road-047",
+    "section": "rules",
+    "topic": "freeway-driving",
+    "question": "Some freeway on-ramps join from the left side. What should you expect?",
+    "options": [
+      "You enter the fast lane first, so speed up quickly",
+      "You join the slowest lane of freeway traffic first",
+      "You must come to a stop at the end of the ramp",
+      "Freeway traffic must stop to let you merge in"
+    ],
+    "answer": 0,
+    "explanation": "Left-side ramps put you into the fast lane first, so you may need to accelerate more quickly to match traffic.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/freeway-driving"
+  },
+  {
+    "id": "road-048",
+    "section": "rules",
+    "topic": "freeway-driving",
+    "question": "You are driving in the right lane of a freeway and a vehicle is merging from an entrance ramp. What should you do?",
+    "options": [
+      "Sound your horn to warn the driver",
+      "Move left if safe to give it room",
+      "Brake to a stop to let it in",
+      "Speed up so it must merge behind you"
+    ],
+    "answer": 1,
+    "explanation": "Drivers already on the freeway should move over when it is safe, leaving space for merging vehicles.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/freeway-driving"
+  },
+  {
+    "id": "road-049",
+    "section": "rules",
+    "topic": "freeway-driving",
+    "question": "When should you begin slowing down to leave a freeway?",
+    "options": [
+      "Once you reach the end of the exit ramp",
+      "While still in the right through lane",
+      "After you move into the deceleration lane",
+      "Before you signal for the exit"
+    ],
+    "answer": 2,
+    "explanation": "Signal and move into the deceleration lane without slowing first, then reduce speed gradually to the ramp's posted speed.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/freeway-driving"
+  },
+  {
+    "id": "road-050",
+    "section": "rules",
+    "topic": "freeway-driving",
+    "question": "You miss your exit on a freeway. What should you do?",
+    "options": [
+      "Stop on the shoulder and back up",
+      "Cross the grass median to turn around",
+      "Carry on to the next exit",
+      "Stop in your lane and wait for a gap"
+    ],
+    "answer": 2,
+    "explanation": "Never stop or reverse on a freeway because you missed an exit. Continue to the next exit and find your way back from there.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/freeway-driving"
+  },
+  {
+    "id": "road-051",
+    "section": "rules",
+    "topic": "freeway-driving",
+    "question": "After a long stretch at highway speed, you exit onto a ramp. Why should you check your speedometer?",
+    "options": [
+      "Ramps have a minimum speed to obey",
+      "You may be going faster than it feels",
+      "Your speedometer resets after the highway",
+      "Ramp speed limits are not posted"
+    ],
+    "answer": 1,
+    "explanation": "Speed adaptation, or velocitization, makes highway speed feel normal, so you may take a ramp too fast. Check the speedometer and slow to the posted ramp speed.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/freeway-driving"
+  },
+  {
+    "id": "road-052",
+    "section": "rules",
+    "topic": "freeway-driving",
+    "question": "On a freeway, about how far ahead should you be looking?",
+    "options": [
+      "Only at the vehicle directly ahead",
+      "Where you will be in 15 to 20 seconds",
+      "Where you will be in 2 to 3 seconds",
+      "Mostly at your mirrors, not ahead"
+    ],
+    "answer": 1,
+    "explanation": "Scanning 15 to 20 seconds ahead at freeway speed, or as far as you can see, gives you time to spot problems and react.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/freeway-driving"
+  },
+  {
+    "id": "road-053",
+    "section": "rules",
+    "topic": "headlights",
+    "question": "Between which times must your headlights be on?",
+    "options": [
+      "From half an hour before sunset to half an hour after sunrise",
+      "From one hour after sunset until one hour before sunrise",
+      "From sunset until sunrise, and at no other time",
+      "From 8 p.m. until 6 a.m. in every season of the year"
+    ],
+    "answer": 0,
+    "explanation": "Ontario requires headlights from one-half hour before sunset to one-half hour after sunrise, and in other poor light conditions.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive"
+  },
+  {
+    "id": "road-054",
+    "section": "rules",
+    "topic": "headlights",
+    "question": "Apart from night-time, when else must you turn on your headlights?",
+    "options": [
+      "Only when it is snowing heavily and the roads are white",
+      "Only when most other drivers around you have theirs on",
+      "When you cannot clearly see people or vehicles within 150 metres",
+      "When you cannot clearly see people or vehicles within 500 metres"
+    ],
+    "answer": 2,
+    "explanation": "Headlights are required whenever poor light keeps you from clearly seeing people or vehicles less than 150 metres away.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive"
+  },
+  {
+    "id": "road-055",
+    "section": "rules",
+    "topic": "headlights",
+    "question": "Within what distance of an oncoming vehicle must you switch from high beams to low beams?",
+    "options": [
+      "30 metres",
+      "60 metres",
+      "150 metres",
+      "300 metres"
+    ],
+    "answer": 2,
+    "explanation": "Dim your lights within 150 metres of an oncoming vehicle so you do not blind its driver. This applies on all roads, including divided ones.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive"
+  },
+  {
+    "id": "road-056",
+    "section": "rules",
+    "topic": "headlights",
+    "question": "Within what distance behind another vehicle must you use low beams?",
+    "options": [
+      "15 metres",
+      "30 metres",
+      "60 metres",
+      "150 metres"
+    ],
+    "answer": 2,
+    "explanation": "Switch to low beams when you are less than 60 metres behind a vehicle, unless you are passing it, so your lights do not glare in its mirrors.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive"
+  },
+  {
+    "id": "road-057",
+    "section": "rules",
+    "topic": "headlights",
+    "question": "Which headlights should you use in thick fog?",
+    "options": [
+      "High beams",
+      "Low beams",
+      "Parking lights only",
+      "No lights at all"
+    ],
+    "answer": 1,
+    "explanation": "In fog, high beams reflect off the water droplets and make it harder to see. Use low beams, plus fog lights if you have them.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "road-058",
+    "section": "rules",
+    "topic": "headlights",
+    "question": "Why should you not rely on daytime running lights after dark?",
+    "options": [
+      "They only switch on at speeds above 50 km/h",
+      "They use far too much fuel when it is dark",
+      "Other lights such as tail lights may stay off",
+      "They are much brighter than your high beams"
+    ],
+    "answer": 2,
+    "explanation": "Daytime running lights are for good light only. They may glare and may leave tail lights and other required lights off, so turn on your headlights at night.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive"
+  },
+  {
+    "id": "road-059",
+    "section": "rules",
+    "topic": "headlights",
+    "question": "What does it mean to overdrive your headlights?",
+    "options": [
+      "Driving with only one of your headlights working",
+      "Your stopping distance is longer than you can see",
+      "Leaving your headlights switched on in daylight",
+      "Using your high beams on a well-lit city street"
+    ],
+    "answer": 1,
+    "explanation": "If you cannot stop within the distance your headlights light up, you are overdriving them. Slow down, especially on unlit roads.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "road-060",
+    "section": "rules",
+    "topic": "parking",
+    "question": "What is the minimum distance you must park from a fire hydrant?",
+    "options": [
+      "1 metre",
+      "2 metres",
+      "3 metres",
+      "6 metres"
+    ],
+    "answer": 2,
+    "explanation": "Keep at least 3 metres between your vehicle and a fire hydrant so firefighters can reach it.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways"
+  },
+  {
+    "id": "road-061",
+    "section": "rules",
+    "topic": "parking",
+    "question": "How close to an intersection with traffic lights may you park?",
+    "options": [
+      "No closer than 3 metres",
+      "No closer than 6 metres",
+      "No closer than 9 metres",
+      "No closer than 15 metres"
+    ],
+    "answer": 3,
+    "explanation": "Near an intersection controlled by traffic lights you must stay at least 15 metres away. Without lights the minimum is 9 metres.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways"
+  },
+  {
+    "id": "road-062",
+    "section": "rules",
+    "topic": "parking",
+    "question": "How close to an intersection without traffic lights may you park?",
+    "options": [
+      "No closer than 1 metre",
+      "No closer than 3 metres",
+      "No closer than 5 metres",
+      "No closer than 9 metres"
+    ],
+    "answer": 3,
+    "explanation": "At an intersection with no traffic lights, park at least 9 metres away. The distance rises to 15 metres where there are lights.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways"
+  },
+  {
+    "id": "road-063",
+    "section": "rules",
+    "topic": "parking",
+    "question": "What is the closest you may park to the nearest rail of a railway level crossing?",
+    "options": [
+      "3 metres",
+      "5 metres",
+      "9 metres",
+      "15 metres"
+    ],
+    "answer": 3,
+    "explanation": "Park at least 15 metres from the nearest rail of a level crossing. Do not confuse this with the 5-metre stopping distance when a train is coming.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways"
+  },
+  {
+    "id": "road-064",
+    "section": "rules",
+    "topic": "parking",
+    "question": "Where is parking not allowed near a bridge?",
+    "options": [
+      "Only on the bridge deck itself, nowhere else",
+      "Only on bridges that cross over water",
+      "Only within 10 metres of either end",
+      "On the bridge or within 100 metres of it"
+    ],
+    "answer": 3,
+    "explanation": "You may not park on a bridge or within 100 metres of one.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways"
+  },
+  {
+    "id": "road-065",
+    "section": "rules",
+    "topic": "parking",
+    "question": "You must not park where other drivers cannot see your vehicle clearly from how far away in both directions?",
+    "options": [
+      "25 metres",
+      "50 metres",
+      "75 metres",
+      "125 metres"
+    ],
+    "answer": 3,
+    "explanation": "Never park on a curve, hill or anywhere without a clear view of at least 125 metres in both directions.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways"
+  },
+  {
+    "id": "road-066",
+    "section": "rules",
+    "topic": "parking",
+    "question": "You park facing downhill next to a curb. Which way should your front wheels point?",
+    "options": [
+      "Toward the curb",
+      "Away from the curb",
+      "Toward the centre line",
+      "Straight ahead"
+    ],
+    "answer": 0,
+    "explanation": "Facing downhill, turn the wheels toward the curb or right shoulder so the car rolls into it rather than into traffic.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways"
+  },
+  {
+    "id": "road-067",
+    "section": "rules",
+    "topic": "parking",
+    "question": "You park facing uphill next to a curb. Which way should your front wheels point?",
+    "options": [
+      "Away from the curb, toward the road",
+      "Sharply right, into the curb face",
+      "Turned in toward the curb side",
+      "Straight ahead with no turn at all"
+    ],
+    "answer": 0,
+    "explanation": "Facing uphill with a curb, turn the wheels toward the road so the back of the front tire catches the curb if the car rolls back.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways"
+  },
+  {
+    "id": "road-068",
+    "section": "rules",
+    "topic": "parking",
+    "question": "You park facing uphill on a road with no curb. Which way should your front wheels point?",
+    "options": [
+      "Sharply to the right",
+      "Straight ahead",
+      "Sharply to the left",
+      "Slightly to the left"
+    ],
+    "answer": 0,
+    "explanation": "With no curb, turn the wheels sharply right so that if the car rolls back it moves off the road rather than into traffic.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways"
+  },
+  {
+    "id": "road-069",
+    "section": "rules",
+    "topic": "parking",
+    "question": "About how long should a space be for parallel parking?",
+    "options": [
+      "About one and a half times your vehicle's length",
+      "About three times your vehicle's length",
+      "Exactly the same as your vehicle's length",
+      "About half of your own vehicle's length"
+    ],
+    "answer": 0,
+    "explanation": "Look for a gap about one and one-half times the length of your vehicle so you have room to reverse in.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways"
+  },
+  {
+    "id": "road-070",
+    "section": "rules",
+    "topic": "parking",
+    "question": "When stopping at the roadside, how far from the curb should your vehicle be?",
+    "options": [
+      "About two metres",
+      "At least 60 cm",
+      "No more than about 30 cm",
+      "About one metre"
+    ],
+    "answer": 2,
+    "explanation": "Stop parallel to the curb or edge of the road and no more than about 30 centimetres away, without blocking an entrance.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways"
+  },
+  {
+    "id": "road-071",
+    "section": "rules",
+    "topic": "parking",
+    "question": "On a two-way street, where may you parallel park?",
+    "options": [
+      "On either side of the road, facing either way",
+      "On the right side, facing the direction of traffic",
+      "In the middle of the road, but only at night",
+      "On the left side of the road, facing oncoming traffic"
+    ],
+    "answer": 1,
+    "explanation": "Park parallel to the curb on the right side of the road, facing the way traffic moves. Parking on both sides is allowed on one-way roads unless signs say otherwise.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/parking-along-roadways"
+  },
+  {
+    "id": "road-072",
+    "section": "rules",
+    "topic": "backing-up",
+    "question": "You are backing straight up or to the right. Where should you look?",
+    "options": [
+      "Straight ahead through the windshield",
+      "Only in your inside rear-view mirror",
+      "Only in your left outside side mirror",
+      "Over your right shoulder through the rear window"
+    ],
+    "answer": 3,
+    "explanation": "Turn your body and look over your right shoulder in the direction you are travelling, while also checking the other side.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "road-073",
+    "section": "rules",
+    "topic": "backing-up",
+    "question": "Is it legal to drive in reverse on a divided road with a speed limit above 80 km/h?",
+    "options": [
+      "Yes, if you stay on the shoulder",
+      "Yes, if you missed your exit",
+      "No, except to help someone in trouble",
+      "Yes, at speeds under 20 km/h"
+    ],
+    "answer": 2,
+    "explanation": "Reversing is not allowed on the road or shoulder of a divided road posted above 80 km/h. The only exception is going to help someone in trouble.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "road-074",
+    "section": "rules",
+    "topic": "backing-up",
+    "question": "You are turning while reversing. What else must you watch?",
+    "options": [
+      "That your radio is turned down low enough to hear",
+      "That your hazard lights are flashing the whole time",
+      "That the front of your car does not hit anything",
+      "That your high beams are switched on as you reverse"
+    ],
+    "answer": 2,
+    "explanation": "When you turn while backing, the front of the car swings out to the side. Check that it will clear other vehicles and objects.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  },
+  {
+    "id": "road-075",
+    "section": "rules",
+    "topic": "stopping-distance",
+    "question": "How does anti-lock braking (ABS) affect your stopping distance?",
+    "options": [
+      "It does not shorten it",
+      "It cuts it roughly in half",
+      "It removes the need to slow down",
+      "It makes it shorter on ice"
+    ],
+    "answer": 0,
+    "explanation": "ABS helps you steer while braking hard, but it does not shorten stopping distance. Keep firm pressure on the pedal even when it pulses.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "road-076",
+    "section": "rules",
+    "topic": "stopping-distance",
+    "question": "On wet roads, how fast should you drive?",
+    "options": [
+      "Slowly enough to stop within the distance you can see",
+      "Fast enough to keep up with all the traffic around you",
+      "Faster, so you spend less time on the slippery road",
+      "As fast as the posted speed limit allows you to go"
+    ],
+    "answer": 0,
+    "explanation": "Wet roads lengthen stopping distance and raise the risk of hydroplaning. Keep your speed low enough to stop within your sight distance.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "road-077",
+    "section": "rules",
+    "topic": "stopping-distance",
+    "question": "Why is it dangerous to cut in close in front of a large truck?",
+    "options": [
+      "It stops faster than a car",
+      "It always brakes earlier than cars",
+      "It needs a much longer distance to stop",
+      "Its driver can see all around it"
+    ],
+    "answer": 2,
+    "explanation": "Large commercial vehicles need far more distance to stop than cars. Leave them plenty of room when you pass or merge in front.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/sharing-road-other-road-users"
+  },
+  {
+    "id": "road-078",
+    "section": "rules",
+    "topic": "tunnels-bridges",
+    "question": "You drive into a tunnel on a bright, sunny day. What should you do?",
+    "options": [
+      "Switch to parking lights only and keep your speed",
+      "Speed up so you get through the tunnel more quickly",
+      "Slow down, take off sunglasses and turn on headlights",
+      "Keep your sunglasses on and switch to your high beams"
+    ],
+    "answer": 2,
+    "explanation": "Your eyes need time to adjust to the dark. Slowing down, removing sunglasses and turning on headlights help you see and be seen.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "road-079",
+    "section": "rules",
+    "topic": "tunnels-bridges",
+    "question": "Which road surfaces tend to freeze first when temperatures drop below zero?",
+    "options": [
+      "Gravel shoulders beside fields",
+      "Roads that were just salted",
+      "Wide open, sunny stretches",
+      "Bridges, overpasses and shaded areas"
+    ],
+    "answer": 3,
+    "explanation": "Bridges and overpasses lose heat from above and below, so they ice over before the rest of the road. Slow down when crossing them in cold weather.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-night-and-bad-weather"
+  },
+  {
+    "id": "road-080",
+    "section": "rules",
+    "topic": "tunnels-bridges",
+    "question": "When is a U-turn not allowed near a bridge or tunnel?",
+    "options": [
+      "Only between midnight and 5 a.m.",
+      "Only if you are driving a truck",
+      "Only when the bridge is over water",
+      "When the bridge or tunnel blocks your view"
+    ],
+    "answer": 3,
+    "explanation": "Do not make a U-turn near a bridge or tunnel that blocks your view, and never without at least 150 metres of clear sight in both directions.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/changing-directions"
+  }
+]

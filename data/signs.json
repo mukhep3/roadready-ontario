@@ -1,0 +1,662 @@
+[
+  {
+    "id": "stop",
+    "name": "Stop",
+    "category": "regulatory",
+    "meaning": "Come to a complete stop at the stop line (or crosswalk or edge of the intersection if there is no line), then go only when the way is clear."
+  },
+  {
+    "id": "yield",
+    "name": "Yield",
+    "category": "regulatory",
+    "meaning": "Let traffic already in or approaching the intersection go first; slow down or stop if needed and continue only when it is safe."
+  },
+  {
+    "id": "do-not-enter",
+    "name": "Do not enter",
+    "category": "regulatory",
+    "meaning": "You must not drive into this road, usually because traffic on it comes toward you."
+  },
+  {
+    "id": "one-way",
+    "name": "One way",
+    "category": "regulatory",
+    "meaning": "Traffic on this road moves only in the direction the arrow points."
+  },
+  {
+    "id": "no-left-turn",
+    "name": "No left turn",
+    "category": "regulatory",
+    "meaning": "Left turns are not allowed at this intersection."
+  },
+  {
+    "id": "no-right-turn",
+    "name": "No right turn",
+    "category": "regulatory",
+    "meaning": "Right turns are not allowed at this intersection."
+  },
+  {
+    "id": "no-u-turn",
+    "name": "No U-turn",
+    "category": "regulatory",
+    "meaning": "You may not turn around to go back the way you came."
+  },
+  {
+    "id": "no-straight-through",
+    "name": "Do not drive through intersection",
+    "category": "regulatory",
+    "meaning": "You may not go straight through the intersection; you must turn."
+  },
+  {
+    "id": "no-right-turn-on-red",
+    "name": "No right turn on red",
+    "category": "regulatory",
+    "meaning": "Even after stopping, you may not turn right while the light is red; wait for a green."
+  },
+  {
+    "id": "keep-right-island",
+    "name": "Keep right of traffic island",
+    "category": "regulatory",
+    "meaning": "Drive on the right-hand side of the traffic island or median ahead."
+  },
+  {
+    "id": "do-not-pass",
+    "name": "Do not pass",
+    "category": "regulatory",
+    "meaning": "Passing other vehicles is not allowed on this stretch of road."
+  },
+  {
+    "id": "keep-right-except-passing",
+    "name": "Keep right except when passing",
+    "category": "regulatory",
+    "meaning": "On roads with a passing or climbing lane, stay in the right lane unless you are passing."
+  },
+  {
+    "id": "slower-traffic-keep-right",
+    "name": "Slower traffic keep right",
+    "category": "regulatory",
+    "meaning": "On multi-lane roads, drivers going slower than the flow should use the right lane."
+  },
+  {
+    "id": "speed-limit-40",
+    "name": "Maximum speed 40 km/h",
+    "category": "regulatory",
+    "meaning": "The highest speed allowed on this road in good conditions is 40 km/h."
+  },
+  {
+    "id": "speed-limit-50",
+    "name": "Maximum speed 50 km/h",
+    "category": "regulatory",
+    "meaning": "The highest speed allowed on this road in good conditions is 50 km/h."
+  },
+  {
+    "id": "speed-limit-60",
+    "name": "Maximum speed 60 km/h",
+    "category": "regulatory",
+    "meaning": "The highest speed allowed on this road in good conditions is 60 km/h."
+  },
+  {
+    "id": "speed-limit-80",
+    "name": "Maximum speed 80 km/h",
+    "category": "regulatory",
+    "meaning": "The highest speed allowed on this road in good conditions is 80 km/h."
+  },
+  {
+    "id": "speed-limit-100",
+    "name": "Maximum speed 100 km/h",
+    "category": "regulatory",
+    "meaning": "The highest speed allowed on this road in good conditions is 100 km/h."
+  },
+  {
+    "id": "speed-limit-change-ahead",
+    "name": "Speed limit changes ahead",
+    "category": "regulatory",
+    "meaning": "A different maximum speed begins a short distance ahead; get ready to adjust your speed."
+  },
+  {
+    "id": "no-parking",
+    "name": "No parking",
+    "category": "regulatory",
+    "meaning": "You may not park here during the times shown; stopping briefly to load or unload passengers or goods is allowed."
+  },
+  {
+    "id": "no-stopping",
+    "name": "No stopping",
+    "category": "regulatory",
+    "meaning": "Do not stop your vehicle here at all during the times shown, not even for a moment to drop someone off."
+  },
+  {
+    "id": "parking-permitted",
+    "name": "Parking permitted",
+    "category": "regulatory",
+    "meaning": "Parking is allowed in the area shown, during the times posted."
+  },
+  {
+    "id": "accessible-parking",
+    "name": "Accessible parking",
+    "category": "regulatory",
+    "meaning": "This space is only for vehicles displaying a valid Accessible Parking Permit."
+  },
+  {
+    "id": "no-bicycles",
+    "name": "No bicycles",
+    "category": "regulatory",
+    "meaning": "Bicycles are not allowed on this road."
+  },
+  {
+    "id": "bicycle-route",
+    "name": "Bicycle route",
+    "category": "regulatory",
+    "meaning": "This is an official bicycle route; expect cyclists and be ready to share the road."
+  },
+  {
+    "id": "no-pedestrians",
+    "name": "No pedestrians",
+    "category": "regulatory",
+    "meaning": "People on foot are not allowed on this road."
+  },
+  {
+    "id": "snowmobiles-permitted",
+    "name": "Snowmobiles may use this road",
+    "category": "regulatory",
+    "meaning": "Snowmobiles are allowed to travel on this road, so watch for them."
+  },
+  {
+    "id": "hov-lane",
+    "name": "High occupancy vehicle (HOV) lane",
+    "category": "regulatory",
+    "meaning": "This lane is reserved for buses and for passenger vehicles carrying at least the number of people shown."
+  },
+  {
+    "id": "reserved-bicycle-lane",
+    "name": "Reserved bicycle lane",
+    "category": "regulatory",
+    "meaning": "This lane is reserved for cyclists; other vehicles may not drive in it."
+  },
+  {
+    "id": "reserved-bus-lane",
+    "name": "Reserved bus lane",
+    "category": "regulatory",
+    "meaning": "This lane is reserved for buses (and any other vehicles listed) during the times shown."
+  },
+  {
+    "id": "two-way-left-turn-lane",
+    "name": "Two-way left-turn lane",
+    "category": "regulatory",
+    "meaning": "The centre lane may be used only for left turns by traffic from both directions."
+  },
+  {
+    "id": "left-turn-lane-only",
+    "name": "Left turn only lane",
+    "category": "regulatory",
+    "meaning": "Vehicles in the lane below this sign must turn left."
+  },
+  {
+    "id": "community-safety-zone",
+    "name": "Community safety zone",
+    "category": "regulatory",
+    "meaning": "You are entering an area the community has marked as a special risk to pedestrians; fines for traffic offences here are doubled."
+  },
+  {
+    "id": "pedestrian-crossover",
+    "name": "Pedestrian crossover",
+    "category": "regulatory",
+    "meaning": "This is a pedestrian crossover: be ready to stop and let pedestrians cross the whole road before you go."
+  },
+  {
+    "id": "school-zone",
+    "name": "School zone",
+    "category": "school",
+    "meaning": "You are near a school. Slow down, take extra care and watch for children."
+  },
+  {
+    "id": "school-crossing",
+    "name": "School crossing",
+    "category": "school",
+    "meaning": "Children cross the road here. Watch for them and follow the directions of the crossing guard or school safety patroller."
+  },
+  {
+    "id": "school-zone-speed-limit",
+    "name": "School zone speed limit",
+    "category": "school",
+    "meaning": "During school hours the speed limit here is lower; obey the posted maximum whenever the yellow lights are flashing."
+  },
+  {
+    "id": "stop-for-school-bus",
+    "name": "Stop for school bus when signals flashing",
+    "category": "school",
+    "meaning": "You must stop when a school bus ahead or approaching has its red lights flashing."
+  },
+  {
+    "id": "school-bus-loading-zone",
+    "name": "School bus loading zone",
+    "category": "school",
+    "meaning": "School buses load and unload children here without using their red flashing lights and stop arm, so watch for children."
+  },
+  {
+    "id": "school-bus-stop-ahead",
+    "name": "Hidden school bus stop ahead",
+    "category": "school",
+    "meaning": "A school bus stop is ahead where it may be hard to see; slow down and watch for a stopped bus and children."
+  },
+  {
+    "id": "playground-ahead",
+    "name": "Playground ahead",
+    "category": "school",
+    "meaning": "There is a playground nearby; slow down and watch for children who may run onto the road."
+  },
+  {
+    "id": "curve-right",
+    "name": "Curve to the right ahead",
+    "category": "warning",
+    "meaning": "The road ahead bends to the right; slow down before the curve."
+  },
+  {
+    "id": "sharp-turn-right",
+    "name": "Sharp turn to the right ahead",
+    "category": "warning",
+    "meaning": "The road ahead turns sharply to the right; slow down well before the turn."
+  },
+  {
+    "id": "winding-road",
+    "name": "Winding road ahead",
+    "category": "warning",
+    "meaning": "A series of curves is ahead; slow down and stay in your lane."
+  },
+  {
+    "id": "chevron",
+    "name": "Chevron (curve alignment) sign",
+    "category": "warning",
+    "meaning": "Chevrons are posted in groups around a sharp curve and point the way the road turns; follow them through the curve."
+  },
+  {
+    "id": "curve-advisory-speed",
+    "name": "Curve with advisory speed",
+    "category": "warning",
+    "meaning": "A curve is ahead and the plate shows the highest safe speed for it in good conditions."
+  },
+  {
+    "id": "intersection-ahead",
+    "name": "Intersection ahead",
+    "category": "warning",
+    "meaning": "A crossroad is ahead; watch for traffic entering from either side."
+  },
+  {
+    "id": "side-road-right",
+    "name": "Side road on the right",
+    "category": "warning",
+    "meaning": "Another road joins from the right ahead; watch for vehicles entering."
+  },
+  {
+    "id": "t-intersection",
+    "name": "Road ends at T intersection",
+    "category": "warning",
+    "meaning": "The road you are on ends ahead at a crossroad; you will have to turn left or right."
+  },
+  {
+    "id": "roundabout-ahead",
+    "name": "Roundabout ahead",
+    "category": "warning",
+    "meaning": "A roundabout is ahead; slow down. Traffic moves counter-clockwise around the centre island."
+  },
+  {
+    "id": "traffic-signals-ahead",
+    "name": "Traffic signals ahead",
+    "category": "warning",
+    "meaning": "There are traffic lights ahead; be ready to stop."
+  },
+  {
+    "id": "stop-ahead",
+    "name": "Stop sign ahead",
+    "category": "warning",
+    "meaning": "A stop sign is ahead; get ready to stop."
+  },
+  {
+    "id": "merge",
+    "name": "Merging traffic",
+    "category": "warning",
+    "meaning": "Two roads join ahead and traffic merges; adjust your speed and space so both streams can merge safely."
+  },
+  {
+    "id": "right-lane-ends",
+    "name": "Right lane ends",
+    "category": "warning",
+    "meaning": "The right lane ends ahead; traffic in that lane must merge left when it is safe."
+  },
+  {
+    "id": "road-narrows",
+    "name": "Pavement narrows",
+    "category": "warning",
+    "meaning": "The road ahead becomes narrower; slow down and keep right."
+  },
+  {
+    "id": "divided-highway-begins",
+    "name": "Divided highway begins",
+    "category": "warning",
+    "meaning": "A median will separate the two directions of traffic ahead; keep to the right of it."
+  },
+  {
+    "id": "divided-highway-ends",
+    "name": "Divided highway ends",
+    "category": "warning",
+    "meaning": "The median ends ahead and traffic in both directions will share the road without a divider; keep right."
+  },
+  {
+    "id": "two-way-traffic",
+    "name": "Two-way traffic",
+    "category": "warning",
+    "meaning": "You are now sharing the road with oncoming traffic; keep to the right."
+  },
+  {
+    "id": "narrow-bridge",
+    "name": "Narrow bridge",
+    "category": "warning",
+    "meaning": "The bridge ahead is narrower than the road; slow down and watch for oncoming vehicles."
+  },
+  {
+    "id": "low-clearance",
+    "name": "Low clearance (underpass)",
+    "category": "warning",
+    "meaning": "The structure ahead has limited headroom; the sign shows the clearance height. Tall vehicles must not continue."
+  },
+  {
+    "id": "pavement-ends",
+    "name": "Pavement ends",
+    "category": "warning",
+    "meaning": "The paved surface ends ahead and becomes gravel or dirt; slow down."
+  },
+  {
+    "id": "bump",
+    "name": "Bump ahead",
+    "category": "warning",
+    "meaning": "There is a bump or uneven pavement ahead; slow down to keep control."
+  },
+  {
+    "id": "slippery-when-wet",
+    "name": "Slippery when wet",
+    "category": "warning",
+    "meaning": "The road surface can be slippery when wet; slow down and avoid sudden braking or steering."
+  },
+  {
+    "id": "steep-hill",
+    "name": "Steep hill ahead",
+    "category": "warning",
+    "meaning": "A steep downgrade is ahead; slow down and use a lower gear to control your speed."
+  },
+  {
+    "id": "dip",
+    "name": "Dip ahead",
+    "category": "warning",
+    "meaning": "The road drops into a sharp dip ahead, which can hide vehicles; slow down."
+  },
+  {
+    "id": "hazard-marker",
+    "name": "Hazard marker",
+    "category": "warning",
+    "meaning": "An object is close to the edge of the road; the stripes slope down toward the side you can safely pass on."
+  },
+  {
+    "id": "falling-rock",
+    "name": "Falling rock",
+    "category": "warning",
+    "meaning": "Rocks may fall from the slope beside the road or already be on the road; watch for them."
+  },
+  {
+    "id": "bicycle-crossing",
+    "name": "Bicycle crossing ahead",
+    "category": "warning",
+    "meaning": "Cyclists cross the road ahead; watch for them and be ready to yield."
+  },
+  {
+    "id": "pedestrians-ahead",
+    "name": "Watch for pedestrians",
+    "category": "warning",
+    "meaning": "Pedestrians may be walking on or crossing the road ahead; slow down and watch for them."
+  },
+  {
+    "id": "deer-crossing",
+    "name": "Deer crossing",
+    "category": "warning",
+    "meaning": "Deer often cross the road here; slow down and watch the sides of the road, especially at dawn and dusk."
+  },
+  {
+    "id": "truck-entrance",
+    "name": "Truck entrance",
+    "category": "warning",
+    "meaning": "Trucks may be entering the road from the side ahead; watch for them and be ready to slow down."
+  },
+  {
+    "id": "fire-truck-entrance",
+    "name": "Fire truck entrance",
+    "category": "warning",
+    "meaning": "Fire trucks may enter the road ahead; be ready to yield to them."
+  },
+  {
+    "id": "railway-crossing-ahead",
+    "name": "Railway crossing ahead",
+    "category": "railway",
+    "meaning": "Railway tracks cross the road ahead; slow down, look both ways and be ready to stop."
+  },
+  {
+    "id": "railway-crossbuck",
+    "name": "Railway crossing (crossbuck)",
+    "category": "railway",
+    "meaning": "Railway tracks cross the road here. Slow down, look both ways and be ready to stop for a train."
+  },
+  {
+    "id": "railway-crossbuck-tracks",
+    "name": "Railway crossing with more than one track",
+    "category": "railway",
+    "meaning": "The number under the crossbuck shows how many sets of tracks cross the road; after one train passes, check for another on the other track."
+  },
+  {
+    "id": "construction-ahead",
+    "name": "Construction ahead",
+    "category": "temporary",
+    "meaning": "Road work is going on ahead; slow down, watch for workers and equipment, and follow any signs or flaggers."
+  },
+  {
+    "id": "flagger-ahead",
+    "name": "Traffic control person ahead",
+    "category": "temporary",
+    "meaning": "A traffic control person (flagger) is directing traffic ahead; slow down and follow their signals."
+  },
+  {
+    "id": "survey-crew",
+    "name": "Survey crew working",
+    "category": "temporary",
+    "meaning": "A survey crew is working on or near the road ahead; slow down and watch for people."
+  },
+  {
+    "id": "detour",
+    "name": "Detour",
+    "category": "temporary",
+    "meaning": "The regular route is closed; follow the detour signs and markers until you are back on your route."
+  },
+  {
+    "id": "lane-closed-ahead",
+    "name": "Right lane closed ahead",
+    "category": "temporary",
+    "meaning": "A lane is closed for road work ahead; merge into the open lane when it is safe."
+  },
+  {
+    "id": "construction-zone",
+    "name": "Entering construction zone",
+    "category": "temporary",
+    "meaning": "You are entering a construction zone; expect lower speed limits, workers and lane changes."
+  },
+  {
+    "id": "fines-doubled-construction",
+    "name": "Speeding fines doubled in construction zones",
+    "category": "temporary",
+    "meaning": "Speeding fines are doubled in construction zones when workers are present."
+  },
+  {
+    "id": "grooved-pavement",
+    "name": "Grooved pavement",
+    "category": "temporary",
+    "meaning": "The road surface ahead has been milled or grooved, which can reduce traction (especially for motorcycles) and lengthen stopping distance."
+  },
+  {
+    "id": "guide-directions",
+    "name": "Direction to towns",
+    "category": "information",
+    "meaning": "Green guide signs point the way to nearby towns and cities."
+  },
+  {
+    "id": "guide-distances",
+    "name": "Distance to towns",
+    "category": "information",
+    "meaning": "Shows how far it is, in kilometres, to towns and cities along this road."
+  },
+  {
+    "id": "exit-only-lane",
+    "name": "Exit lane on a freeway sign",
+    "category": "information",
+    "meaning": "Lanes shown under the yellow EXIT panel lead off the freeway at the exit; stay out of them unless you are exiting."
+  },
+  {
+    "id": "hospital",
+    "name": "Hospital",
+    "category": "information",
+    "meaning": "Points the way to a hospital nearby."
+  },
+  {
+    "id": "slow-moving-vehicle",
+    "name": "Slow-moving vehicle",
+    "category": "other",
+    "meaning": "Shown on the back of farm tractors and other vehicles that travel at 40 km/h or less; slow down and pass only when safe."
+  },
+  {
+    "id": "light-green",
+    "name": "Green traffic light",
+    "category": "traffic-lights",
+    "meaning": "You may go straight, turn left or turn right, after yielding to pedestrians and vehicles already in the intersection."
+  },
+  {
+    "id": "light-amber",
+    "name": "Amber (yellow) traffic light",
+    "category": "traffic-lights",
+    "meaning": "The light is about to turn red. Stop if you can do so safely; if you cannot stop safely, go through with caution."
+  },
+  {
+    "id": "light-red",
+    "name": "Red traffic light",
+    "category": "traffic-lights",
+    "meaning": "Stop at the stop line and wait for green. You may turn right after a full stop when the way is clear, unless a sign forbids it."
+  },
+  {
+    "id": "light-flashing-red",
+    "name": "Flashing red light",
+    "category": "traffic-lights",
+    "meaning": "Treat it like a stop sign: come to a complete stop and go only when the way is clear."
+  },
+  {
+    "id": "light-flashing-amber",
+    "name": "Flashing amber light",
+    "category": "traffic-lights",
+    "meaning": "Slow down and drive through with caution, watching for other traffic and pedestrians."
+  },
+  {
+    "id": "light-flashing-green",
+    "name": "Flashing green light (advance green)",
+    "category": "traffic-lights",
+    "meaning": "You may turn left, go straight or turn right from the proper lane; oncoming traffic faces a red light."
+  },
+  {
+    "id": "light-green-arrow-left",
+    "name": "Red light with green left-turn arrow",
+    "category": "traffic-lights",
+    "meaning": "You may turn left from the left-turn lane while other traffic is held; going straight or right still faces a red."
+  },
+  {
+    "id": "light-amber-arrow-left",
+    "name": "Amber left-turn arrow",
+    "category": "traffic-lights",
+    "meaning": "The protected left turn is ending. Do not start a left turn; stop if you can safely, otherwise finish the turn with caution."
+  },
+  {
+    "id": "light-transit-priority",
+    "name": "Transit priority signal",
+    "category": "traffic-lights",
+    "meaning": "The white vertical bar is a signal for transit vehicles only; other drivers obey their own light and must yield to the bus or streetcar."
+  },
+  {
+    "id": "light-blank",
+    "name": "Traffic lights not working",
+    "category": "traffic-lights",
+    "meaning": "When the signals are dark during a power failure, treat the intersection as an all-way stop and yield to the right."
+  },
+  {
+    "id": "pedestrian-walk",
+    "name": "Pedestrian walk signal",
+    "category": "traffic-lights",
+    "meaning": "Pedestrians facing this signal may start crossing; drivers turning must yield to them."
+  },
+  {
+    "id": "pedestrian-dont-walk",
+    "name": "Pedestrian don't-walk signal (hand)",
+    "category": "traffic-lights",
+    "meaning": "Pedestrians should not start crossing; anyone already crossing should finish quickly and still has the right-of-way."
+  },
+  {
+    "id": "pm-broken-yellow",
+    "name": "Single broken yellow centre line",
+    "category": "pavement-markings",
+    "meaning": "Yellow lines separate opposing traffic. A broken line means you may pass when it is safe and the way is clear."
+  },
+  {
+    "id": "pm-solid-line-your-side",
+    "name": "Solid yellow line on your side of the centre",
+    "category": "pavement-markings",
+    "meaning": "A solid line on your side (your left) means you must not pass, even though traffic coming the other way may."
+  },
+  {
+    "id": "pm-broken-line-your-side",
+    "name": "Broken yellow line on your side of the centre",
+    "category": "pavement-markings",
+    "meaning": "With the broken line on your side, you may pass when it is safe; traffic on the other side, facing the solid line, may not."
+  },
+  {
+    "id": "pm-double-solid-yellow",
+    "name": "Double solid yellow centre lines",
+    "category": "pavement-markings",
+    "meaning": "Passing is not allowed for traffic in either direction."
+  },
+  {
+    "id": "pm-white-lane-lines",
+    "name": "Broken white lane lines",
+    "category": "pavement-markings",
+    "meaning": "White lines separate lanes of traffic going the same direction; you may change lanes across a broken white line when safe."
+  },
+  {
+    "id": "pm-stop-line-crosswalk",
+    "name": "Stop line and crosswalk",
+    "category": "pavement-markings",
+    "meaning": "The single wide white line is the stop line, where you stop; the pair of parallel lines beyond it marks the crosswalk."
+  },
+  {
+    "id": "pm-pedestrian-crossover",
+    "name": "Pedestrian crossover markings",
+    "category": "pavement-markings",
+    "meaning": "Double parallel white lines with an X in each approaching lane mark a pedestrian crossover; stop and let pedestrians cross the whole road."
+  },
+  {
+    "id": "pm-continuity-lines",
+    "name": "Continuity lines",
+    "category": "pavement-markings",
+    "meaning": "Wide, closely spaced broken lines. When they are on your left, your lane is about to end or exit, so change lanes to keep going straight."
+  },
+  {
+    "id": "pm-lane-arrows",
+    "name": "Lane direction arrows",
+    "category": "pavement-markings",
+    "meaning": "White arrows painted in a lane show the only directions traffic in that lane may go."
+  },
+  {
+    "id": "pm-hov-diamond",
+    "name": "Diamond lane marking",
+    "category": "pavement-markings",
+    "meaning": "A white diamond painted in a lane marks a reserved lane, such as an HOV lane, that only certain vehicles may use."
+  }
+]

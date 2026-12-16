@@ -1,0 +1,2062 @@
+[
+  {
+    "id": "sign-001",
+    "section": "signs",
+    "topic": "regulatory-signs",
+    "question": "What does this sign require you to do?",
+    "options": [
+      "Stop only when other vehicles are already waiting",
+      "Stop completely, then go when the way is clear",
+      "Yield to traffic on your left, then keep going",
+      "Slow down and keep going if no one is coming"
+    ],
+    "answer": 1,
+    "explanation": "A stop sign always means a complete stop at the stop line (or crosswalk or intersection edge if there is no line). You may move again only once the way is clear; a rolling stop is not enough.",
+    "sign": "stop",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-002",
+    "section": "signs",
+    "topic": "regulatory-signs",
+    "question": "You are approaching this sign. What must you do?",
+    "options": [
+      "Speed up so you can merge ahead of others",
+      "Always come to a full stop before entering",
+      "Give way only to pedestrians, never to vehicles",
+      "Let other traffic go first, stopping if needed"
+    ],
+    "answer": 3,
+    "explanation": "A yield sign means other traffic has the right-of-way. Slow down, stop if you need to, and continue only when it is safe; a full stop is required only when traffic makes it necessary.",
+    "sign": "yield",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-003",
+    "section": "signs",
+    "topic": "regulatory-signs",
+    "question": "This sign is posted at the entrance to a street. What does it tell you?",
+    "options": [
+      "The road is closed ahead for construction",
+      "Stop and wait for a gap before entering",
+      "Only emergency vehicles may use the road",
+      "You must not drive into this road"
+    ],
+    "answer": 3,
+    "explanation": "The do not enter sign forbids you from driving onto that road, usually because traffic on it is coming toward you.",
+    "sign": "do-not-enter",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-004",
+    "section": "signs",
+    "topic": "regulatory-signs",
+    "question": "What does this sign mean?",
+    "options": [
+      "Follow the arrow to rejoin your detour route",
+      "Turn right at the next intersection ahead",
+      "Keep right so faster traffic can pass you",
+      "All traffic moves the way the arrow points"
+    ],
+    "answer": 3,
+    "explanation": "A black arrow on a white rectangle marks a one-way road. Every vehicle on that road travels the way the arrow points.",
+    "sign": "one-way",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-005",
+    "section": "signs",
+    "topic": "regulatory-signs",
+    "question": "At an intersection you see this sign. What is not allowed?",
+    "options": [
+      "Turning left only during rush hour",
+      "Driving around a curve to the left",
+      "Changing into the left lane ahead",
+      "Turning left at this intersection"
+    ],
+    "answer": 3,
+    "explanation": "A red circle with a slash means the action shown inside is prohibited. Here the arrow turns left, so left turns are banned at this intersection (an extra tab would show times if the ban were only part of the day).",
+    "sign": "no-left-turn",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-006",
+    "section": "signs",
+    "topic": "regulatory-signs",
+    "question": "Which move does this sign prohibit?",
+    "options": [
+      "Turning right only when the light is red",
+      "Passing on the right of another vehicle",
+      "Turning right at this intersection",
+      "Changing into the right-hand lane"
+    ],
+    "answer": 2,
+    "explanation": "The arrow bends right inside a red circle and slash, so a right turn is not permitted here at any time unless a tab gives specific hours.",
+    "sign": "no-right-turn",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-007",
+    "section": "signs",
+    "topic": "regulatory-signs",
+    "question": "What does this sign tell drivers?",
+    "options": [
+      "You may not turn around and go back",
+      "The road ahead loops back on itself",
+      "You may make a U-turn only on a green arrow",
+      "The left lane must turn left at the light"
+    ],
+    "answer": 0,
+    "explanation": "The U-shaped arrow crossed by a red slash means U-turns are prohibited at this location.",
+    "sign": "no-u-turn",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-008",
+    "section": "signs",
+    "topic": "regulatory-signs",
+    "question": "You reach an intersection with this sign. What may you not do?",
+    "options": [
+      "Pass another vehicle in the intersection",
+      "Drive straight through the intersection",
+      "Turn left or right at the intersection",
+      "Stop inside the marked crosswalk area"
+    ],
+    "answer": 1,
+    "explanation": "The straight-up arrow inside a red circle and slash means you may not continue straight through; you will have to turn.",
+    "sign": "no-straight-through",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-009",
+    "section": "signs",
+    "topic": "regulatory-signs",
+    "question": "This sign hangs beside a traffic light. What does it mean?",
+    "options": [
+      "You must turn right when the light is red",
+      "You may turn right on red without stopping",
+      "Right turns are allowed only when the light is red",
+      "You may not turn right while the light is red"
+    ],
+    "answer": 3,
+    "explanation": "Normally you may turn right on a red after a complete stop when the way is clear. This sign removes that permission, so you must wait for the green.",
+    "sign": "no-right-turn-on-red",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-010",
+    "section": "signs",
+    "topic": "regulatory-signs",
+    "question": "What does this sign direct you to do?",
+    "options": [
+      "Keep to the right of the traffic island ahead",
+      "Turn right at the next driveway or road",
+      "Pass the island on whichever side is clear",
+      "Merge left because the right lane is closed"
+    ],
+    "answer": 0,
+    "explanation": "The arrow passes to the right of the dark shape (the island or median), telling you to keep to its right-hand side.",
+    "sign": "keep-right-island",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-011",
+    "section": "signs",
+    "topic": "regulatory-signs",
+    "question": "What rule does this sign set?",
+    "options": [
+      "Passing other vehicles is not allowed here",
+      "Two lanes merge into one lane ahead",
+      "Watch for cars entering from a side road",
+      "You may pass only on the right-hand side"
+    ],
+    "answer": 0,
+    "explanation": "The sign shows one vehicle overtaking another, crossed out by a red circle and slash. Passing is prohibited on this section of road.",
+    "sign": "do-not-pass",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-012",
+    "section": "signs",
+    "topic": "regulatory-signs",
+    "question": "On a road with a passing lane, this sign is posted. When may you use the left lane?",
+    "options": [
+      "Only when you plan to turn left soon",
+      "Only while you are passing another vehicle",
+      "Any time traffic in the right lane is light",
+      "Whenever you are driving at the speed limit"
+    ],
+    "answer": 1,
+    "explanation": "Where there is a passing or climbing lane, you must keep to the right lane and move left only to pass.",
+    "sign": "keep-right-except-passing",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-013",
+    "section": "signs",
+    "topic": "regulatory-signs",
+    "question": "This sign is posted on a multi-lane road. Who should use the right lane?",
+    "options": [
+      "Anyone driving faster than the speed limit",
+      "Drivers moving slower than the general traffic",
+      "Only large trucks and buses carrying people",
+      "Drivers who intend to exit in the next 10 km"
+    ],
+    "answer": 1,
+    "explanation": "On roads with more than one lane in your direction, slower traffic keeps to the right so faster vehicles can pass safely on the left.",
+    "sign": "slower-traffic-keep-right",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-014",
+    "section": "signs",
+    "topic": "speed-signs",
+    "question": "What does this sign tell you?",
+    "options": [
+      "The maximum speed in ideal conditions is 50 km/h",
+      "Only trucks are limited to 50 km/h here",
+      "The minimum speed allowed on this road is 50 km/h",
+      "50 km/h is a suggestion and not enforced"
+    ],
+    "answer": 0,
+    "explanation": "A white MAXIMUM sign sets the legal top speed. It is the most you may drive in good conditions; in rain, snow or heavy traffic you should go slower.",
+    "sign": "speed-limit-50",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-015",
+    "section": "signs",
+    "topic": "speed-signs",
+    "question": "This sign is posted on a snow-covered street. Which statement is correct?",
+    "options": [
+      "You must drive at exactly 40 km/h to keep traffic moving",
+      "40 km/h is the most allowed; go slower if needed",
+      "You may exceed 40 km/h if the road is empty",
+      "The limit only applies to vehicles that tow trailers"
+    ],
+    "answer": 1,
+    "explanation": "A posted maximum is the upper limit for good conditions. When the road is slippery or visibility is poor, drive below it.",
+    "sign": "speed-limit-40",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-016",
+    "section": "signs",
+    "topic": "speed-signs",
+    "question": "You hold a G1 licence. May you drive on a 400-series highway posted with this sign?",
+    "options": [
+      "Yes, but only between 5 a.m. and midnight",
+      "Yes, as long as you stay in the right-hand lane only",
+      "Only if the accompanying driver has a G2",
+      "No, unless the person with you is a driving instructor"
+    ],
+    "answer": 3,
+    "explanation": "G1 drivers may not use 400-series highways with limits above 80 km/h (or roads such as the QEW and Gardiner). That restriction is lifted only when the accompanying driver is a licensed driving instructor.",
+    "sign": "speed-limit-100",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence"
+  },
+  {
+    "id": "sign-017",
+    "section": "signs",
+    "topic": "speed-signs",
+    "question": "What is the legal top speed on a road displaying this sign?",
+    "options": [
+      "70 km/h",
+      "90 km/h",
+      "80 km/h",
+      "100 km/h"
+    ],
+    "answer": 2,
+    "explanation": "The number on a MAXIMUM sign is the highest legal speed, here 80 km/h. Speeding even a little over it can bring a fine and demerit points.",
+    "sign": "speed-limit-80",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-018",
+    "section": "signs",
+    "topic": "speed-signs",
+    "question": "Which vehicles must obey the limit on this sign?",
+    "options": [
+      "Only passenger cars, not commercial trucks",
+      "Only drivers holding a G1 or G2 licence",
+      "All vehicles using the road",
+      "Only vehicles travelling in the left lane"
+    ],
+    "answer": 2,
+    "explanation": "A posted maximum speed applies to everyone on that road. Some vehicles may have lower limits of their own, but no one may go faster than the sign.",
+    "sign": "speed-limit-60",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-019",
+    "section": "signs",
+    "topic": "speed-signs",
+    "question": "What does this sign warn you about?",
+    "options": [
+      "The speed limit no longer applies past this sign",
+      "You must speed up to at least 60 km/h now",
+      "A different speed limit begins a short way ahead",
+      "Photo radar is in use for the next 60 metres"
+    ],
+    "answer": 2,
+    "explanation": "This sign gives advance notice that the posted limit is about to change, so you can adjust your speed smoothly before you reach the new zone.",
+    "sign": "speed-limit-change-ahead",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-020",
+    "section": "signs",
+    "topic": "parking-signs",
+    "question": "What does this sign mean during the hours it is in effect?",
+    "options": [
+      "Parking allowed for up to one hour only",
+      "Parking is allowed only for vehicles with a permit",
+      "No stopping for any reason, even for a moment",
+      "No parking, but brief stops to load are allowed"
+    ],
+    "answer": 3,
+    "explanation": "The P crossed out means no parking. You may still stop just long enough to load or unload passengers or goods. Arrows show which way the restriction extends.",
+    "sign": "no-parking",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-021",
+    "section": "signs",
+    "topic": "parking-signs",
+    "question": "Which is true where this sign applies?",
+    "options": [
+      "You may not stop at all, even to drop someone off",
+      "You may park if you stay with your vehicle",
+      "Stopping is banned only for commercial delivery vehicles",
+      "You may stop to load passengers but not to park"
+    ],
+    "answer": 0,
+    "explanation": "A no stopping sign is the strictest parking sign: during the posted times your vehicle may not stop there, even briefly, unless traffic or police require it.",
+    "sign": "no-stopping",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-022",
+    "section": "signs",
+    "topic": "parking-signs",
+    "question": "What does the green circle around the P on this sign mean?",
+    "options": [
+      "Parking is allowed there during posted times",
+      "Parking is reserved for electric vehicles",
+      "Parking is free there only on weekends and holidays",
+      "This lot is for passenger pick-up only"
+    ],
+    "answer": 0,
+    "explanation": "A green circle means the activity inside is allowed. Here it shows that parking is permitted in the area the arrows point to, during any times posted.",
+    "sign": "parking-permitted",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-023",
+    "section": "signs",
+    "topic": "parking-signs",
+    "question": "Who may park in a space marked with this sign?",
+    "options": [
+      "Seniors and parents with young children",
+      "Any driver who is stopping for less than 15 minutes",
+      "Vehicles showing a valid Accessible Parking Permit",
+      "Drivers of large vans and pickup trucks"
+    ],
+    "answer": 2,
+    "explanation": "Accessible parking spaces are reserved for vehicles that display a valid Accessible Parking Permit. Using one without a permit is an offence.",
+    "sign": "accessible-parking",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-024",
+    "section": "signs",
+    "topic": "regulatory-signs",
+    "question": "Which road users are banned by this sign?",
+    "options": [
+      "Watch for cyclists crossing the road",
+      "Bicycles are not allowed on this road",
+      "Cyclists must dismount and walk across",
+      "A bicycle lane begins just ahead"
+    ],
+    "answer": 1,
+    "explanation": "The bicycle inside a red circle with a slash means cycling is prohibited on this road.",
+    "sign": "no-bicycles",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-025",
+    "section": "signs",
+    "topic": "regulatory-signs",
+    "question": "What does this sign tell drivers?",
+    "options": [
+      "A bicycle repair shop is located on the right",
+      "Bicycles are prohibited from using this road",
+      "It is an official bicycle route; expect cyclists",
+      "Only bicycles may use this road, not cars"
+    ],
+    "answer": 2,
+    "explanation": "A green circle means something is permitted. This sign marks an official bicycle route: watch for cyclists and be prepared to share the road.",
+    "sign": "bicycle-route",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-026",
+    "section": "signs",
+    "topic": "regulatory-signs",
+    "question": "Who is this sign keeping off the road?",
+    "options": [
+      "Pedestrians are not allowed on this road",
+      "Pedestrians have the right-of-way here",
+      "Watch for people walking on the shoulder",
+      "A pedestrian crossover is just ahead"
+    ],
+    "answer": 0,
+    "explanation": "A person on foot inside a red circle and slash means walking on this road is prohibited, as on many high-speed roads.",
+    "sign": "no-pedestrians",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-027",
+    "section": "signs",
+    "topic": "regulatory-signs",
+    "question": "What is allowed on a road displaying this sign?",
+    "options": [
+      "The road is closed in winter months",
+      "Snowmobiles are not allowed on this road",
+      "Winter tires are required past this sign",
+      "Snowmobiles are allowed to use this road"
+    ],
+    "answer": 3,
+    "explanation": "The green circle means the activity shown is permitted. Snowmobiles may travel on this road, so watch for them.",
+    "sign": "snowmobiles-permitted",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-028",
+    "section": "signs",
+    "topic": "lane-signs",
+    "question": "Who may use the lane marked by this sign?",
+    "options": [
+      "Any vehicle travelling faster than the speed limit",
+      "Only trucks and vehicles towing trailers",
+      "Only hybrid and fully electric vehicles",
+      "Buses, or vehicles carrying two or more people"
+    ],
+    "answer": 3,
+    "explanation": "An HOV (high occupancy vehicle) lane is reserved for public vehicles such as buses and for passenger vehicles carrying the minimum number of people shown, here two or more.",
+    "sign": "hov-lane",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-029",
+    "section": "signs",
+    "topic": "lane-signs",
+    "question": "What does this sign tell you about the lane beside it?",
+    "options": [
+      "Cars may use it when no cyclist is present",
+      "The lane is reserved for bicycles",
+      "Bicycles are prohibited from this lane",
+      "Bicycles must ride in the centre lane"
+    ],
+    "answer": 1,
+    "explanation": "The diamond symbol marks a reserved lane, and the bicycle shows who it is for. Other vehicles must stay out of it except where markings allow them to cross.",
+    "sign": "reserved-bicycle-lane",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-030",
+    "section": "signs",
+    "topic": "lane-signs",
+    "question": "What does the diamond on this sign indicate?",
+    "options": [
+      "Buses may stop only at the diamond markings",
+      "The lane is reserved for buses at posted times",
+      "A bus station is located on the right ahead",
+      "Buses must stay out of this lane at all hours of the day"
+    ],
+    "answer": 1,
+    "explanation": "Restricted-lane signs use a diamond symbol. This one reserves the lane for buses, either all the time or during the hours posted.",
+    "sign": "reserved-bus-lane",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-031",
+    "section": "signs",
+    "topic": "lane-signs",
+    "question": "What is the centre lane under this sign used for?",
+    "options": [
+      "Parking for deliveries during the day",
+      "Passing slower vehicles in either direction",
+      "Left turns by traffic from both directions",
+      "Emergency vehicles only, at all times"
+    ],
+    "answer": 2,
+    "explanation": "The two opposing left-turn arrows mean the centre lane is shared by drivers from both directions, and only for making left turns.",
+    "sign": "two-way-left-turn-lane",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-032",
+    "section": "signs",
+    "topic": "lane-signs",
+    "question": "You are in the lane under this sign. What must you do at the intersection?",
+    "options": [
+      "Turn left",
+      "Go straight or turn left",
+      "Make a U-turn",
+      "Turn right"
+    ],
+    "answer": 0,
+    "explanation": "Lane direction signs show the only movements allowed from each lane. An arrow with ONLY means drivers in that lane must make that turn.",
+    "sign": "left-turn-lane-only",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-033",
+    "section": "signs",
+    "topic": "regulatory-signs",
+    "question": "You pass this sign. What changes in this area?",
+    "options": [
+      "Only residents may drive on these streets",
+      "Parking is free for local businesses",
+      "The speed limit drops to 30 km/h at all times",
+      "Fines for traffic offences are doubled"
+    ],
+    "answer": 3,
+    "explanation": "A community safety zone marks a stretch where the community has identified a special risk to pedestrians, often near a school. Fines for traffic offences there are doubled.",
+    "sign": "community-safety-zone",
+    "sourceUrl": "https://www.ontario.ca/page/driving-near-pedestrian-crossovers-and-school-crossings"
+  },
+  {
+    "id": "sign-034",
+    "section": "signs",
+    "topic": "pedestrian-crossovers",
+    "question": "What does this sign tell you?",
+    "options": [
+      "Stop and let pedestrians cross, then continue",
+      "Pedestrians must wait for a gap in traffic",
+      "Honk to warn pedestrians you are coming",
+      "Slow down, but you never have to stop at this spot"
+    ],
+    "answer": 0,
+    "explanation": "This sign marks a pedestrian crossover. Be ready to stop, and yield to pedestrians until they have crossed the whole road.",
+    "sign": "pedestrian-crossover",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-035",
+    "section": "signs",
+    "topic": "school-signs",
+    "question": "What does this five-sided sign warn you about?",
+    "options": [
+      "A playground with a fenced area",
+      "A school bus parking yard ahead",
+      "You are entering a school zone",
+      "A hospital entrance on the right"
+    ],
+    "answer": 2,
+    "explanation": "The pentagon-shaped fluorescent yellow-green sign with children marks a school zone. Slow down, drive with extra care and watch for children.",
+    "sign": "school-zone",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-036",
+    "section": "signs",
+    "topic": "school-signs",
+    "question": "What should you do when you see this sign?",
+    "options": [
+      "Honk so children know you are coming",
+      "Stop only if the guard is under 20 metres away",
+      "Watch for children and obey the crossing guard",
+      "Speed up to clear the crossing quickly"
+    ],
+    "answer": 2,
+    "explanation": "This sign warns of a school crossing. Expect children and follow the directions of the crossing guard or school safety patroller.",
+    "sign": "school-crossing",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-037",
+    "section": "signs",
+    "topic": "school-signs",
+    "question": "When does the lower limit on this sign apply?",
+    "options": [
+      "Only when children are visible on the road",
+      "When the yellow lights on the sign are flashing",
+      "Twenty-four hours a day, every day of the year",
+      "Only on weekends and during summer break"
+    ],
+    "answer": 1,
+    "explanation": "The school zone limit is lower during school hours. Obey the posted maximum whenever the yellow beacons on the sign are flashing.",
+    "sign": "school-zone-speed-limit",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-038",
+    "section": "signs",
+    "topic": "school-buses",
+    "question": "What does this sign require?",
+    "options": [
+      "Stop for a school bus with its signals flashing",
+      "School buses must stop at this location",
+      "Slow to 40 km/h when passing a school bus on the left",
+      "Pass a school bus only on its left side"
+    ],
+    "answer": 0,
+    "explanation": "When a school bus has its red lights flashing (and its stop arm out), you must stop. On a road without a median that means traffic in both directions.",
+    "sign": "stop-for-school-bus",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-039",
+    "section": "signs",
+    "topic": "school-buses",
+    "question": "What happens in the area marked by this sign?",
+    "options": [
+      "Buses load children without red lights or stop arm",
+      "Drivers may not slow down near the zone",
+      "Parents may park here at any time during school hours",
+      "Buses use their red lights only on request"
+    ],
+    "answer": 0,
+    "explanation": "In a school bus loading zone, buses pick up and drop off children without activating their red flashing lights and stop arm, so drivers must watch closely for children.",
+    "sign": "school-bus-loading-zone",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-040",
+    "section": "signs",
+    "topic": "school-buses",
+    "question": "On a hilly road you pass this sign. What is it warning about?",
+    "options": [
+      "A bus depot where buses park overnight",
+      "A bus-only lane begins a short way past the sign",
+      "A school bus stop ahead that is hard to see",
+      "A tour bus parking area for visitors"
+    ],
+    "answer": 2,
+    "explanation": "This warning sign shows a school bus stop that is hidden from view, for example behind a hill or curve. Slow down and be ready to stop for a bus with flashing lights.",
+    "sign": "school-bus-stop-ahead",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-041",
+    "section": "signs",
+    "topic": "school-signs",
+    "question": "What should you expect after passing this sign?",
+    "options": [
+      "A pedestrian-only street ahead",
+      "Children playing near the road",
+      "A sports stadium with heavy traffic",
+      "A school bus loading zone"
+    ],
+    "answer": 1,
+    "explanation": "This sign warns of a playground nearby. Slow down and watch for children who may run onto the road, for example chasing a ball.",
+    "sign": "playground-ahead",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-042",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "What does this sign warn you about?",
+    "options": [
+      "The right lane ends a short way ahead",
+      "Traffic merges from the right side",
+      "The road ahead bends to the right",
+      "You must turn right at the next street"
+    ],
+    "answer": 2,
+    "explanation": "A curved arrow on a yellow diamond warns of a bend. Slow down before the curve, not in it.",
+    "sign": "curve-right",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-043",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "How is this sign different from a regular curve sign?",
+    "options": [
+      "It warns of a sharp turn, not a gentle bend",
+      "It marks a one-way road heading to the right side",
+      "It means right turns are not permitted",
+      "It tells you to turn right at the light"
+    ],
+    "answer": 0,
+    "explanation": "The arrow bends at a right angle, warning of a sharp turn. Reduce your speed well before you reach it.",
+    "sign": "sharp-turn-right",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-044",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "How would you describe the road ahead after this sign?",
+    "options": [
+      "There is a detour around road work",
+      "Two lanes merge into one",
+      "There is a series of curves",
+      "The road is slippery when wet"
+    ],
+    "answer": 2,
+    "explanation": "The snake-shaped arrow warns of a winding road with several curves in a row. Slow down and keep to your lane.",
+    "sign": "winding-road",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-045",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "Signs like this are posted in a row along a curve. What do they mean?",
+    "options": [
+      "A detour route begins on the left",
+      "The left lane is closed for construction",
+      "The road turns sharply; follow the chevrons",
+      "You must turn left at the very next intersection"
+    ],
+    "answer": 2,
+    "explanation": "Chevron signs are placed in groups around sharp curves. They point in the direction the road turns to guide you through the curve.",
+    "sign": "chevron",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-046",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "What does the plate under this curve sign tell you?",
+    "options": [
+      "The new speed limit for the rest of the road",
+      "The distance to the curve in kilometres",
+      "The minimum speed you must keep through the curve",
+      "The highest safe speed for the curve when dry"
+    ],
+    "answer": 3,
+    "explanation": "A speed plate under a curve warning shows the maximum safe speed for that curve under ideal conditions. In bad weather go slower still.",
+    "sign": "curve-advisory-speed",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-047",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "Which situation does this sign describe?",
+    "options": [
+      "A hospital is close by",
+      "A crossroad is ahead",
+      "Pedestrians are crossing ahead",
+      "A railway crossing is ahead"
+    ],
+    "answer": 1,
+    "explanation": "The cross symbol warns of an intersection ahead. Be ready for traffic entering or crossing from either side.",
+    "sign": "intersection-ahead",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-048",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "What does this sign show about the road ahead?",
+    "options": [
+      "The right lane is for turning only",
+      "You may not turn right at the next road",
+      "The road ends and you must turn right",
+      "A side road joins from the right ahead"
+    ],
+    "answer": 3,
+    "explanation": "This sign warns that another road meets yours from the right. Watch for vehicles turning in or out.",
+    "sign": "side-road-right",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-049",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "What does this sign tell you?",
+    "options": [
+      "You must keep straight at the next road",
+      "The road ends; you must turn left or right",
+      "A side road joins from the left only",
+      "The road divides into two separate one-way roads"
+    ],
+    "answer": 1,
+    "explanation": "The T shape warns that the road you are on ends at a crossroad. Slow down and prepare to turn.",
+    "sign": "t-intersection",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-050",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "What should you know when you see this sign?",
+    "options": [
+      "The road ahead is a one-way loop for buses",
+      "Make a U-turn at the next opportunity",
+      "A roundabout ahead; traffic in it travels clockwise",
+      "A roundabout ahead; traffic goes counter-clockwise"
+    ],
+    "answer": 3,
+    "explanation": "This sign warns of a roundabout. Slow down; in Ontario, traffic moves counter-clockwise around the centre island, as the arrows show.",
+    "sign": "roundabout-ahead",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-051",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "What does this sign tell you is coming up?",
+    "options": [
+      "Emergency vehicles use this road",
+      "A railway crossing has signal lights",
+      "There are traffic lights ahead",
+      "The traffic lights ahead are not working"
+    ],
+    "answer": 2,
+    "explanation": "This sign warns of traffic signals that may be hard to see, such as beyond a curve or hill. Be ready to stop.",
+    "sign": "traffic-signals-ahead",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-052",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "What should you prepare for when you see this sign?",
+    "options": [
+      "You may skip the next stop sign",
+      "A stop sign is ahead",
+      "A police checkpoint is ahead",
+      "The road is closed ahead"
+    ],
+    "answer": 1,
+    "explanation": "This warning sign tells you there is a stop sign ahead that may be hard to see. Begin slowing so you can stop at it.",
+    "sign": "stop-ahead",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-053",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "What is about to happen when you see this sign?",
+    "options": [
+      "The road divides into two separate roads ahead",
+      "A side road crosses your road ahead",
+      "Two roads join ahead and traffic will merge",
+      "The right lane is for exiting only"
+    ],
+    "answer": 2,
+    "explanation": "This merge sign warns that traffic from another road will be joining yours. Adjust your speed and spacing so both streams can merge safely.",
+    "sign": "merge",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-054",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "You are in the right lane and see this sign. What does it mean?",
+    "options": [
+      "The left lane is closing ahead for road work crews",
+      "The road becomes a one-way street",
+      "The right lane ends; its drivers must merge left",
+      "A new right lane begins for passing"
+    ],
+    "answer": 2,
+    "explanation": "The right edge line bends inward, showing that the right lane ends. Drivers in it must merge into the left lane when safe.",
+    "sign": "right-lane-ends",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-055",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "Both edge lines on this sign bend inward. What does it mean?",
+    "options": [
+      "The road divides around a median",
+      "The pavement narrows ahead",
+      "A lane is reserved for buses",
+      "A narrow bridge with a toll booth"
+    ],
+    "answer": 1,
+    "explanation": "Both edges bend inward, warning that the road becomes narrower. Slow down and keep to the right.",
+    "sign": "road-narrows",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-056",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "What does this sign tell you?",
+    "options": [
+      "The road splits into two exits",
+      "The divided highway ends ahead; keep to the right",
+      "Two lanes of traffic merge into a single lane ahead",
+      "A divided highway begins; keep right of the median"
+    ],
+    "answer": 3,
+    "explanation": "This sign warns that a median will soon separate the two directions of traffic. Keep to the right of the median.",
+    "sign": "divided-highway-begins",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-057",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "What should you expect after this sign?",
+    "options": [
+      "The median ends; two-way traffic shares the road",
+      "The road widens to four lanes each way",
+      "A median will soon begin to separate the two directions",
+      "An interchange with an exit ramp ahead"
+    ],
+    "answer": 0,
+    "explanation": "This sign warns that the divided highway ends. Traffic in both directions will no longer be separated by a median, so keep right.",
+    "sign": "divided-highway-ends",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-058",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "What is this sign telling you about the traffic ahead?",
+    "options": [
+      "You will share the road with oncoming traffic",
+      "You may pass in either lane ahead",
+      "Two lanes ahead both go the same way",
+      "You are on a one-way road that has two lanes ahead"
+    ],
+    "answer": 0,
+    "explanation": "The opposing arrows warn that traffic ahead travels in both directions. Stay in the right lane and watch for oncoming vehicles.",
+    "sign": "two-way-traffic",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-059",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "What is ahead when this sign is posted?",
+    "options": [
+      "A railway crossing is ahead",
+      "A divided road is starting",
+      "A lane for slow traffic ends",
+      "A narrow bridge is ahead"
+    ],
+    "answer": 3,
+    "explanation": "The lines pinching in toward each other warn of a bridge narrower than the road. Slow down and watch for oncoming traffic.",
+    "sign": "narrow-bridge",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-060",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "What does the measurement on this sign show?",
+    "options": [
+      "The headroom under the structure ahead",
+      "The distance to the next underpass",
+      "The legal height limit for a passenger car",
+      "The width of the bridge deck ahead"
+    ],
+    "answer": 0,
+    "explanation": "This sign warns of an underpass and shows the clearance height. Vehicles taller than the number shown will not fit.",
+    "sign": "low-clearance",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-061",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "What change in the road does this sign announce?",
+    "options": [
+      "Parking ends at this location",
+      "The paved road surface ends ahead",
+      "The highway ends at a toll road",
+      "Road painting is underway ahead"
+    ],
+    "answer": 1,
+    "explanation": "This sign warns that the pavement ends and the road becomes gravel or dirt. Slow down, as traction and handling change.",
+    "sign": "pavement-ends",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-062",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "A yellow sign like this appears on a rural road. What is ahead?",
+    "options": [
+      "A bump or uneven pavement ahead",
+      "A steep hill with a sharp drop",
+      "A speed camera on the road ahead",
+      "A hidden driveway on the right"
+    ],
+    "answer": 0,
+    "explanation": "This sign warns of a bump or rough pavement. Slow down to keep control of your vehicle.",
+    "sign": "bump",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-063",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "What does this sign mean?",
+    "options": [
+      "Skid marks show a recent collision",
+      "Drunk drivers often crash at this spot",
+      "The road ahead has a series of curves",
+      "The road is slippery when wet"
+    ],
+    "answer": 3,
+    "explanation": "The car with curving tire tracks warns that the pavement becomes slippery when wet. Slow down and avoid sudden braking or steering.",
+    "sign": "slippery-when-wet",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-064",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "What should you do when you see this sign?",
+    "options": [
+      "Watch for trucks entering from the side",
+      "Shift into neutral to save fuel while going downhill",
+      "Slow down and use a lower gear on the hill",
+      "Speed up to build momentum for the climb"
+    ],
+    "answer": 2,
+    "explanation": "This sign warns of a steep downgrade. Reduce speed and shift to a lower gear so the engine helps control your speed.",
+    "sign": "steep-hill",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-065",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "What hazard does this sign point out?",
+    "options": [
+      "A low bridge with height limits",
+      "A dip that can hide other vehicles",
+      "A bump that you must drive around",
+      "A sharp curve to the left and then the right"
+    ],
+    "answer": 1,
+    "explanation": "This sign warns of a sharp dip. Vehicles ahead may be hidden from view in it, so slow down.",
+    "sign": "dip",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-066",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "What do the downward-sloping stripes on this marker tell you?",
+    "options": [
+      "The way to the nearest emergency exit",
+      "The lane that is closed for road work ahead",
+      "The side on which you can safely pass it",
+      "The direction of the next curve in the road"
+    ],
+    "answer": 2,
+    "explanation": "Hazard markers flag an object near the edge of the road. The stripes slope down toward the side where you can safely pass.",
+    "sign": "hazard-marker",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-067",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "You are driving through a rocky cut. What is this sign telling you?",
+    "options": [
+      "Loose gravel from road work",
+      "A quarry entrance with trucks",
+      "Rocks may fall onto the road",
+      "A steep downhill grade ahead"
+    ],
+    "answer": 2,
+    "explanation": "This sign warns that rocks may fall from a slope beside the road. Watch for rocks on the road and be ready to avoid them.",
+    "sign": "falling-rock",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-068",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "What does this yellow diamond sign warn you about?",
+    "options": [
+      "This road is an official bike route",
+      "A lane is reserved for bicycles only",
+      "Cyclists may cross the road ahead",
+      "Bicycles are not allowed on the road"
+    ],
+    "answer": 2,
+    "explanation": "A yellow diamond is a warning sign. This one warns of a bicycle crossing ahead, so watch for cyclists.",
+    "sign": "bicycle-crossing",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-069",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "Which hazard is this sign alerting you to?",
+    "options": [
+      "Pedestrians may be on or crossing the road",
+      "A pedestrian crossover requires you to stop",
+      "A school zone with a lower speed limit",
+      "Pedestrians are not allowed on the road"
+    ],
+    "answer": 0,
+    "explanation": "This yellow warning sign tells you to watch for pedestrians. Slow down and be prepared to yield.",
+    "sign": "pedestrians-ahead",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-070",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "You see this sign on a highway in cottage country. What should you expect?",
+    "options": [
+      "Deer often cross the road in this area",
+      "Farm animals are not allowed on the road",
+      "A wildlife park entrance is ahead",
+      "A hunting area is nearby"
+    ],
+    "answer": 0,
+    "explanation": "This sign marks an area where deer regularly cross. Slow down and scan the sides of the road, especially at dawn and dusk.",
+    "sign": "deer-crossing",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-071",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "What should you watch for after this sign?",
+    "options": [
+      "Trucks are not allowed on this road",
+      "Trucks must use the left lane here",
+      "Trucks may enter the road from the side ahead",
+      "A truck weigh station is open for trucks ahead"
+    ],
+    "answer": 2,
+    "explanation": "This sign warns that trucks may be entering the road from the side. Watch for them and be ready to slow down.",
+    "sign": "truck-entrance",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-072",
+    "section": "signs",
+    "topic": "warning-signs",
+    "question": "Near a fire hall you see this sign. What does it mean?",
+    "options": [
+      "A fire is burning near the road",
+      "Fire trucks may enter the road ahead",
+      "Fire trucks must not use this road",
+      "A fire hydrant blocks the shoulder"
+    ],
+    "answer": 1,
+    "explanation": "This sign warns of a fire truck entrance. Be ready to yield to fire trucks pulling onto the road.",
+    "sign": "fire-truck-entrance",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-073",
+    "section": "signs",
+    "topic": "railway-crossings",
+    "question": "What does this yellow sign warn you about?",
+    "options": [
+      "A road under repair with ruts",
+      "A fence along the side of the road",
+      "A bridge with a weight limit ahead",
+      "Railway tracks cross the road ahead"
+    ],
+    "answer": 3,
+    "explanation": "This sign warns that a railway crossing is ahead and shows the angle at which the tracks cross. Slow down, look both ways and be ready to stop.",
+    "sign": "railway-crossing-ahead",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-074",
+    "section": "signs",
+    "topic": "railway-crossings",
+    "question": "What does this X-shaped sign mean?",
+    "options": [
+      "The road crosses a provincial border",
+      "The intersection ahead has no traffic lights",
+      "Railway tracks cross the road here",
+      "You may not enter the road ahead"
+    ],
+    "answer": 2,
+    "explanation": "The white X with a red outline is a railway crossbuck. It marks a level crossing: slow down, look both ways and be prepared to stop.",
+    "sign": "railway-crossbuck",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-075",
+    "section": "signs",
+    "topic": "railway-crossings",
+    "question": "What does the number under this crossbuck tell you?",
+    "options": [
+      "How many sets of tracks cross the road",
+      "How many trains pass through each hour",
+      "How many vehicles may cross at a time",
+      "The distance in kilometres to the station"
+    ],
+    "answer": 0,
+    "explanation": "A number below the crossbuck shows how many tracks there are. After one train passes, check that another is not coming on a different track.",
+    "sign": "railway-crossbuck-tracks",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-076",
+    "section": "signs",
+    "topic": "construction-zones",
+    "question": "What does this orange sign warn you about?",
+    "options": [
+      "A farm entrance is ahead",
+      "A pedestrian-only zone ahead",
+      "A park with hiking trails",
+      "Road work is going on ahead"
+    ],
+    "answer": 3,
+    "explanation": "Orange diamond signs warn of temporary conditions. This one means construction or road work is ahead: slow down and watch for workers and equipment.",
+    "sign": "construction-ahead",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-077",
+    "section": "signs",
+    "topic": "construction-zones",
+    "question": "What should you do when you see this sign?",
+    "options": [
+      "Slow down and follow the traffic control person",
+      "Stop and wait until a police officer arrives to guide you",
+      "Turn on your hazard lights and keep going",
+      "Speed up to pass before the lane closes"
+    ],
+    "answer": 0,
+    "explanation": "This sign warns of a traffic control person ahead. Slow down, be ready to stop, and follow their signals.",
+    "sign": "flagger-ahead",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-078",
+    "section": "signs",
+    "topic": "construction-zones",
+    "question": "Who is working on or near the road ahead of this sign?",
+    "options": [
+      "A crew painting new lane lines on the road",
+      "A tourist lookout point on the right",
+      "A survey crew working on or near the road",
+      "A camera taking photos of speeders"
+    ],
+    "answer": 2,
+    "explanation": "The figure beside a tripod warns that a survey crew is working ahead. Slow down and watch for people near the road.",
+    "sign": "survey-crew",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-079",
+    "section": "signs",
+    "topic": "construction-zones",
+    "question": "What does this sign mean?",
+    "options": [
+      "Exit here for the nearest town",
+      "The usual route is closed; follow the detour",
+      "Turn right to reach a rest area",
+      "The road ahead is one-way only from this point"
+    ],
+    "answer": 1,
+    "explanation": "A detour sign directs you off the closed route. Follow the arrows and detour markers until you are back on your regular route.",
+    "sign": "detour",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-080",
+    "section": "signs",
+    "topic": "construction-zones",
+    "question": "What does this orange sign tell you?",
+    "options": [
+      "The road ends and you must turn around",
+      "A lane is closed; merge into the open lane",
+      "Traffic must stop and wait for a flagger",
+      "A new lane is opening on the left for faster traffic"
+    ],
+    "answer": 1,
+    "explanation": "This temporary sign warns that a lane is closed ahead for road work. Merge into the open lane when it is safe.",
+    "sign": "lane-closed-ahead",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-081",
+    "section": "signs",
+    "topic": "construction-zones",
+    "question": "What should you expect after passing this sign?",
+    "options": [
+      "Lower speed limits, workers and lane shifts",
+      "Higher speed limits for heavy trucks",
+      "Free parking along both shoulders",
+      "No traffic laws apply to work vehicles inside it"
+    ],
+    "answer": 0,
+    "explanation": "This sign marks the start of a construction zone. Expect reduced speed limits and watch for workers, equipment and lane shifts.",
+    "sign": "construction-zone",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-082",
+    "section": "signs",
+    "topic": "construction-zones",
+    "question": "When are speeding fines doubled under this sign?",
+    "options": [
+      "In a construction zone with workers present",
+      "Only during night-time construction work",
+      "Only when a police car is parked nearby",
+      "Any time the road has orange signs posted along it"
+    ],
+    "answer": 0,
+    "explanation": "Speeding fines double in construction zones when workers are present, to protect the people working beside traffic.",
+    "sign": "fines-doubled-construction",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-083",
+    "section": "signs",
+    "topic": "construction-zones",
+    "question": "Why does this sign matter, especially for motorcyclists?",
+    "options": [
+      "It means the road is newly paved and smooth",
+      "The milled surface can reduce grip and braking",
+      "Motorcycles are not allowed to ride past this sign",
+      "The lane is reserved for slow vehicles"
+    ],
+    "answer": 1,
+    "explanation": "Grooved or milled pavement can affect stopping ability and how well tires, especially motorcycle tires, grip the road.",
+    "sign": "grooved-pavement",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-084",
+    "section": "signs",
+    "topic": "information-signs",
+    "question": "What is the purpose of this green sign?",
+    "options": [
+      "To give directions to nearby towns",
+      "To mark the start of a toll highway",
+      "To warn of a sharp curve to the left ahead",
+      "To show where parking is permitted"
+    ],
+    "answer": 0,
+    "explanation": "Green information and direction signs point the way to destinations and show which way to go.",
+    "sign": "guide-directions",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-085",
+    "section": "signs",
+    "topic": "information-signs",
+    "question": "What do the numbers on this sign show?",
+    "options": [
+      "The distance in kilometres to each town",
+      "The number of minutes of driving time",
+      "Each town's highway exit number",
+      "The speed limit within each town"
+    ],
+    "answer": 0,
+    "explanation": "Distance signs list towns along the road and how far away each one is, in kilometres.",
+    "sign": "guide-distances",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-086",
+    "section": "signs",
+    "topic": "information-signs",
+    "question": "What does the yellow EXIT panel on this freeway sign tell you?",
+    "options": [
+      "The lane below it leaves the freeway",
+      "Exiting is not allowed from that lane",
+      "The lane is reserved for transport trucks",
+      "The lane below it is closed to all traffic"
+    ],
+    "answer": 0,
+    "explanation": "Lanes that leave the freeway are shown in a yellow box labelled EXIT. Stay out of that lane unless you are taking the exit.",
+    "sign": "exit-only-lane",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-087",
+    "section": "signs",
+    "topic": "information-signs",
+    "question": "Where will this blue sign lead you?",
+    "options": [
+      "A hotel or motel nearby",
+      "A helicopter landing pad nearby",
+      "The way to a nearby hospital",
+      "A highway rest area ahead"
+    ],
+    "answer": 2,
+    "explanation": "Information signs also point to facilities and services. The white H on blue directs you to a hospital.",
+    "sign": "hospital",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-088",
+    "section": "signs",
+    "topic": "other-signs",
+    "question": "You see this sign on the back of a farm tractor. What does it tell you?",
+    "options": [
+      "The vehicle travels at 40 km/h or less",
+      "The driver is about to turn to the left",
+      "The vehicle is carrying dangerous goods",
+      "The vehicle is wider than one lane"
+    ],
+    "answer": 0,
+    "explanation": "The orange triangle with a red border marks a slow-moving vehicle that travels at 40 km/h or less. Slow down and pass only when it is safe.",
+    "sign": "slow-moving-vehicle",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-089",
+    "section": "signs",
+    "topic": "traffic-lights",
+    "question": "You face this light and want to turn left. What must you do?",
+    "options": [
+      "Sound your horn to warn oncoming drivers",
+      "Turn immediately, since the green gives you priority",
+      "Wait for the light to turn amber before turning",
+      "Yield to oncoming cars and pedestrians, then turn"
+    ],
+    "answer": 3,
+    "explanation": "A green light lets you go straight or turn, but turning drivers must yield to oncoming vehicles and to pedestrians crossing.",
+    "sign": "light-green",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "sign-090",
+    "section": "signs",
+    "topic": "traffic-lights",
+    "question": "The light ahead turns to this. What should you do?",
+    "options": [
+      "Always stop, even if you must brake hard",
+      "Speed up to clear the intersection before it turns red",
+      "Keep going at your current speed in all cases",
+      "Stop if you safely can; if not, go with care"
+    ],
+    "answer": 3,
+    "explanation": "An amber light means red is coming. Stop if it is safe to do so; if you are too close to stop safely, proceed with caution.",
+    "sign": "light-amber",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "sign-091",
+    "section": "signs",
+    "topic": "traffic-lights",
+    "question": "You face this light and want to turn right. Which is correct?",
+    "options": [
+      "Stop fully, then turn when clear, if no sign forbids it",
+      "Right turns are never allowed on a red light",
+      "You may turn right without stopping if no one is near",
+      "You must wait for a green arrow before turning"
+    ],
+    "answer": 0,
+    "explanation": "Unless a sign prohibits it, you may turn right on a red light after coming to a complete stop and making sure the way is clear.",
+    "sign": "light-red",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "sign-092",
+    "section": "signs",
+    "topic": "traffic-lights",
+    "question": "What must you do at this light?",
+    "options": [
+      "Stop only if traffic is coming",
+      "Slow down and continue with caution",
+      "Wait until the light turns green",
+      "Stop completely, then go when safe"
+    ],
+    "answer": 3,
+    "explanation": "A flashing red light works like a stop sign: come to a complete stop and proceed only when the way is clear.",
+    "sign": "light-flashing-red",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "sign-093",
+    "section": "signs",
+    "topic": "traffic-lights",
+    "question": "What does this light mean?",
+    "options": [
+      "Stop completely, then go when safe",
+      "Only turning traffic may proceed",
+      "The light is about to turn green",
+      "Drive through with caution"
+    ],
+    "answer": 3,
+    "explanation": "A flashing amber (yellow) light means slow down and drive with caution through the intersection.",
+    "sign": "light-flashing-amber",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "sign-094",
+    "section": "signs",
+    "topic": "traffic-lights",
+    "question": "What may you do when facing this light?",
+    "options": [
+      "Go straight, but only buses may turn left",
+      "Only turn left; going straight is not allowed",
+      "Turn left, go straight or turn right",
+      "Stop, because the light is about to change"
+    ],
+    "answer": 2,
+    "explanation": "A flashing green (advance green) lets you turn left, go straight or turn right from the correct lane while oncoming traffic faces a red. Pedestrians should not cross on it unless their own signal allows.",
+    "sign": "light-flashing-green",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "sign-095",
+    "section": "signs",
+    "topic": "traffic-lights",
+    "question": "You are in the left-turn lane and see this signal. What may you do?",
+    "options": [
+      "Turn left while other traffic is held",
+      "Go straight through the intersection",
+      "Turn right after stopping completely",
+      "Nothing until the red light turns green"
+    ],
+    "answer": 0,
+    "explanation": "A green left arrow shown with a red light lets you turn left from the left-turn lane. Drivers going straight or right must still obey the red.",
+    "sign": "light-green-arrow-left",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "sign-096",
+    "section": "signs",
+    "topic": "traffic-lights",
+    "question": "The left-turn arrow changes to this amber arrow. What should you do?",
+    "options": [
+      "Don't start the turn; stop if you safely can",
+      "Pull into the intersection and wait there",
+      "Turn only if oncoming traffic is stopped",
+      "Hurry to complete the turn before the light changes"
+    ],
+    "answer": 0,
+    "explanation": "An amber arrow means the protected left turn is ending. Do not begin the turn; stop if you can do so safely, otherwise complete it with caution.",
+    "sign": "light-amber-arrow-left",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "sign-097",
+    "section": "signs",
+    "topic": "traffic-lights",
+    "question": "What is the white vertical bar signal above this traffic light for?",
+    "options": [
+      "It shows the light is not working properly",
+      "It tells all drivers they may go straight",
+      "It means pedestrians may now cross",
+      "It controls buses and streetcars only"
+    ],
+    "answer": 3,
+    "explanation": "A transit priority signal shows a white vertical bar for transit vehicles, letting them go while other traffic faces red. Other drivers follow their own signal and yield to transit.",
+    "sign": "light-transit-priority",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "sign-098",
+    "section": "signs",
+    "topic": "traffic-lights",
+    "question": "The traffic lights are completely dark because of a power failure. What should you do?",
+    "options": [
+      "Treat it as an all-way stop and yield properly",
+      "Drive through, since no signal means no rules",
+      "Stop only if a police officer waves you down",
+      "Use your horn and go through without stopping"
+    ],
+    "answer": 0,
+    "explanation": "When signals are out, treat the intersection like an all-way stop: yield to vehicles already in the intersection and to vehicles entering from your right.",
+    "sign": "light-blank",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "sign-099",
+    "section": "signs",
+    "topic": "pedestrian-signals",
+    "question": "You are turning right as this pedestrian signal shows. What must you do?",
+    "options": [
+      "Turn first, since vehicles have priority",
+      "Yield to the pedestrians who are crossing",
+      "Turn only if pedestrians are in the far lane",
+      "Sound your horn so pedestrians move faster"
+    ],
+    "answer": 1,
+    "explanation": "The walking figure lets pedestrians cross, and pedestrians crossing have the right-of-way. Turning drivers must wait for them.",
+    "sign": "pedestrian-walk",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/pedestrian-signals"
+  },
+  {
+    "id": "sign-100",
+    "section": "signs",
+    "topic": "pedestrian-signals",
+    "question": "A pedestrian is halfway across when this signal appears. Who has the right-of-way?",
+    "options": [
+      "Whoever reaches the lane first",
+      "The pedestrian, who should finish quickly",
+      "Turning vehicles only, not straight traffic",
+      "Drivers, since the signal now favours vehicles"
+    ],
+    "answer": 1,
+    "explanation": "The orange hand tells pedestrians not to start crossing. Anyone already in the road should finish quickly and still has the right-of-way.",
+    "sign": "pedestrian-dont-walk",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/pedestrian-signals"
+  },
+  {
+    "id": "sign-101",
+    "section": "signs",
+    "topic": "pavement-markings",
+    "question": "You are driving the blue car. What does this centre line allow?",
+    "options": [
+      "Parking along the centre line at night",
+      "Passing when it is safe and the way is clear",
+      "No passing for traffic in either direction",
+      "Passing only on the right side of vehicles"
+    ],
+    "answer": 1,
+    "explanation": "A broken yellow line separates opposing traffic and allows passing when it is safe and there is enough room ahead to finish the pass.",
+    "sign": "pm-broken-yellow",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings"
+  },
+  {
+    "id": "sign-102",
+    "section": "signs",
+    "topic": "pavement-markings",
+    "question": "You are in the blue car. The solid line is on your side. May you pass?",
+    "options": [
+      "Yes, if the car ahead is under the limit",
+      "Only on weekends when traffic is light",
+      "No, a solid line on your side means no passing",
+      "Yes, a broken line nearby allows you to pass"
+    ],
+    "answer": 2,
+    "explanation": "When the solid line is on your side of the centre, passing is unsafe and not allowed for you, even though oncoming traffic may pass.",
+    "sign": "pm-solid-line-your-side",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings"
+  },
+  {
+    "id": "sign-103",
+    "section": "signs",
+    "topic": "pavement-markings",
+    "question": "You are in the blue car, with the broken line on your side. Which is true?",
+    "options": [
+      "Neither direction may ever pass here",
+      "You may pass when it is safe to do so",
+      "Only oncoming drivers may pass here",
+      "You may pass only on a curve or hill"
+    ],
+    "answer": 1,
+    "explanation": "With the broken line on your side, you may pass when the way is clear. Drivers facing the solid line on the other side may not.",
+    "sign": "pm-broken-line-your-side",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings"
+  },
+  {
+    "id": "sign-104",
+    "section": "signs",
+    "topic": "pavement-markings",
+    "question": "What do double solid yellow centre lines mean?",
+    "options": [
+      "You may pass if no one is coming",
+      "The road is one-way from here on",
+      "Only the left lane may be used to pass",
+      "No passing in either direction"
+    ],
+    "answer": 3,
+    "explanation": "Solid lines mean passing is unsafe. With solid lines on both sides, no one in either direction may cross to pass.",
+    "sign": "pm-double-solid-yellow",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings"
+  },
+  {
+    "id": "sign-105",
+    "section": "signs",
+    "topic": "pavement-markings",
+    "question": "What do the white lines between these lanes tell you?",
+    "options": [
+      "The lanes are for buses and taxis only",
+      "You may not change lanes on this road",
+      "The lanes carry traffic in opposite directions",
+      "All lanes carry traffic in the same direction"
+    ],
+    "answer": 3,
+    "explanation": "White lines separate lanes of traffic going the same way, while yellow lines separate traffic going in opposite directions.",
+    "sign": "pm-white-lane-lines",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings"
+  },
+  {
+    "id": "sign-106",
+    "section": "signs",
+    "topic": "pavement-markings",
+    "question": "The light is red. Where should the blue car stop?",
+    "options": [
+      "At the far crosswalk line",
+      "At the wide white stop line",
+      "At the edge of the cross street",
+      "In the middle of the crosswalk"
+    ],
+    "answer": 1,
+    "explanation": "When a stop line is marked, stop at it. Only if there is no stop line do you stop at the crosswalk, then the sidewalk edge, then the intersection edge.",
+    "sign": "pm-stop-line-crosswalk",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping"
+  },
+  {
+    "id": "sign-107",
+    "section": "signs",
+    "topic": "pedestrian-crossovers",
+    "question": "A pedestrian starts across at these markings. When may you continue?",
+    "options": [
+      "Immediately, if the pedestrian is far away",
+      "After counting to five once they pass you",
+      "As soon as the pedestrian is out of your own lane",
+      "After the pedestrian has crossed the whole road"
+    ],
+    "answer": 3,
+    "explanation": "Double parallel lines with an X in each lane mark a pedestrian crossover. Stop and wait until pedestrians have completely crossed the road and reached the sidewalk.",
+    "sign": "pm-pedestrian-crossover",
+    "sourceUrl": "https://www.ontario.ca/page/driving-near-pedestrian-crossovers-and-school-crossings"
+  },
+  {
+    "id": "sign-108",
+    "section": "signs",
+    "topic": "pavement-markings",
+    "question": "You are in the blue car with these wide, short dashes on your left. What do they mean?",
+    "options": [
+      "Your lane continues straight unaffected",
+      "Your lane is ending or exiting ahead",
+      "Passing is not allowed in your lane",
+      "Your lane is reserved for buses"
+    ],
+    "answer": 1,
+    "explanation": "Continuity lines are wider and closer together than normal lane lines. On your left, they mean your lane will exit or end, so change lanes to keep going straight.",
+    "sign": "pm-continuity-lines",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings"
+  },
+  {
+    "id": "sign-109",
+    "section": "signs",
+    "topic": "pavement-markings",
+    "question": "You are in the blue car. Where may you go at the intersection?",
+    "options": [
+      "Straight only",
+      "Left only",
+      "Straight or right",
+      "Any direction"
+    ],
+    "answer": 1,
+    "explanation": "Arrows painted in a lane show the only directions traffic in that lane may take. Your lane shows a left-turn arrow, so you must turn left.",
+    "sign": "pm-lane-arrows",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings"
+  },
+  {
+    "id": "sign-110",
+    "section": "signs",
+    "topic": "lane-signs",
+    "question": "What does the white diamond painted in the left lane mean?",
+    "options": [
+      "It marks a reserved lane, such as HOV",
+      "The lane ends at the next diamond",
+      "Drivers may park in the lane at night",
+      "The lane is closed for road repairs"
+    ],
+    "answer": 0,
+    "explanation": "A diamond is the symbol for reserved lanes. Only the vehicles the signs allow, such as buses or vehicles carrying enough people, may use it.",
+    "sign": "pm-hov-diamond",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-111",
+    "section": "signs",
+    "topic": "sign-shapes-colours",
+    "question": "Which sign is eight-sided?",
+    "options": [
+      "The school zone sign",
+      "The stop sign",
+      "The yield sign",
+      "The railway crossbuck"
+    ],
+    "answer": 1,
+    "explanation": "Only the stop sign is an octagon, so you can recognise it from its shape alone, even from behind or covered in snow.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-112",
+    "section": "signs",
+    "topic": "sign-shapes-colours",
+    "question": "What do yellow diamond-shaped signs usually do?",
+    "options": [
+      "Mark temporary road construction",
+      "Set rules such as speed limits",
+      "Give directions to towns and cities nearby",
+      "Warn of hazards or unusual conditions"
+    ],
+    "answer": 3,
+    "explanation": "Warning signs are usually yellow diamonds with black symbols or letters, alerting you to hazards such as curves, hills or crossings.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-113",
+    "section": "signs",
+    "topic": "sign-shapes-colours",
+    "question": "What does an orange diamond-shaped sign usually indicate?",
+    "options": [
+      "A school zone with lower speeds",
+      "A temporary condition such as road work",
+      "A route to a tourist attraction",
+      "A permanent sharp curve in the road ahead"
+    ],
+    "answer": 1,
+    "explanation": "Temporary condition signs are usually orange diamonds with black symbols. They warn of construction, maintenance and other short-term changes.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-114",
+    "section": "signs",
+    "topic": "sign-shapes-colours",
+    "question": "Which sign is five-sided and fluorescent yellow-green?",
+    "options": [
+      "The slow-moving vehicle sign",
+      "The yield sign",
+      "The pedestrian crossover sign",
+      "The school zone sign"
+    ],
+    "answer": 3,
+    "explanation": "The school zone sign is a pentagon with a fluorescent yellow-green background and black symbols. Its unique shape makes school zones easy to spot.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-115",
+    "section": "signs",
+    "topic": "sign-shapes-colours",
+    "question": "Signs with a green background and white letters are mainly used for what?",
+    "options": [
+      "Information and directions",
+      "Construction warnings",
+      "Parking restrictions",
+      "Speed limits and other rules"
+    ],
+    "answer": 0,
+    "explanation": "Information and direction signs are usually green rectangles with white lettering, showing destinations, distances and exits.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-116",
+    "section": "signs",
+    "topic": "sign-shapes-colours",
+    "question": "On a regulatory sign, what does a red circle with a line through it mean?",
+    "options": [
+      "The activity is allowed with caution",
+      "The activity is allowed only at night",
+      "The activity shown is not allowed",
+      "The activity is required at all times"
+    ],
+    "answer": 2,
+    "explanation": "A red circle with a slash means the action shown inside is prohibited, such as no left turn or no bicycles.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-117",
+    "section": "signs",
+    "topic": "sign-shapes-colours",
+    "question": "On a regulatory sign, what does a green circle around a symbol mean?",
+    "options": [
+      "The activity is banned during set hours",
+      "The activity is a warning about a hazard",
+      "The activity applies only to trucks",
+      "The activity shown is allowed or required"
+    ],
+    "answer": 3,
+    "explanation": "A green circle on a regulatory sign means you may (or must) do the activity shown inside, such as parking or cycling.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-118",
+    "section": "signs",
+    "topic": "sign-shapes-colours",
+    "question": "What shape and colour are most regulatory signs, such as speed limit signs?",
+    "options": [
+      "Round with a green background",
+      "Triangle with an orange and red background",
+      "Diamond-shaped with a yellow background",
+      "Rectangle or square, usually white or black"
+    ],
+    "answer": 3,
+    "explanation": "Regulatory signs, which tell you what you must or must not do, are usually rectangles or squares with white or black backgrounds.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-119",
+    "section": "signs",
+    "topic": "sign-shapes-colours",
+    "question": "Which sign is a triangle pointing down with a red border and white centre?",
+    "options": [
+      "The stop sign",
+      "The yield sign",
+      "The slow-moving vehicle sign",
+      "The do not enter sign"
+    ],
+    "answer": 1,
+    "explanation": "The yield sign is a downward-pointing triangle with a red border and white centre. Its shape lets you recognise it even when you cannot read it.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-120",
+    "section": "signs",
+    "topic": "pavement-markings",
+    "question": "What do yellow lines on the road separate?",
+    "options": [
+      "Parking spaces from travel lanes",
+      "Traffic moving in the same direction",
+      "Traffic moving in opposite directions",
+      "Bicycle lanes from vehicle lanes"
+    ],
+    "answer": 2,
+    "explanation": "Yellow lines divide traffic travelling in opposite directions. White lines divide lanes going the same way.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/pavement-markings"
+  },
+  {
+    "id": "sign-121",
+    "section": "signs",
+    "topic": "traffic-lights",
+    "question": "When may you turn left on a red light in Ontario?",
+    "options": [
+      "Only when a police officer is present",
+      "Never, under any circumstances",
+      "From any road, if no oncoming traffic is in sight",
+      "From a one-way road onto another one-way road"
+    ],
+    "answer": 3,
+    "explanation": "A left turn on red is allowed only from a one-way road onto another one-way road, after a complete stop and when the way is clear.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "sign-122",
+    "section": "signs",
+    "topic": "traffic-lights",
+    "question": "You must stop at a red light but there is no stop line or crosswalk. Where do you stop?",
+    "options": [
+      "One car length past the corner",
+      "In the middle of the intersection",
+      "At the edge of the sidewalk",
+      "Beside the traffic light pole"
+    ],
+    "answer": 2,
+    "explanation": "Stop at the stop line if there is one; otherwise at the crosswalk; if neither is marked, at the edge of the sidewalk; and if there is no sidewalk, at the edge of the intersection.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/traffic-lights"
+  },
+  {
+    "id": "sign-123",
+    "section": "signs",
+    "topic": "information-signs",
+    "question": "On a freeway, what do interchange (exit) numbers represent?",
+    "options": [
+      "The speed limit on the exit ramp",
+      "Kilometres from the start of the freeway",
+      "The number of lanes at the exit ramp",
+      "The order in which the exits were first built"
+    ],
+    "answer": 1,
+    "explanation": "Interchange numbers are based on kilometres from the beginning of the freeway, so subtracting one exit number from another tells you the distance between them.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs"
+  },
+  {
+    "id": "sign-124",
+    "section": "signs",
+    "topic": "speed-signs",
+    "question": "No speed limit sign is posted on a street in a town. What is the maximum speed?",
+    "options": [
+      "80 km/h",
+      "60 km/h",
+      "50 km/h",
+      "40 km/h"
+    ],
+    "answer": 2,
+    "explanation": "Where no limit is posted, the maximum is 50 km/h in cities, towns and villages and 80 km/h elsewhere.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along"
+  },
+  {
+    "id": "sign-125",
+    "section": "signs",
+    "topic": "speed-signs",
+    "question": "No speed limit sign is posted on a rural road outside any town. What is the maximum speed?",
+    "options": [
+      "100 km/h",
+      "80 km/h",
+      "90 km/h",
+      "70 km/h"
+    ],
+    "answer": 1,
+    "explanation": "Outside cities, towns and villages, the maximum speed where none is posted is 80 km/h.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along"
+  },
+  {
+    "id": "sign-126",
+    "section": "signs",
+    "topic": "railway-crossings",
+    "question": "A train is approaching a crossing. How close may you stop to the nearest rail or gate?",
+    "options": [
+      "No closer than 1 metre",
+      "No closer than 5 metres",
+      "No closer than 15 metres",
+      "As close as you like, if stopped"
+    ],
+    "answer": 1,
+    "explanation": "When a train is coming, stop at least five metres from the nearest rail or gate. A train can need up to two kilometres to stop.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping"
+  },
+  {
+    "id": "sign-127",
+    "section": "signs",
+    "topic": "pedestrian-crossovers",
+    "question": "How close to a pedestrian crossover are you forbidden to pass another vehicle?",
+    "options": [
+      "Within 60 metres",
+      "Within 10 metres",
+      "Within 100 metres",
+      "Within 30 metres"
+    ],
+    "answer": 3,
+    "explanation": "Do not pass another vehicle within 30 metres of a pedestrian crossover, because it could hide a pedestrian who is about to cross.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/stopping"
+  },
+  {
+    "id": "sign-128",
+    "section": "signs",
+    "topic": "school-buses",
+    "question": "You come up behind a stopped school bus with red lights flashing. How far back must you stop?",
+    "options": [
+      "At least 10 metres",
+      "At least 50 metres",
+      "At least 20 metres",
+      "At least 5 metres"
+    ],
+    "answer": 2,
+    "explanation": "Stop at least 20 metres behind a school bus with red lights flashing, and wait until the bus moves or the lights stop.",
+    "sourceUrl": "https://www.ontario.ca/page/school-bus-safety"
+  },
+  {
+    "id": "sign-129",
+    "section": "signs",
+    "topic": "school-buses",
+    "question": "A school bus with red lights flashing is stopped on the other side of a road divided by a median. What must you do?",
+    "options": [
+      "Stop until all children reach the sidewalk",
+      "Stop at least 20 metres from the bus",
+      "Continue with care; you need not stop",
+      "Pull onto the shoulder and wait"
+    ],
+    "answer": 2,
+    "explanation": "On a road divided by a median, only traffic going the same direction as the bus must stop. Oncoming traffic on the other side of the median does not.",
+    "sourceUrl": "https://www.ontario.ca/page/school-bus-safety"
+  },
+  {
+    "id": "sign-130",
+    "section": "signs",
+    "topic": "pedestrian-signals",
+    "question": "At an intersection pedestrian signal on a busy main road, what controls traffic on the smaller side street?",
+    "options": [
+      "Stop signs",
+      "Yield signs only",
+      "Flashing green lights",
+      "Traffic lights for the side street"
+    ],
+    "answer": 0,
+    "explanation": "Intersection pedestrian signals have traffic lights only for the main road, plus walk signals and push buttons. Traffic on the side street is controlled by stop signs.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/pedestrian-signals"
+  }
+]

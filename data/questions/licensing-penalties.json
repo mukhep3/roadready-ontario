@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "lic-001",
+    "section": "rules",
+    "topic": "graduated-licensing",
+    "question": "What is the minimum age to apply for a G1 licence in Ontario?",
+    "options": [
+      "18 years old",
+      "17 years old",
+      "16 years old",
+      "15 years old"
+    ],
+    "answer": 2,
+    "explanation": "You must be at least 16 to apply for a G1. You also have to be an Ontario resident, so visitors cannot get one.",
+    "sourceUrl": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers"
+  },
+  {
+    "id": "lic-002",
+    "section": "rules",
+    "topic": "graduated-licensing",
+    "question": "Without a beginner driver education course, how long must you hold a G1 before you can take the G2 road test?",
+    "options": [
+      "8 months",
+      "6 months",
+      "12 months",
+      "18 months"
+    ],
+    "answer": 2,
+    "explanation": "The standard waiting period at Level One is 12 months. Eight months only applies if you finish a ministry-approved beginner driver education course.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence"
+  },
+  {
+    "id": "lic-003",
+    "section": "rules",
+    "topic": "graduated-licensing",
+    "question": "How much time does a ministry-approved beginner driver education course cut from your G1 waiting period?",
+    "options": [
+      "Four months, so you can test after 8 months",
+      "Six months, so you can test after 6 months",
+      "Two months, so you can test after 10 months",
+      "No time at all, it only lowers insurance"
+    ],
+    "answer": 0,
+    "explanation": "Completing an approved BDE course drops the Level One wait from 12 months to 8. It may also help lower your insurance costs.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence"
+  },
+  {
+    "id": "lic-004",
+    "section": "rules",
+    "topic": "graduated-licensing",
+    "question": "What is the minimum length of a ministry-approved beginner driver education course?",
+    "options": [
+      "40 hours: 20 in class, 10 in car, 10 flexible",
+      "30 hours: 20 in class and 10 in the car",
+      "20 hours: 10 in class and 10 in the car",
+      "60 hours: 30 in class and 30 in the car"
+    ],
+    "answer": 0,
+    "explanation": "An approved BDE course runs at least 40 hours, split into 20 classroom hours, 10 in-car hours and 10 flexible hours.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence"
+  },
+  {
+    "id": "lic-005",
+    "section": "rules",
+    "topic": "graduated-licensing",
+    "question": "How long must you hold a G2 licence before you can take the G road test?",
+    "options": [
+      "At least 24 months",
+      "At least 8 months",
+      "At least 6 months",
+      "At least 12 months"
+    ],
+    "answer": 3,
+    "explanation": "Level Two lasts at least 12 months before you are eligible for the G road test. A BDE course shortens Level One only, not Level Two.",
+    "sourceUrl": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers"
+  },
+  {
+    "id": "lic-006",
+    "section": "rules",
+    "topic": "graduated-licensing",
+    "question": "How long do new drivers have to complete the graduated licensing program and earn a full G?",
+    "options": [
+      "Two years",
+      "Ten years",
+      "Three years",
+      "Five years"
+    ],
+    "answer": 3,
+    "explanation": "You have five years to move through G1 and G2 to a full G. If time runs out you must start again, though you can requalify at G2 for another five years by passing the G2 road test again.",
+    "sourceUrl": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers"
+  },
+  {
+    "id": "lic-007",
+    "section": "rules",
+    "topic": "graduated-licensing",
+    "question": "Your five years in graduated licensing are about to run out while you still hold a G2. What lets you stay at Level Two for another five years?",
+    "options": [
+      "Retaking the G1 knowledge test only",
+      "Paying a late renewal fee",
+      "Finishing a driver education course",
+      "Passing the G2 road test again"
+    ],
+    "answer": 3,
+    "explanation": "If you have not earned your G within five years, you can requalify for another five years at G2 by passing the G2 road test again. Otherwise you start graduated licensing over.",
+    "sourceUrl": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers"
+  },
+  {
+    "id": "lic-008",
+    "section": "rules",
+    "topic": "graduated-licensing",
+    "question": "During which hours is a G1 driver not allowed to drive?",
+    "options": [
+      "Between midnight and 5 a.m.",
+      "Between 10 p.m. and 5 a.m.",
+      "Between 11 p.m. and 6 a.m.",
+      "Between sunset and sunrise"
+    ],
+    "answer": 0,
+    "explanation": "G1 drivers may not drive from midnight to 5 a.m., even with a qualified accompanying driver.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence"
+  },
+  {
+    "id": "lic-009",
+    "section": "rules",
+    "topic": "graduated-licensing",
+    "question": "When may a G1 driver drive on a 400-series highway posted above 80 km/h?",
+    "options": [
+      "Only on weekends, outside of rush hour",
+      "After holding the G1 licence for 8 months",
+      "Whenever the accompanying driver has a full G licence",
+      "When a licensed driving instructor is the accompanying driver"
+    ],
+    "answer": 3,
+    "explanation": "G1 drivers are kept off 400-series highways posted above 80 km/h and roads such as the QEW and Gardiner. That limit is lifted only when the accompanying driver is a licensed driving instructor.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence"
+  },
+  {
+    "id": "lic-010",
+    "section": "rules",
+    "topic": "graduated-licensing",
+    "question": "How many passengers may a G1 or G2 driver carry?",
+    "options": [
+      "Only one, seated in the front passenger seat",
+      "Up to five, as long as the driver is belted",
+      "Up to three, whatever the number of belts",
+      "No more than the number of working seatbelts"
+    ],
+    "answer": 3,
+    "explanation": "Novice drivers must have a working seatbelt for every person in the vehicle, so passengers cannot outnumber working belts.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence"
+  },
+  {
+    "id": "lic-011",
+    "section": "rules",
+    "topic": "graduated-licensing",
+    "question": "A 19-year-old has held a G2 for three months. Between midnight and 5 a.m., how many passengers aged 19 or under may they carry, with no exemption applying?",
+    "options": [
+      "None",
+      "Three",
+      "Two",
+      "One"
+    ],
+    "answer": 3,
+    "explanation": "In the first six months of a G2, drivers 19 or under may carry only one passenger aged 19 or under between midnight and 5 a.m. After six months the limit rises to three.",
+    "sourceUrl": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers"
+  },
+  {
+    "id": "lic-012",
+    "section": "rules",
+    "topic": "graduated-licensing",
+    "question": "When do the G2 late-night passenger limits for drivers 19 and under not apply?",
+    "options": [
+      "When the trip is under 10 kilometres",
+      "When the passengers are immediate family",
+      "When the driver has taken a BDE course",
+      "When every passenger is over 16"
+    ],
+    "answer": 1,
+    "explanation": "The midnight to 5 a.m. passenger limits do not apply if the passengers are immediate family or a fully licensed driver with at least four years of experience sits in the front passenger seat.",
+    "sourceUrl": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers"
+  },
+  {
+    "id": "lic-013",
+    "section": "rules",
+    "topic": "accompanying-driver",
+    "question": "What licence must the person accompanying a G1 driver hold?",
+    "options": [
+      "A valid G2 licence or higher",
+      "A valid Class G licence or higher",
+      "Any valid Ontario licence class",
+      "A driving instructor's licence only"
+    ],
+    "answer": 1,
+    "explanation": "The accompanying driver needs a valid Class G or higher licence and at least four years of driving experience.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence"
+  },
+  {
+    "id": "lic-014",
+    "section": "rules",
+    "topic": "accompanying-driver",
+    "question": "How much driving experience must a G1 driver's accompanying driver have?",
+    "options": [
+      "At least ten years",
+      "At least two years",
+      "At least four years",
+      "At least one year"
+    ],
+    "answer": 2,
+    "explanation": "The accompanying driver must have at least four years of driving experience, and valid time spent on a G2 counts toward it.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence"
+  },
+  {
+    "id": "lic-015",
+    "section": "rules",
+    "topic": "accompanying-driver",
+    "question": "Where must the accompanying driver sit when a G1 driver is behind the wheel?",
+    "options": [
+      "Anywhere in the vehicle with a seatbelt",
+      "In the back seat with other passengers",
+      "Directly behind the driver's seat",
+      "Alone in the front passenger seat"
+    ],
+    "answer": 3,
+    "explanation": "The accompanying driver must be the only person in the front passenger seat, so they can help and take over if needed.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence"
+  },
+  {
+    "id": "lic-016",
+    "section": "rules",
+    "topic": "accompanying-driver",
+    "question": "What is the alcohol rule for a G1 driver's accompanying driver who is 25 years old?",
+    "options": [
+      "There is no limit for the passenger",
+      "Blood alcohol must be below 0.05",
+      "Blood alcohol must be below 0.10",
+      "Blood alcohol must be below 0.08"
+    ],
+    "answer": 1,
+    "explanation": "An accompanying driver must have a blood alcohol level under 0.05. If they are 21 or younger, it must be zero.",
+    "sourceUrl": "https://www.ontario.ca/page/get-g-drivers-licence-new-drivers"
+  },
+  {
+    "id": "lic-017",
+    "section": "rules",
+    "topic": "accompanying-driver",
+    "question": "Which of these would disqualify someone from acting as a G1 driver's accompanying driver?",
+    "options": [
+      "They have held a full G for exactly four years",
+      "Their licence is currently suspended",
+      "Some of their four years were spent on a G2",
+      "Their licence shows two demerit points"
+    ],
+    "answer": 1,
+    "explanation": "The accompanying driver's licence may carry demerit points, but it cannot be suspended. Valid G2 time counts toward the four years of experience.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence"
+  },
+  {
+    "id": "lic-018",
+    "section": "rules",
+    "topic": "alcohol-drugs",
+    "question": "What blood alcohol level must a G1 or G2 driver have while driving?",
+    "options": [
+      "Zero",
+      "Below 0.02",
+      "Below 0.05",
+      "Below 0.08"
+    ],
+    "answer": 0,
+    "explanation": "Novice drivers at Level One and Level Two must have a blood alcohol level of zero, no matter how small the amount.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence"
+  },
+  {
+    "id": "lic-019",
+    "section": "rules",
+    "topic": "alcohol-drugs",
+    "question": "A 20-year-old holds a full G licence. What is their legal blood alcohol limit while driving?",
+    "options": [
+      "Below 0.05, like other full G drivers",
+      "Below 0.08, the Criminal Code limit",
+      "Below 0.02, a reduced youth limit",
+      "Zero, because they are 21 or under"
+    ],
+    "answer": 3,
+    "explanation": "Any driver aged 21 or under must have zero blood alcohol, whatever licence class they hold.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence"
+  },
+  {
+    "id": "lic-020",
+    "section": "rules",
+    "topic": "alcohol-drugs",
+    "question": "Under Ontario's zero-tolerance rules, which drivers may not have any cannabis or other drugs in their system?",
+    "options": [
+      "Only drivers who hold a G1 licence",
+      "Only drivers under 19 years of age",
+      "Only drivers with a past impaired charge",
+      "Drivers 21 and under and all novice drivers"
+    ],
+    "answer": 3,
+    "explanation": "Drivers 21 and under, and drivers holding a G1, G2, M1 or M2, cannot have any drugs or alcohol in their system. Zero tolerance covers cannabis too.",
+    "sourceUrl": "https://www.ontario.ca/page/impaired-driving"
+  },
+  {
+    "id": "lic-021",
+    "section": "rules",
+    "topic": "alcohol-drugs",
+    "question": "A fully licensed driver aged 30 blows between 0.05 and 0.08 for the first time. What is the roadside licence suspension?",
+    "options": [
+      "3 days",
+      "30 days",
+      "24 hours",
+      "7 days"
+    ],
+    "answer": 0,
+    "explanation": "A first warn-range result brings a 3-day roadside suspension. A second brings 7 days plus a remedial alcohol program.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/other-ways-lose-your-licence"
+  },
+  {
+    "id": "lic-022",
+    "section": "rules",
+    "topic": "alcohol-drugs",
+    "question": "What happens on a fully licensed driver's second warn-range result (0.05 to 0.08)?",
+    "options": [
+      "7-day suspension and an alcohol education program",
+      "One-year suspension and a criminal record",
+      "90-day suspension and vehicle impoundment",
+      "3-day suspension and a written warning"
+    ],
+    "answer": 0,
+    "explanation": "A second warn-range occurrence brings a 7-day suspension and a required alcohol education or treatment program.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/other-ways-lose-your-licence"
+  },
+  {
+    "id": "lic-023",
+    "section": "rules",
+    "topic": "alcohol-drugs",
+    "question": "A driver is found with a blood alcohol level over 0.08. What licence suspension applies right away?",
+    "options": [
+      "7 days",
+      "30 days",
+      "3 days",
+      "90 days"
+    ],
+    "answer": 3,
+    "explanation": "A blood alcohol level over 0.08 brings an immediate 90-day administrative suspension. It is separate from any criminal charges.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/other-ways-lose-your-licence"
+  },
+  {
+    "id": "lic-024",
+    "section": "rules",
+    "topic": "alcohol-drugs",
+    "question": "Besides a 90-day suspension, what happens to the vehicle when a driver is over 0.08 or refuses a test?",
+    "options": [
+      "It is impounded for 45 days",
+      "It is not impounded at all",
+      "It is impounded for 7 days",
+      "It is impounded for 14 days"
+    ],
+    "answer": 2,
+    "explanation": "Being over 0.08, failing or refusing a test brings a 7-day vehicle impoundment along with the 90-day suspension.",
+    "sourceUrl": "https://www.ontario.ca/page/impaired-driving"
+  },
+  {
+    "id": "lic-025",
+    "section": "rules",
+    "topic": "alcohol-drugs",
+    "question": "What happens if you refuse a police demand for a roadside breath sample?",
+    "options": [
+      "A 90-day suspension and a Criminal Code charge",
+      "A 24-hour suspension with no charge",
+      "A warning letter and 2 demerit points",
+      "Nothing, since the test is voluntary"
+    ],
+    "answer": 0,
+    "explanation": "Refusing a breath or drug test is treated like failing one: an immediate 90-day suspension, a 7-day impoundment and a Criminal Code charge.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/other-ways-lose-your-licence"
+  },
+  {
+    "id": "lic-026",
+    "section": "rules",
+    "topic": "alcohol-drugs",
+    "question": "What is the licence suspension for a first Criminal Code conviction for impaired driving?",
+    "options": [
+      "One year",
+      "Three months",
+      "Six months",
+      "Five years"
+    ],
+    "answer": 0,
+    "explanation": "A first Criminal Code impaired driving conviction brings a one-year licence suspension. Such convictions stay on your record for at least 10 years.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/other-ways-lose-your-licence"
+  },
+  {
+    "id": "lic-027",
+    "section": "rules",
+    "topic": "alcohol-drugs",
+    "question": "A G2 driver aged 22 has one beer and then drives. Is this legal?",
+    "options": [
+      "Yes, as long as they stay under 0.05",
+      "Yes, because they are over 21 years old",
+      "No, every G2 driver must have zero alcohol",
+      "Yes, as long as they stay under 0.08"
+    ],
+    "answer": 2,
+    "explanation": "The zero rule applies to every G1 and G2 driver, whatever their age. Being over 21 does not change it for a novice.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-your-drivers-licence"
+  },
+  {
+    "id": "lic-028",
+    "section": "rules",
+    "topic": "demerit-points",
+    "question": "How long do demerit points stay on your Ontario driving record?",
+    "options": [
+      "One year from the offence date",
+      "Five years from the conviction date",
+      "Two years from the offence date",
+      "Three years from the conviction date"
+    ],
+    "answer": 2,
+    "explanation": "Demerit points stay on your record for two years, counted from the date of the offence.",
+    "sourceUrl": "https://www.ontario.ca/page/understanding-demerit-points"
+  },
+  {
+    "id": "lic-029",
+    "section": "rules",
+    "topic": "demerit-points",
+    "question": "At how many demerit points does a novice driver receive a first warning letter?",
+    "options": [
+      "4 points",
+      "6 points",
+      "9 points",
+      "2 points"
+    ],
+    "answer": 3,
+    "explanation": "Novice drivers get a warning letter at 2 points, a second warning at 6 and a 60-day suspension at 9 or more.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/keeping-your-drivers-licence"
+  },
+  {
+    "id": "lic-030",
+    "section": "rules",
+    "topic": "demerit-points",
+    "question": "What happens when a G1 or G2 driver reaches 9 demerit points?",
+    "options": [
+      "A 30-day licence suspension",
+      "A second warning letter",
+      "A 60-day licence suspension",
+      "Cancellation of the licence"
+    ],
+    "answer": 2,
+    "explanation": "At 9 or more points a novice driver's licence is suspended for 60 days, and the total drops to 4 points afterward.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/keeping-your-drivers-licence"
+  },
+  {
+    "id": "lic-031",
+    "section": "rules",
+    "topic": "demerit-points",
+    "question": "At how many demerit points does a fully licensed driver's licence get suspended?",
+    "options": [
+      "12 points",
+      "15 points",
+      "9 points",
+      "20 points"
+    ],
+    "answer": 1,
+    "explanation": "Fully licensed drivers get warnings at 6 and 9 points, and a 30-day suspension at 15 or more.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/keeping-your-drivers-licence"
+  },
+  {
+    "id": "lic-032",
+    "section": "rules",
+    "topic": "demerit-points",
+    "question": "A fully licensed driver reaches 15 demerit points for the first time. How long is the suspension?",
+    "options": [
+      "30 days",
+      "90 days",
+      "60 days",
+      "Six months"
+    ],
+    "answer": 0,
+    "explanation": "The first time a full driver reaches 15 points the licence is suspended for 30 days, and the total drops to 7 points afterward. Reaching 15 again brings six months.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/keeping-your-drivers-licence"
+  },
+  {
+    "id": "lic-033",
+    "section": "rules",
+    "topic": "demerit-points",
+    "question": "How many demerit points are given for leaving the scene of a collision?",
+    "options": [
+      "3",
+      "7",
+      "4",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "Failing to remain at the scene of a collision carries 7 demerit points, the highest amount, the same as failing to stop for police.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/keeping-your-drivers-licence"
+  },
+  {
+    "id": "lic-034",
+    "section": "rules",
+    "topic": "demerit-points",
+    "question": "How many demerit points does a careless driving conviction carry?",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "Careless driving carries 6 demerit points, the same as street racing and failing to stop for a school bus.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/keeping-your-drivers-licence"
+  },
+  {
+    "id": "lic-035",
+    "section": "rules",
+    "topic": "demerit-points",
+    "question": "How many demerit points are given for following another vehicle too closely?",
+    "options": [
+      "4",
+      "6",
+      "3",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "Following too closely is a 4-point offence, the same level as speeding 30 to 49 km/h over and failing to stop at a pedestrian crossover.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/keeping-your-drivers-licence"
+  },
+  {
+    "id": "lic-036",
+    "section": "rules",
+    "topic": "demerit-points",
+    "question": "Running a red light carries how many demerit points?",
+    "options": [
+      "3",
+      "6",
+      "2",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "Failing to obey traffic lights, stop signs and similar controls is a 3-point offence.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/keeping-your-drivers-licence"
+  },
+  {
+    "id": "lic-037",
+    "section": "rules",
+    "topic": "demerit-points",
+    "question": "How many demerit points does a driver get for not wearing a seatbelt?",
+    "options": [
+      "6",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "A driver who does not wear a seatbelt can be fined and gets 2 demerit points.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/keeping-your-drivers-licence"
+  },
+  {
+    "id": "lic-038",
+    "section": "rules",
+    "topic": "demerit-points",
+    "question": "Which of these offences carries 2 demerit points?",
+    "options": [
+      "Following too closely",
+      "Careless driving",
+      "Failing to signal a turn",
+      "Running a red light"
+    ],
+    "answer": 2,
+    "explanation": "Failing to signal is a 2-point offence. Following too closely is 4, a red light is 3 and careless driving is 6.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/keeping-your-drivers-licence"
+  },
+  {
+    "id": "lic-039",
+    "section": "rules",
+    "topic": "novice-sanctions",
+    "question": "A G2 driver breaks a graduated licensing condition for the first time. What suspension follows a conviction?",
+    "options": [
+      "60 days",
+      "7 days",
+      "30 days",
+      "90 days"
+    ],
+    "answer": 2,
+    "explanation": "Novice drivers face escalating sanctions: 30 days for a first occurrence, 90 days for a second and cancellation for a third.",
+    "sourceUrl": "https://www.ontario.ca/page/understanding-demerit-points"
+  },
+  {
+    "id": "lic-040",
+    "section": "rules",
+    "topic": "novice-sanctions",
+    "question": "Under novice escalating sanctions, what happens on a second occurrence?",
+    "options": [
+      "A 60-day suspension",
+      "A 30-day suspension",
+      "A 90-day suspension",
+      "A one-year suspension"
+    ],
+    "answer": 2,
+    "explanation": "A second occurrence brings a 90-day suspension. A third leads to cancellation of the novice licence.",
+    "sourceUrl": "https://www.ontario.ca/page/understanding-demerit-points"
+  },
+  {
+    "id": "lic-041",
+    "section": "rules",
+    "topic": "novice-sanctions",
+    "question": "What happens to a novice driver after a third occurrence under escalating sanctions?",
+    "options": [
+      "They get a 90-day suspension and keep their level",
+      "The licence is cancelled and they restart graduated licensing",
+      "They must retake only the G2 road test",
+      "They receive a final warning letter by mail"
+    ],
+    "answer": 1,
+    "explanation": "A third occurrence cancels the novice licence, so the driver has to begin the graduated licensing program over.",
+    "sourceUrl": "https://www.ontario.ca/page/understanding-demerit-points"
+  },
+  {
+    "id": "lic-042",
+    "section": "rules",
+    "topic": "novice-sanctions",
+    "question": "Which of these triggers a novice driver escalating sanction?",
+    "options": [
+      "A parking ticket on a city street",
+      "Any conviction worth 2 demerit points",
+      "Failing the G2 road test once",
+      "A conviction worth 4 or more demerit points"
+    ],
+    "answer": 3,
+    "explanation": "Escalating sanctions apply for breaking a graduated licensing condition or an offence worth four or more demerit points. Occurrences are counted over a five-year period.",
+    "sourceUrl": "https://www.ontario.ca/page/understanding-demerit-points"
+  },
+  {
+    "id": "lic-043",
+    "section": "rules",
+    "topic": "stunt-driving",
+    "question": "On a road posted at 60 km/h, what is the lowest speed at which you can be charged with stunt driving?",
+    "options": [
+      "110 km/h or faster",
+      "100 km/h or faster",
+      "90 km/h or faster",
+      "80 km/h or faster"
+    ],
+    "answer": 1,
+    "explanation": "Where the limit is under 80 km/h, going 40 km/h or more over is stunt driving. On a 60 km/h road that means 100 km/h.",
+    "sourceUrl": "https://www.ontario.ca/page/speeding-and-aggressive-driving"
+  },
+  {
+    "id": "lic-044",
+    "section": "rules",
+    "topic": "stunt-driving",
+    "question": "A highway section is posted at 110 km/h. What is the lowest speed at which you can be charged with stunt driving?",
+    "options": [
+      "140 km/h or faster",
+      "160 km/h or faster",
+      "130 km/h or faster",
+      "150 km/h or faster"
+    ],
+    "answer": 3,
+    "explanation": "Driving 150 km/h or faster is stunt driving anywhere, even where you are less than 50 km/h over the limit.",
+    "sourceUrl": "https://www.ontario.ca/page/speeding-and-aggressive-driving"
+  },
+  {
+    "id": "lic-045",
+    "section": "rules",
+    "topic": "stunt-driving",
+    "question": "What happens at the roadside when a driver is charged with stunt driving?",
+    "options": [
+      "7-day suspension and 3-day impoundment",
+      "30-day suspension and 14-day impoundment",
+      "90-day suspension and 7-day impoundment",
+      "24-hour suspension and no impoundment"
+    ],
+    "answer": 1,
+    "explanation": "A stunt driving or street racing charge brings an immediate 30-day licence suspension and a 14-day vehicle impoundment.",
+    "sourceUrl": "https://www.ontario.ca/page/speeding-and-aggressive-driving"
+  },
+  {
+    "id": "lic-046",
+    "section": "rules",
+    "topic": "stunt-driving",
+    "question": "What licence suspension can follow a first conviction for stunt driving?",
+    "options": [
+      "A lifetime ban",
+      "30 to 60 days",
+      "One to three years",
+      "Six to 12 months"
+    ],
+    "answer": 2,
+    "explanation": "A first stunt driving conviction brings a suspension of one to three years, plus a $2,000 to $10,000 fine, 6 demerit points and possible jail.",
+    "sourceUrl": "https://www.ontario.ca/page/speeding-and-aggressive-driving"
+  },
+  {
+    "id": "lic-047",
+    "section": "rules",
+    "topic": "speeding",
+    "question": "If no speed limit is posted, what is the maximum speed inside a city, town or village?",
+    "options": [
+      "50 km/h",
+      "70 km/h",
+      "60 km/h",
+      "40 km/h"
+    ],
+    "answer": 0,
+    "explanation": "Where no limit is posted, the maximum is 50 km/h in cities, towns and villages and 80 km/h elsewhere.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along"
+  },
+  {
+    "id": "lic-048",
+    "section": "rules",
+    "topic": "speeding",
+    "question": "How many demerit points does a fully licensed driver get for going 20 km/h over the posted limit?",
+    "options": [
+      "6",
+      "3",
+      "2",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "Speeding 16 to 29 km/h over the limit costs 3 demerit points.",
+    "sourceUrl": "https://www.ontario.ca/page/understanding-demerit-points"
+  },
+  {
+    "id": "lic-049",
+    "section": "rules",
+    "topic": "speeding",
+    "question": "You are convicted of driving 140 km/h on a highway posted at 100 km/h. How many demerit points apply?",
+    "options": [
+      "6",
+      "4",
+      "7",
+      "3"
+    ],
+    "answer": 1,
+    "explanation": "Going 30 to 49 km/h over the limit costs 4 points. Because the limit is 80 km/h or more and you were under 150 km/h, it falls below the stunt thresholds.",
+    "sourceUrl": "https://www.ontario.ca/page/understanding-demerit-points"
+  },
+  {
+    "id": "lic-050",
+    "section": "rules",
+    "topic": "distracted-driving",
+    "question": "You are stopped at a red light. May you pick up your hand-held phone to read a text?",
+    "options": [
+      "Yes, if the light stays red for a while",
+      "Yes, as long as the car is not moving",
+      "No, it is illegal even when stopped",
+      "Yes, but only to read and not to type"
+    ],
+    "answer": 2,
+    "explanation": "Holding or using a hand-held device is illegal while driving, and that includes being stopped in traffic or at a red light.",
+    "sourceUrl": "https://www.ontario.ca/page/distracted-driving"
+  },
+  {
+    "id": "lic-051",
+    "section": "rules",
+    "topic": "distracted-driving",
+    "question": "When may you use a hand-held phone while driving?",
+    "options": [
+      "To change songs on a playlist",
+      "To call 911 in an emergency",
+      "To read a text in slow traffic",
+      "To check a map at a red light"
+    ],
+    "answer": 1,
+    "explanation": "Using a device to contact police, fire or ambulance in an emergency is allowed. Other hand-held use while driving is not.",
+    "sourceUrl": "https://www.ontario.ca/page/distracted-driving"
+  },
+  {
+    "id": "lic-052",
+    "section": "rules",
+    "topic": "distracted-driving",
+    "question": "What may a driver do with a phone that is securely mounted on the dashboard?",
+    "options": [
+      "Scroll a playlist to choose a song",
+      "Hold it briefly to read the screen",
+      "Touch it once to start or end a call",
+      "Type a short text while moving slowly"
+    ],
+    "answer": 2,
+    "explanation": "A securely mounted device may be touched once to start or end a call. Holding it or doing more is not allowed.",
+    "sourceUrl": "https://www.ontario.ca/page/distracted-driving"
+  },
+  {
+    "id": "lic-053",
+    "section": "rules",
+    "topic": "distracted-driving",
+    "question": "A fully licensed driver is convicted of distracted driving for the first time. What penalties apply?",
+    "options": [
+      "A fine only with no suspension or points",
+      "A warning letter and 2 demerit points",
+      "A fine, 3 demerit points and a 3-day suspension",
+      "A fine, 6 demerit points and a 30-day suspension"
+    ],
+    "answer": 2,
+    "explanation": "A first distracted driving conviction for a full driver brings a fine ($615 if settled out of court), 3 demerit points and a 3-day suspension.",
+    "sourceUrl": "https://www.ontario.ca/page/distracted-driving"
+  },
+  {
+    "id": "lic-054",
+    "section": "rules",
+    "topic": "distracted-driving",
+    "question": "A G2 driver is convicted of distracted driving for the first time. What happens?",
+    "options": [
+      "A fine and a 30-day suspension, with no demerit points",
+      "A fine and 6 demerit points, with no suspension",
+      "A fine, 3 demerit points and a 3-day suspension",
+      "A warning letter only, since it is a first offence"
+    ],
+    "answer": 0,
+    "explanation": "Novice drivers face the same fines but no demerit points. Instead they get a 30-day suspension for a first conviction, 90 days for a second and cancellation for a third.",
+    "sourceUrl": "https://www.ontario.ca/page/distracted-driving"
+  },
+  {
+    "id": "lic-055",
+    "section": "rules",
+    "topic": "move-over",
+    "question": "You approach a tow truck stopped on the shoulder with its amber lights flashing on a two-lane-each-way highway. What should you do?",
+    "options": [
+      "Keep your speed and stay in your lane",
+      "Slow down and move into the far lane if safe",
+      "Speed up to clear the area more quickly",
+      "Stop behind the tow truck until it leaves"
+    ],
+    "answer": 1,
+    "explanation": "The move over law covers stopped emergency vehicles and tow trucks with lights flashing. Slow down, pass carefully and leave a lane between you and it when you can do so safely.",
+    "sourceUrl": "https://www.ontario.ca/page/driving-near-emergency-vehicles"
+  },
+  {
+    "id": "lic-056",
+    "section": "rules",
+    "topic": "move-over",
+    "question": "How many demerit points are given for a first offence of failing to slow down and move over for a stopped emergency vehicle?",
+    "options": [
+      "4",
+      "3",
+      "6",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "A first move over offence costs a fine of $400 to $2,000 and 3 demerit points, with a possible suspension of up to two years.",
+    "sourceUrl": "https://www.ontario.ca/page/driving-near-emergency-vehicles"
+  },
+  {
+    "id": "lic-057",
+    "section": "rules",
+    "topic": "school-buses",
+    "question": "How many demerit points does a driver get for failing to stop for a school bus with red lights flashing?",
+    "options": [
+      "6",
+      "3",
+      "4",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "Passing a stopped school bus is a 6-point offence, with a fine of $400 to $2,000 for a first offence.",
+    "sourceUrl": "https://www.ontario.ca/page/school-bus-safety"
+  },
+  {
+    "id": "lic-058",
+    "section": "rules",
+    "topic": "school-buses",
+    "question": "A school bus camera records a car passing the bus while its stop arm is out. Who can be charged?",
+    "options": [
+      "The registered owner of the car",
+      "Only the bus driver who saw it",
+      "Only a driver stopped by police",
+      "No one, cameras are just a warning"
+    ],
+    "answer": 0,
+    "explanation": "Vehicle owners can be charged for passing a stopped school bus when a bus camera records their vehicle, even if police did not stop the driver.",
+    "sourceUrl": "https://www.ontario.ca/page/school-bus-safety"
+  },
+  {
+    "id": "lic-059",
+    "section": "rules",
+    "topic": "collisions",
+    "question": "When must a collision be reported to police in Ontario?",
+    "options": [
+      "Only if a vehicle must be towed away",
+      "If anyone is hurt or damage is over $2,000",
+      "Only if someone is taken to hospital",
+      "Only if damage is over $5,000"
+    ],
+    "answer": 1,
+    "explanation": "Collisions involving injury, or vehicle or property damage over $2,000, must be reported to police.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-emergencies"
+  },
+  {
+    "id": "lic-060",
+    "section": "rules",
+    "topic": "collisions",
+    "question": "After a minor collision with no injuries and damage under $2,000, what must you do?",
+    "options": [
+      "Wait for police to come to the scene",
+      "File a report with the ministry in writing",
+      "Exchange information with the other owner",
+      "Leave right away since nothing is required"
+    ],
+    "answer": 2,
+    "explanation": "Below $2,000 in damage with no injuries you do not have to report to police, but you still must exchange information with the other vehicle's owner.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-emergencies"
+  },
+  {
+    "id": "lic-061",
+    "section": "rules",
+    "topic": "collisions",
+    "question": "After a collision with no injuries, your car can still be driven. What should you do with it first?",
+    "options": [
+      "Move it off the road if you safely can",
+      "Drive home and call police from there",
+      "Leave it with the hazards off for police",
+      "Leave it in place until police arrive"
+    ],
+    "answer": 0,
+    "explanation": "If no one is hurt and the vehicles can be driven, move them off the road so traffic is not blocked, then contact police if required.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-emergencies"
+  },
+  {
+    "id": "lic-062",
+    "section": "rules",
+    "topic": "collisions",
+    "question": "What should you give police after a reportable collision?",
+    "options": [
+      "Only the other driver's name, address and plate",
+      "Only your name, phone number and email address",
+      "Your licence details, plate, permit and insurance card",
+      "Only your insurance company and your agent's name"
+    ],
+    "answer": 2,
+    "explanation": "You give police your name and address, the registered owner's details, the plate and permit number and your liability insurance card.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-emergencies"
+  },
+  {
+    "id": "lic-063",
+    "section": "rules",
+    "topic": "collisions",
+    "question": "How many demerit points are given for failing to report a collision to police when required?",
+    "options": [
+      "3",
+      "6",
+      "2",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "Failing to report a reportable collision is a 3-point offence. Leaving the scene entirely is far more serious at 7 points.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/keeping-your-drivers-licence"
+  },
+  {
+    "id": "lic-064",
+    "section": "rules",
+    "topic": "documents",
+    "question": "Which document must you carry and show a police officer when asked while driving?",
+    "options": [
+      "Your passport",
+      "Your birth certificate",
+      "Your health card",
+      "Your driver's licence"
+    ],
+    "answer": 3,
+    "explanation": "You must carry your driver's licence whenever you drive and show it to police on request.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/keeping-your-drivers-licence"
+  },
+  {
+    "id": "lic-065",
+    "section": "rules",
+    "topic": "documents",
+    "question": "Besides your licence, which two documents must be in the vehicle while you drive?",
+    "options": [
+      "The safety certificate and the owner's manual",
+      "The vehicle permit and the insurance card",
+      "The plate sticker receipt and the tax bill",
+      "The bill of sale and the repair records"
+    ],
+    "answer": 1,
+    "explanation": "You must carry the vehicle permit (ownership) and the proof of liability insurance, often called the pink slip, for the vehicle you are driving.",
+    "sourceUrl": "https://www.ontario.ca/page/register-and-insure-vehicle-ontario"
+  },
+  {
+    "id": "lic-066",
+    "section": "rules",
+    "topic": "documents",
+    "question": "You borrow a friend's car for the day. Whose proof of insurance must be in the car?",
+    "options": [
+      "The insurance card for that car",
+      "No card, since it is not your car",
+      "Your own card from your own car",
+      "Your parents' card for their car"
+    ],
+    "answer": 0,
+    "explanation": "Proof of insurance must be carried for the vehicle being driven, whether it belongs to you or to someone else.",
+    "sourceUrl": "https://www.ontario.ca/page/register-and-insure-vehicle-ontario"
+  },
+  {
+    "id": "lic-067",
+    "section": "rules",
+    "topic": "address-change",
+    "question": "You move to a new home in Ontario. Within how many days must you tell the Ministry of Transportation?",
+    "options": [
+      "30 days",
+      "60 days",
+      "6 days",
+      "14 days"
+    ],
+    "answer": 2,
+    "explanation": "You must notify the ministry within six days of changing your name or address. Your vehicle permit must be updated within six days of a move too.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/keeping-your-drivers-licence"
+  },
+  {
+    "id": "lic-068",
+    "section": "rules",
+    "topic": "seatbelts-child-seats",
+    "question": "Who is legally responsible for making sure a 14-year-old passenger is buckled up?",
+    "options": [
+      "The vehicle owner",
+      "The passenger's parent",
+      "The passenger",
+      "The driver"
+    ],
+    "answer": 3,
+    "explanation": "Drivers must make sure every passenger under 16 is properly secured in a seatbelt, booster seat or car seat. Adult passengers are responsible for themselves.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive"
+  },
+  {
+    "id": "lic-069",
+    "section": "rules",
+    "topic": "seatbelts-child-seats",
+    "question": "A 6-year-old weighs 22 kg and is 120 cm tall. What should they ride in?",
+    "options": [
+      "The adult seatbelt, as any 6-year-old may",
+      "A booster seat used with a lap and shoulder belt",
+      "A booster seat used with a lap belt alone",
+      "A rear-facing seat secured by the seatbelt"
+    ],
+    "answer": 1,
+    "explanation": "A child under 8 who weighs 18 to under 36 kg and is under 145 cm needs a booster seat, used with a lap and shoulder belt and never a lap belt alone.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive"
+  },
+  {
+    "id": "lic-070",
+    "section": "rules",
+    "topic": "seatbelts-child-seats",
+    "question": "What kind of car seat is required for an infant who weighs under 9 kg?",
+    "options": [
+      "A forward-facing child car seat",
+      "A rear-facing child car seat",
+      "An adult seatbelt held by an adult",
+      "A booster seat with a lap belt"
+    ],
+    "answer": 1,
+    "explanation": "Infants under 9 kg must ride in a rear-facing child car seat secured by a seatbelt or UAS strap.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive"
+  },
+  {
+    "id": "lic-071",
+    "section": "rules",
+    "topic": "seatbelts-child-seats",
+    "question": "When may a child stop using a booster seat and wear the seatbelt alone?",
+    "options": [
+      "After meeting one of: age 8, 36 kg or 145 cm",
+      "Only after weighing at least 45 kg",
+      "Only after the child's 12th birthday",
+      "Only after reaching age 10 and 145 cm"
+    ],
+    "answer": 0,
+    "explanation": "A child can move to a seatbelt alone once they can wear it properly and they turn 8, weigh 36 kg or more, or reach 145 cm, whichever comes first.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive"
+  },
+  {
+    "id": "lic-072",
+    "section": "rules",
+    "topic": "seatbelts-child-seats",
+    "question": "How should the shoulder strap of a seatbelt be worn?",
+    "options": [
+      "Under the arm on the door side",
+      "Behind the back for more comfort",
+      "Loose so it can slip off quickly",
+      "Across the shoulder and chest"
+    ],
+    "answer": 3,
+    "explanation": "Wear the shoulder strap over your shoulder, never under your arm or behind your back, and keep the lap belt low over your hips.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/getting-ready-drive"
+  },
+  {
+    "id": "lic-073",
+    "section": "rules",
+    "topic": "medical-reporting",
+    "question": "Which health professionals are required by law to report patients with certain high-risk conditions that affect driving?",
+    "options": [
+      "Only police officers and paramedics",
+      "Only pharmacists and dentists",
+      "Only family physicians and surgeons",
+      "Physicians, nurse practitioners and optometrists"
+    ],
+    "answer": 3,
+    "explanation": "Physicians, nurse practitioners and optometrists must report patients who have, or appear to have, certain high-risk medical or vision conditions or functional impairments.",
+    "sourceUrl": "https://www.ontario.ca/page/medical-review-ontario-drivers"
+  },
+  {
+    "id": "lic-074",
+    "section": "rules",
+    "topic": "medical-reporting",
+    "question": "What can happen if a medical report shows you no longer meet Ontario's medical standards for driving?",
+    "options": [
+      "Nothing changes until your next renewal",
+      "You get 2 demerit points and keep driving",
+      "You pay a fine and keep your licence",
+      "Your licence is suspended until you meet them"
+    ],
+    "answer": 3,
+    "explanation": "If a report confirms you do not meet the standards, your licence is suspended, and you receive a letter describing the medical information needed for reinstatement.",
+    "sourceUrl": "https://www.ontario.ca/page/medical-review-ontario-drivers"
+  },
+  {
+    "id": "lic-075",
+    "section": "rules",
+    "topic": "licence-renewal",
+    "question": "How often must drivers aged 80 and over renew their licence in Ontario?",
+    "options": [
+      "Every three years",
+      "Every five years",
+      "Every two years",
+      "Every year"
+    ],
+    "answer": 2,
+    "explanation": "Drivers 80 or older renew every two years and may need a vision test, a screening exercise or other requirements.",
+    "sourceUrl": "https://www.ontario.ca/document/official-mto-drivers-handbook/keeping-your-drivers-licence"
+  }
+]
