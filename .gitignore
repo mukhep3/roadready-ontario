@@ -4,3 +4,4 @@ out/
 next-env.d.ts
 data/.geocode-cache.json
 .env*.local
+tsconfig.tsbuildinfo

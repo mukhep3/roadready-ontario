@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { FIXED_CENTRES, QUESTION_SETS, centreHasContent } from '@/lib/data';
 import { MOCK_TEST_COUNT } from '@/lib/quiz';
+import { testPageParams, testHasRoutes } from '@/lib/routePages';
 import { SITE, absoluteUrl } from '@/lib/site';
 
 export const dynamic = 'force-static';
@@ -19,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/g-road-test/',
     '/road-test-routes/',
     ...FIXED_CENTRES.filter((c) => centreHasContent(c.slug)).map((c) => `/road-test-routes/${c.slug}/`),
+    ...testPageParams().filter((p) => testHasRoutes(p.slug, p.test)).map((p) => `/road-test-routes/${p.slug}/${p.test}/`),
     '/report-a-route/',
     '/about/',
     '/contact/',

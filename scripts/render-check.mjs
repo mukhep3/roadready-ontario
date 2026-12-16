@@ -40,7 +40,8 @@ function pages(dir, prefix = '/') {
     return fs.existsSync(path.join(dir, d.name, 'index.html')) ? [sub, ...inner] : inner;
   });
 }
-const all = ['/', ...pages(OUT)];
+const only = process.env.ONLY ? new RegExp(process.env.ONLY) : null;
+const all = ['/', ...pages(OUT)].filter((u) => !only || only.test(u));
 
 const browser = await puppeteer.launch({ executablePath, args, headless: true });
 const failures = [];
@@ -85,12 +86,10 @@ for (const url of all) {
       }
     }
 
-    const map = await page.$('[data-testid="route-map"]');
-    if (map) {
-      await page.evaluate(() => document.querySelector('[data-testid="route-map"]')?.scrollIntoView());
-      await page.waitForFunction(() => document.querySelector('[data-testid="route-map"]')?.getAttribute('data-map-ready') === 'true', { timeout: 10000 }).catch(() => {});
-      const ready = await page.$eval('[data-testid="route-map"]', (e) => e.getAttribute('data-map-ready') === 'true' && !!e.querySelector('.leaflet-marker-pane, .leaflet-overlay-pane'));
-      if (!ready) failures.push(`${url}: map did not initialise`);
+    const player = await page.$('[data-testid="route-player"]');
+    if (player) {
+      const turns = await page.$$eval('[data-testid="route-player"] .turns li', (l) => l.length);
+      if (turns < 2) failures.push(`${url}: route player has no turns`);
       else stats.mapsReady++;
     }
 
@@ -101,7 +100,7 @@ for (const url of all) {
     }
 
     // Ad slots must never sit inside a quiz or a map.
-    const badAd = await page.evaluate(() => [...document.querySelectorAll('.ad-slot')].some((a) => a.closest('.quiz, .map-wrap')));
+    const badAd = await page.evaluate(() => [...document.querySelectorAll('.ad-slot')].some((a) => a.closest('.quiz, .map-wrap, .player')));
     if (badAd) failures.push(`${url}: ad slot inside quiz or map`);
 
     // Nothing wider than the phone screen.

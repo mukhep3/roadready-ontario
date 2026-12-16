@@ -51,7 +51,7 @@ describe('question bank', () => {
       expect(fs.existsSync(f), s.id).toBe(true);
       const svg = fs.readFileSync(f, 'utf8');
       expect(svg).toMatch(/<svg[\s>]/);
-      expect(svg).not.toMatch(/<script|on\w+=|xlink:href="http/i);
+      expect(svg).not.toMatch(/<script|\son\w+\s*=|xlink:href="http/i);
     }
   });
 

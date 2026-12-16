@@ -39,6 +39,15 @@ export default function Footer() {
           </ul>
         </div>
       </div>
+      <div className="container">
+        <p className="fine">
+          Maps: <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a>, ©{' '}
+          <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a>, data ©{' '}
+          <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. Icons by{' '}
+          <a href="https://lucide.dev" target="_blank" rel="noopener">Lucide</a> (ISC). Route videos belong to their creators and play from YouTube.
+          Never use your phone while driving.
+        </p>
+      </div>
     </footer>
   );
 }

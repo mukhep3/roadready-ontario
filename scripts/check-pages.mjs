@@ -57,7 +57,7 @@ for (const f of html) {
   for (const m of s.matchAll(/src="(\/[^"]+)"/g)) {
     if (!exists(m[1])) problems.push(`${rel}: missing asset ${m[1]}`);
   }
-  if (rel.startsWith('/road-test-routes/') && rel !== '/road-test-routes/' && !s.includes('data-testid="route-map"'))
+  if (rel.startsWith('/road-test-routes/') && rel !== '/road-test-routes/' && !s.includes('data-testid="route-player"') && !s.includes('data-testid="centre-map"'))
     problems.push(`${rel}: no map container`);
   if (/^\/g1-practice-test\/.+/.test(rel) && !s.includes('data-testid="quiz"')) problems.push(`${rel}: no quiz`);
 }

@@ -1,4 +1,4 @@
-export type Section = 'rules' | 'signs';
+export type Section = 'rules' | 'signs' | 'route';
 
 export interface Question {
   id: string;

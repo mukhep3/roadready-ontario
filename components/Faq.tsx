@@ -6,12 +6,14 @@ export default function Faq({ items }: { items: FaqItem[] }) {
   return (
     <>
       <h2>Frequently asked questions</h2>
-      {items.map((f) => (
-        <div key={f.q}>
-          <h3>{f.q}</h3>
-          <p>{f.a}</p>
-        </div>
-      ))}
+      <div className="faq">
+        {items.map((f) => (
+          <details key={f.q}>
+            <summary>{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </div>
       <JsonLd
         data={{
           '@context': 'https://schema.org',

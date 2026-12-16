@@ -5,7 +5,7 @@ import { formatTime, scoreTest, shuffle } from '@/lib/quiz';
 import SignImage from './SignImage';
 
 const KEYS = ['A', 'B', 'C', 'D'];
-const SECTION_LABEL: Record<string, string> = { signs: 'Road signs', rules: 'Rules of the road' };
+const SECTION_LABEL: Record<string, string> = { signs: 'Road signs', rules: 'Rules of the road', route: 'This route' };
 
 interface Props {
   questions: Question[];
