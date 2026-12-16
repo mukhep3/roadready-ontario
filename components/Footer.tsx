@@ -16,7 +16,7 @@ export default function Footer() {
             <a href="https://www.ontario.ca/document/official-mto-drivers-handbook" rel="noopener" target="_blank">
               Official MTO Driver&apos;s Handbook
             </a>{' '}
-            and <a href="https://drivetest.ca/" rel="noopener" target="_blank">drivetest.ca</a> for current rules.
+            and <a href="https://drivetest.ca/" rel="noopener" target="_blank">drivetest.ca</a>.
           </p>
         </div>
         <div>
