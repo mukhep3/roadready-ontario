@@ -93,7 +93,7 @@ export default async function TestPage({ params }: P) {
         ]}
       />
       <span className="eyebrow" style={{ marginTop: 10 }}><MapPin size={14} /> {centre.address}, {centre.city}</span>
-      <h1>{centre.name} {T} road test <span className="serif">routes</span></h1>
+      <h1>{centre.name} {T} road test routes</h1>
       <p className="lead" style={{ marginTop: 0 }}>
         {d.playable.length
           ? `${d.playable.length} reported ${T} route${d.playable.length === 1 ? '' : 's'} you can play on the map with spoken turns${d.videos.length ? `, plus ${d.videos.length} video${d.videos.length === 1 ? '' : 's'} of the drive` : ''}.`

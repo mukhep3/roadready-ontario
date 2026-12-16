@@ -61,11 +61,12 @@ export interface PickerCentre {
   routes: number;
   traced: number;
   g: boolean;
+  g2: boolean;
 }
 
 export function pickerCentres(): PickerCentre[] {
   return FIXED_CENTRES.map((c) => {
     const n = routeCounts(c.slug);
-    return { slug: c.slug, name: c.name, city: c.city, region: c.region, postal: c.postalCode, lat: c.lat, lng: c.lng, routes: n.total, traced: n.traced, g: c.offersG };
+    return { slug: c.slug, name: c.name, city: c.city, region: c.region, postal: c.postalCode, lat: c.lat, lng: c.lng, routes: n.total, traced: n.traced, g: c.offersG, g2: c.offersG2 };
   }).sort((a, b) => a.name.localeCompare(b.name));
 }

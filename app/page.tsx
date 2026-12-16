@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ArrowRight, ArrowUpRight, AudioLines, BadgeCheck, ListChecks, Map as MapIcon, MapPin, Navigation, ShieldCheck, SquareParking, Video } from 'lucide-react';
+import { ArrowDown, ArrowRight, ArrowUp, ArrowUpRight, Info, MapPin, ShieldCheck } from 'lucide-react';
 import { ALL_QUESTIONS, QUESTION_SETS, FIXED_CENTRES, allCentreRoutes, fact, SIGNS, getCentreRoutes } from '@/lib/data';
 import { MOCK_TEST_COUNT } from '@/lib/quiz';
 import { pickerCentres } from '@/lib/routePages';
@@ -34,7 +34,6 @@ export default function Home() {
   const totalRoutes = research.reduce((n, r) => n + r.routes.length, 0);
   const mapped = research.reduce((n, r) => n + r.routes.filter((x) => x.traced && x.steps.length > 1).length, 0);
   const gta = FIXED_CENTRES.filter((c) => c.region === 'Central').sort((a, b) => a.name.localeCompare(b.name));
-  const withRoutes = centres.filter((c) => c.routes > 0);
   const faqs = [
     { q: 'Does DriveTest publish G2 and G road test routes?', a: 'No. DriveTest does not publish official routes and examiners can use any roads near the centre. The routes on this site were reported by people who took the test or by driving schools, and we credit each source.' },
     { q: 'Can I use the route player while I drive?', a: 'Learn the route at home or as a passenger. Using a hand-held phone while driving is illegal in Ontario. For a practice drive, open the route in Google Maps on a phone mounted before you leave, and with a G1 you need a fully licensed driver beside you.' },
@@ -44,141 +43,112 @@ export default function Home() {
 
   return (
     <>
-      <section className="hero">
+      <section className="hero" id="find">
         <div className="container hero-grid">
           <div>
-            <Link href="/road-test-routes/" className="kicker dark"><b>New</b> Every GTA centre now has G2 and G routes <ArrowRight size={14} aria-hidden="true" /></Link>
-            <h1>Know every turn <span className="serif">before</span> test day</h1>
-            <p className="sub">Find your DriveTest centre and play reported G2 and G routes on a map, with each turn spoken out loud. Quiz yourself on the tricky spots, then practise the drive with Google Maps.</p>
-            <CentrePicker centres={centres} autoFocus />
-            <div className="hero-proof">
-              <span><BadgeCheck size={16} aria-hidden="true" /> {FIXED_CENTRES.length} DriveTest centres</span>
-              <span><MapIcon size={16} aria-hidden="true" /> {mapped} routes with turns</span>
-              <span><Video size={16} aria-hidden="true" /> {totalRoutes} reported routes</span>
-            </div>
+            <span className="eyebrow">Free practice for the Ontario G2 and G road tests</span>
+            <h1>Learn your road test route before test day</h1>
+            <p className="sub">Choose your test and your DriveTest centre. Then play a reported route on the map, with each turn read out loud.</p>
+            <CentrePicker centres={centres} autoFocus chooseTest />
+            <p className="indie"><Info size={15} aria-hidden="true" /> An independent study site. Not affiliated with ServiceOntario, DriveTest or the MTO.</p>
           </div>
           <div className="hero-art"><HeroArt /></div>
-        </div>
-        <div className="hero-road" aria-hidden="true" />
-      </section>
-
-      <section className="marquee" aria-label="Centres with reported routes">
-        <p className="label">Reported routes for centres across Ontario</p>
-        <span className="fade l" /><span className="fade r" />
-        <div className="track">
-          {[0, 1].map((copy) => (
-            <div key={copy} style={{ display: 'flex' }} aria-hidden={copy === 1 ? true : undefined}>
-              {withRoutes.map((c) => (
-                <Link key={c.slug} href={`/road-test-routes/${c.slug}/`} tabIndex={copy === 1 ? -1 : undefined}>{c.name}</Link>
-              ))}
-            </div>
-          ))}
         </div>
       </section>
 
       <div className="container">
-        <section className="section" aria-labelledby="features">
-          <Reveal>
-            <div className="section-title">
-              <span className="eyebrow">The route player</span>
-              <h2 id="features">Your test route, <span className="serif">rehearsed</span></h2>
-              <p>Everything you need to learn the roads around your centre, from the first turn out of the lot to the last park.</p>
+        <section className="walk" aria-labelledby="how">
+          <div className="section-title">
+            <span className="eyebrow">How it works</span>
+            <h2 id="how">Four short steps to a calmer test day</h2>
+            <p>{mapped} routes with turn-by-turn directions and {totalRoutes} reported routes across {FIXED_CENTRES.length} DriveTest centres. Free, with nothing to sign up for.</p>
+          </div>
+
+          <article className="step" id="step-1">
+            <div>
+              <p className="step-n"><b>01</b> Find</p>
+              <h3>Pick your centre and your test</h3>
+              <p>G2 is the city test. G adds the highway. Search by city or postal code, or use your location, and you land right on that centre&apos;s routes.</p>
+              <a className="next-link" href="#step-2">Next: play a route <ArrowDown size={16} aria-hidden="true" /></a>
             </div>
-          </Reveal>
-          <div className="bento">
-            <Reveal className="tile span-4">
-              <span className="tile-icon"><MapIcon size={20} /></span>
-              <h3>Watch it drawn on a live map</h3>
-              <p>Each route plays turn by turn, so you see where every lane change, school zone and parking spot sits.</p>
-              <div className="tile-map" aria-hidden="true">
-                <svg viewBox="0 0 600 220" preserveAspectRatio="xMidYMid slice">
-                  {[60, 190, 330, 470].map((v) => <line key={v} x1={v} y1="0" x2={v} y2="220" stroke="#fff" strokeWidth={v === 330 ? 14 : 9} />)}
-                  {[50, 120, 190].map((v) => <line key={v} x1="0" y1={v} x2="600" y2={v} stroke="#fff" strokeWidth={v === 120 ? 14 : 9} />)}
-                  <path d="M60 220 L60 120 L330 120 L330 50 L560 50" stroke="#3157ff" strokeWidth="6" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-                  <circle cx="60" cy="190" r="8" fill="#0c0d10" stroke="#fff" strokeWidth="3" />
-                  <circle cx="560" cy="50" r="10" fill="#ffcf3d" stroke="#fff" strokeWidth="3" />
-                </svg>
+            <Reveal className="fig mint">
+              <p className="small" style={{ margin: '0 0 12px', fontWeight: 600 }}>GTA centres</p>
+              <div className="centre-chips">
+                {gta.map((c) => {
+                  const n = testCounts(c.slug);
+                  return <Link key={c.slug} href={`/road-test-routes/${c.slug}/g2/`}>{c.name} <small>{n.g2 + n.g} routes</small></Link>;
+                })}
               </div>
             </Reveal>
-            <Reveal className="tile dark span-2">
-              <span className="tile-icon"><AudioLines size={20} /></span>
-              <h3>Hear every turn</h3>
-              <p>Spoken directions like a sat nav, right in your browser.</p>
-              <div className="visual speech" aria-hidden="true">
-                <span className="bubble"><span className="wave"><i /><i /><i /><i /><i /></span> In 300 m, turn left onto Steeles</span>
-                <span className="bubble">Keep right for the 410 on-ramp</span>
+          </article>
+
+          <article className="step flip" id="step-2">
+            <div>
+              <p className="step-n"><b>02</b> Play</p>
+              <h3>Watch the route and hear every turn</h3>
+              <p>Press play and the map follows the route from the centre&apos;s exit to the last park, reading each turn the way a sat nav would.</p>
+              <a className="next-link" href="#step-3">Next: check what stuck <ArrowDown size={16} aria-hidden="true" /></a>
+            </div>
+            <Reveal className="fig">
+              <div className="big-arrow" aria-hidden="true">
+                <span className="a"><ArrowUpRight size={28} strokeWidth={2.4} /></span>
+                <span className="txt"><b>In 300 m, turn right</b><span>onto Clark Blvd</span></span>
+              </div>
+              <div className="speech" aria-hidden="true">
+                <span className="bubble"><span className="wave"><i /><i /><i /><i /><i /></span> Turn right onto Clark Boulevard</span>
+                <span className="bubble">Keep right for the 410 ramp</span>
                 <span className="bubble">Park on the right after the lights</span>
               </div>
+              <p className="fig-cap">An example of what the player shows and says.</p>
             </Reveal>
-            <Reveal className="tile span-2">
-              <span className="tile-icon"><ListChecks size={20} /></span>
-              <h3>Quiz yourself</h3>
-              <p>Short quizzes on the turns, the street order and the rules behind each manoeuvre.</p>
-              <div className="visual mini-q" aria-hidden="true">
-                <p className="qq">After Steeles, which way next?</p>
-                <div className="o"><i>A</i> Left onto Kennedy</div>
+          </article>
+
+          <article className="step" id="step-3">
+            <div>
+              <p className="step-n"><b>03</b> Check</p>
+              <h3>Quiz yourself on the tricky spots</h3>
+              <p>Short questions on the order of the streets and what to do at each turn. Get one wrong and you see why.</p>
+              <a className="next-link" href="#step-4">Next: drive it for real <ArrowDown size={16} aria-hidden="true" /></a>
+            </div>
+            <Reveal className="fig">
+              <div className="mini-q" aria-hidden="true">
+                <p className="qq">After Steeles Ave, which way next?</p>
+                <div className="o"><i>A</i> Left onto Kennedy Rd</div>
                 <div className="o right"><i>B</i> Right onto Clark Blvd</div>
+                <p className="why">Right. Clark Blvd comes first.</p>
               </div>
             </Reveal>
-            <Reveal className="tile signal span-2">
-              <span className="tile-icon"><Navigation size={20} /></span>
-              <h3>Open in Google Maps</h3>
-              <p>Send the turns to Google Maps for a practice drive with your supervising driver.</p>
-              <div className="visual gmaps-row" aria-hidden="true">
-                <span className="pin"><MapPin size={14} /> Centre</span>
+          </article>
+
+          <article className="step flip" id="step-4">
+            <div>
+              <p className="step-n"><b>04</b> Drive</p>
+              <h3>Practise with someone beside you</h3>
+              <p>Send the route to Google Maps for a practice drive with your supervising driver. In the lot, flip to big turn cards for a last look while parked.</p>
+              <div className="btn-row">
+                <a href="#find" className="btn">Find my route <ArrowUp size={16} aria-hidden="true" /></a>
+              </div>
+            </div>
+            <Reveal className="fig mint">
+              <div className="gmaps-row" aria-hidden="true" style={{ marginTop: 0 }}>
+                <span className="pin"><MapPin size={14} /> DriveTest centre</span>
                 <ArrowRight size={16} />
                 <span className="pin">6 stops</span>
                 <ArrowRight size={16} />
                 <span className="pin">Back</span>
               </div>
+              <p className="fig-cap" style={{ display: 'flex', gap: 8, alignItems: 'flex-start' }}><ShieldCheck size={16} aria-hidden="true" style={{ flex: 'none', color: 'var(--green)' }} /> There is no live GPS mode on purpose. Learn at home or as a passenger, and keep your phone down at the wheel.</p>
             </Reveal>
-            <Reveal className="tile span-2">
-              <span className="tile-icon"><SquareParking size={20} /></span>
-              <h3>Review while parked</h3>
-              <p>Big, simple turn cards for one last look in the car park, with the screen kept on.</p>
-              <div className="visual big-arrow" aria-hidden="true">
-                <span className="a"><ArrowUpRight size={30} strokeWidth={2.4} /></span>
-                <span className="txt"><b>Turn right</b><span>onto Clark Blvd</span></span>
-              </div>
-            </Reveal>
-            <Reveal className="tile span-3">
-              <span className="tile-icon"><Video size={20} /></span>
-              <h3>Videos from real drives</h3>
-              <p>Route videos from driving schools and test-takers, credited to their creators and played from YouTube.</p>
-              <div className="visual"><span className="num-big">{research.reduce((n, r) => n + r.routes.filter((x) => x.video).length, 0)}</span> <span className="muted">route videos linked</span></div>
-            </Reveal>
-            <Reveal className="tile span-3">
-              <span className="tile-icon"><ShieldCheck size={20} /></span>
-              <h3>Made for learning, not for driving</h3>
-              <p>There is no live GPS mode on purpose. Learn the route at home or as a passenger, and keep your phone down when you drive.</p>
-              <div className="visual"><span className="num-big">0</span> <span className="muted">reasons to touch your phone at the wheel</span></div>
-            </Reveal>
-          </div>
-        </section>
-
-        <section className="section" aria-labelledby="how">
-          <Reveal>
-            <div className="section-title">
-              <span className="eyebrow">How it works</span>
-              <h2 id="how">Three steps to a calmer test day</h2>
-            </div>
-          </Reveal>
-          <ol className="how">
-            <li><span className="n">01</span><h3>Pick your centre</h3><p>Search by name or postal code, or use your location to find the closest DriveTest centre.</p></li>
-            <li><span className="n">02</span><h3>Play the routes</h3><p>Choose G2 or G, then press play. The map follows each turn while the voice reads it out.</p></li>
-            <li><span className="n">03</span><h3>Test yourself</h3><p>Take the quiz, then drive it for real with a licensed driver beside you and Google Maps on a mount.</p></li>
-          </ol>
+          </article>
         </section>
 
         <section className="section" aria-labelledby="gta">
           <div className="section-head">
-            <Reveal>
-              <div className="section-title">
-                <span className="eyebrow">Greater Toronto Area</span>
-                <h2 id="gta">Every GTA centre, <span className="serif">G2 and G</span></h2>
-                <p>Turn-by-turn routes for all ten DriveTest centres in the GTA, written from driving school videos and test-takers&apos; reports.</p>
-              </div>
-            </Reveal>
+            <div className="section-title">
+              <span className="eyebrow">Greater Toronto Area</span>
+              <h2 id="gta">Every GTA centre has G2 and G routes</h2>
+              <p>Turn-by-turn routes for all ten DriveTest centres in the GTA, written from driving school videos and test-takers&apos; reports.</p>
+            </div>
             <Link href="/road-test-routes/" className="btn secondary">All Ontario centres <ArrowRight size={16} aria-hidden="true" /></Link>
           </div>
           <div className="gta-grid">
@@ -188,7 +158,7 @@ export default function Home() {
                 <Link key={c.slug} href={`/road-test-routes/${c.slug}/`} className="gta-card">
                   <span className="top">
                     <span><strong>{c.name}</strong><span className="addr">{c.address}</span></span>
-                    <span className="go" aria-hidden="true"><ArrowUpRight size={16} /></span>
+                    <span className="go" aria-hidden="true"><ArrowRight size={16} /></span>
                   </span>
                   <span className="counts">
                     <span className="count g2"><b>{n.g2}</b> G2</span>
@@ -206,7 +176,7 @@ export default function Home() {
         <section className="section" aria-labelledby="g1" style={{ paddingTop: 40 }}>
           <div className="section-head">
             <div className="section-title">
-              <span className="eyebrow">Before the road test</span>
+              <span className="eyebrow">Still on your G1?</span>
               <h2 id="g1">G1 practice, by topic</h2>
             </div>
             <Link href="/g1-practice-test/mock-test/" className="btn">Take a mock test <ArrowRight size={16} aria-hidden="true" /></Link>
@@ -236,7 +206,7 @@ export default function Home() {
           <div className="faq-wrap">
             <div className="section-title">
               <span className="eyebrow">Questions</span>
-              <h2 id="faq">Good to <span className="serif">know</span></h2>
+              <h2 id="faq">Good to know</h2>
               <p>Still unsure about something? <Link href="/contact/">Send us a note</Link>.</p>
             </div>
             <div className="faq">
@@ -250,14 +220,12 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="cta-band" aria-labelledby="cta">
-          <span className="lane" aria-hidden="true" />
-          <h2 id="cta">Walk in knowing the <span className="serif">roads</span>.</h2>
-          <p>Pick your DriveTest centre and play your first route. It&apos;s free, and nothing to sign up for.</p>
-          <div className="btn-row">
-            <Link href="/road-test-routes/" className="btn signal">Find your route <ArrowRight size={16} aria-hidden="true" /></Link>
-            <Link href="/g1-practice-test/" className="btn on-dark">G1 practice</Link>
+        <section className="end-band" aria-labelledby="cta">
+          <div>
+            <h2 id="cta">Ready when you are</h2>
+            <p>Pick your centre and play your first route. It&apos;s free, with nothing to sign up for.</p>
           </div>
+          <Link href="/road-test-routes/" className="btn">Find your route <ArrowRight size={16} aria-hidden="true" /></Link>
         </section>
       </div>
       <JsonLd

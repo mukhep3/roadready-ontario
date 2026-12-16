@@ -52,7 +52,7 @@ Any static host works since the whole site is plain files.
 
 - Map: MapLibre GL JS (BSD-3-Clause), tiles and style from OpenFreeMap (free, no key),
   OpenMapTiles schema, map data (c) OpenStreetMap contributors (ODbL). Credits show on the map and footer.
-- Animation: CSS (scroll-driven reveal, lane and route-draw keyframes), Motion (MIT) where used. Icons: Lucide (ISC). Fonts: Geist and Geist Mono (OFL, `geist` package) and Instrument Serif via Fontsource (OFL).
+- Animation: CSS (scroll-driven reveal, lane and route-draw keyframes), Motion (MIT) where used. Icons: Lucide (ISC). Fonts: Geist and Geist Mono (OFL, `geist` package) and 
 - Tile decoding: @mapbox/vector-tile and pbf (BSD-3-Clause).
 - Logo and hero art are original SVG made for this site.
 - Voice uses the browser's built-in speech (Web Speech API), so nothing is sent to a server.

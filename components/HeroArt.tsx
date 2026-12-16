@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { ArrowLeft, ArrowRight, ArrowUp, Check, Flag, SquareParking } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ArrowUp, Flag, SquareParking } from 'lucide-react';
 
 /** Original product illustration: the route player, cycling through a sample route. Not a real route. */
 const TURNS = [
@@ -26,11 +26,11 @@ export default function HeroArt() {
   const [x, y] = DOTS[i];
 
   return (
-    <div className="mock float" aria-hidden="true">
+    <div className="mock" aria-hidden="true">
       <div className="mock-inner">
         <div className="mock-map">
           <svg viewBox="0 0 440 400" preserveAspectRatio="xMidYMid slice">
-            <rect width="440" height="400" fill="#f2f1ec" />
+            <rect width="440" height="400" fill="#eef2ec" />
             <rect x="270" y="190" width="100" height="60" rx="12" fill="#e2ecdf" />
             <rect x="90" y="280" width="140" height="64" rx="12" fill="#e2ecdf" />
             <path d="M-20 90 C 120 70, 230 120, 460 60" stroke="#dce6ee" strokeWidth="18" fill="none" />
@@ -40,14 +40,14 @@ export default function HeroArt() {
             {[130, 170, 260, 360].map((v) => (
               <line key={`h${v}`} x1="0" y1={v} x2="440" y2={v} stroke="#fff" strokeWidth={v === 260 ? 14 : 9} />
             ))}
-            <path d={PATH} stroke="#0c0d10" strokeOpacity="0.12" strokeWidth="12" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-            <path className="route-draw" pathLength={1} d={PATH} stroke="#3157ff" strokeWidth="6" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+            <path d={PATH} stroke="#0e3b26" strokeOpacity="0.1" strokeWidth="12" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+            <path className="route-draw" pathLength={1} d={PATH} stroke="#0f7a43" strokeWidth="6" fill="none" strokeLinecap="round" strokeLinejoin="round" />
             <g style={{ transform: `translate(${x}px, ${y}px)`, transition: 'transform 1.2s cubic-bezier(0.22, 1, 0.36, 1)' }}>
-              <circle className="pulse-dot" r="9" fill="#3157ff" opacity="0.5" />
-              <circle r="9" fill="#0c0d10" stroke="#fff" strokeWidth="3" />
+              <circle className="pulse-dot" r="9" fill="#0f7a43" opacity="0.4" />
+              <circle r="9" fill="#0e3b26" stroke="#fff" strokeWidth="3" />
             </g>
             <g transform="translate(380 130)">
-              <circle r="12" fill="#ffcf3d" stroke="#fff" strokeWidth="3" />
+              <circle r="12" fill="#8fdcae" stroke="#0f7a43" strokeWidth="3" />
             </g>
           </svg>
           <div className="mock-turn">
@@ -71,10 +71,6 @@ export default function HeroArt() {
             })}
           </ol>
         </div>
-      </div>
-      <div className="mock-chip">
-        <span className="okc"><Check size={14} strokeWidth={3} /></span>
-        <span><b>Quiz: 6 of 6</b><span>You know this route</span></span>
       </div>
     </div>
   );

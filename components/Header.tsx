@@ -16,16 +16,7 @@ const LINKS = [
 
 export default function Header() {
   const path = usePathname() || '/';
-  const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
-  const home = path === '/';
-
-  useEffect(() => {
-    const on = () => setScrolled(window.scrollY > 480);
-    on();
-    window.addEventListener('scroll', on, { passive: true });
-    return () => window.removeEventListener('scroll', on);
-  }, []);
 
   useEffect(() => setOpen(false), [path]);
 
@@ -41,15 +32,14 @@ export default function Header() {
   }, [open]);
 
   const active = (href: string) => path === href || path.startsWith(href);
-  const dark = home && !scrolled;
 
   return (
-    <header className={`site-header${dark ? ' on-dark' : ''}`}>
+    <header className="site-header">
       <a className="skip" href="#main">Skip to content</a>
       <div className="container">
         <div className="bar">
           <Link href="/" className="logo" aria-label="RoadReady Ontario home">
-            <span className="mark"><LogoMark dark={dark} /></span>
+            <span className="mark"><LogoMark /></span>
             <span>RoadReady <span className="on">Ontario</span></span>
           </Link>
           <nav className="nav" aria-label="Main">

@@ -56,7 +56,7 @@ export default async function CentrePage({ params }: { params: Promise<{ slug: s
       <div className="centre-head">
         <div>
           <span className="eyebrow"><MapPin size={14} /> {centre.city} DriveTest centre</span>
-          <h1>{centre.name} road test <span className="serif">routes</span></h1>
+          <h1>{centre.name} road test routes</h1>
           <p className="lead" style={{ margin: 0 }}>
             {n.total
               ? `${n.total} reported routes near the ${centre.name} centre. ${d.playable.length ? `Play ${d.playable.length === 1 ? 'one' : `all ${d.playable.length}`} on the map with spoken turns, then quiz yourself.` : 'Watch them driven and learn the tricky spots.'}`
