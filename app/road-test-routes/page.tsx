@@ -30,10 +30,13 @@ export default function RoutesHub() {
   return (
     <div className="container page-wide">
       <Breadcrumbs items={[{ name: 'Road test routes', href: '/road-test-routes/' }]} />
-      <h1>Ontario G2 and G road test routes</h1>
-      <p className="lead">
-        {totals.routes} reported routes for {totals.centres} DriveTest centres, {totals.traced} of them street by street so you can play them on a map with spoken turns.
-      </p>
+      <header className="page-head">
+        <span className="eyebrow">Every DriveTest centre</span>
+        <h1>Ontario G2 and G road test <span className="serif">routes</span></h1>
+        <p className="lead">
+          {totals.routes} reported routes for {totals.centres} DriveTest centres, {totals.traced} of them street by street so you can play them on a map with spoken turns.
+        </p>
+      </header>
       <div className="grid" style={{ gridTemplateColumns: 'minmax(0, 1fr)', gap: 20 }}>
         <div style={{ maxWidth: 620 }}>
           <CentrePicker centres={centres} autoFocus />

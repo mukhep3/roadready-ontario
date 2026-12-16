@@ -1,55 +1,81 @@
-/** Original illustration: a route being drawn across a street grid, with a spoken-turn card. */
+'use client';
+
+import { useEffect, useState } from 'react';
+import { ArrowLeft, ArrowRight, ArrowUp, Check, Flag, SquareParking } from 'lucide-react';
+
+/** Original product illustration: the route player, cycling through a sample route. Not a real route. */
+const TURNS = [
+  { icon: ArrowUp, dist: '400 m', what: 'Leave the centre onto Main St', km: '0.0' },
+  { icon: ArrowRight, dist: '250 m', what: 'Turn right onto King St', km: '0.4' },
+  { icon: ArrowLeft, dist: '600 m', what: 'Left at the lights onto Elm Ave', km: '0.7' },
+  { icon: SquareParking, dist: '150 m', what: 'Parallel park on Oak St', km: '1.3' },
+  { icon: Flag, dist: 'Arrive', what: 'Back to the DriveTest centre', km: '1.9' },
+];
+const PATH = 'M70 360 L70 260 L250 260 L250 170 L380 170 L380 130';
+const DOTS: [number, number][] = [[70, 360], [70, 260], [250, 260], [250, 170], [380, 130]];
+
 export default function HeroArt() {
+  const [i, setI] = useState(1);
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const t = window.setInterval(() => setI((n) => (n + 1) % TURNS.length), 2600);
+    return () => window.clearInterval(t);
+  }, []);
+  const turn = TURNS[i];
+  const Icon = turn.icon;
+  const [x, y] = DOTS[i];
+
   return (
-    <svg viewBox="0 0 520 440" role="img" aria-label="A practice route drawn on a map with the next turn shown">
-      <defs>
-        <linearGradient id="ha-bg" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#ffffff" />
-          <stop offset="1" stopColor="#eef2fa" />
-        </linearGradient>
-        <linearGradient id="ha-route" x1="0" y1="1" x2="1" y2="0">
-          <stop offset="0" stopColor="#2f66f5" />
-          <stop offset="1" stopColor="#6f4ff2" />
-        </linearGradient>
-        <clipPath id="ha-clip"><rect x="20" y="20" width="480" height="400" rx="28" /></clipPath>
-      </defs>
-      <rect x="20" y="20" width="480" height="400" rx="28" fill="url(#ha-bg)" stroke="#e3e8f0" />
-      <g clipPath="url(#ha-clip)">
-        <path d="M-10 300 C 140 280, 220 330, 540 250" stroke="#e7ecf5" strokeWidth="26" fill="none" />
-        <rect x="330" y="60" width="120" height="80" rx="14" fill="#e3f3e9" />
-        <rect x="70" y="330" width="90" height="60" rx="12" fill="#e3f3e9" />
-        {[90, 180, 270, 360, 450].map((x) => (
-          <line key={x} x1={x} y1="0" x2={x} y2="440" stroke="#e1e7f1" strokeWidth={x === 180 || x === 360 ? 12 : 6} />
-        ))}
-        {[110, 200, 290, 380].map((y) => (
-          <line key={y} x1="0" y1={y} x2="520" y2={y} stroke="#e1e7f1" strokeWidth={y === 200 ? 12 : 6} />
-        ))}
-        <path d="M180 400 L180 200 L360 200 L360 110 L450 110" stroke="#ffffff" strokeWidth="16" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-        <path className="draw-path" pathLength={1} d="M180 400 L180 200 L360 200 L360 110 L450 110" stroke="url(#ha-route)" strokeWidth="9" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-        {[[180, 200, '2'], [360, 200, '3'], [360, 110, '4']].map(([x, y, n]) => (
-          <g key={String(n)}>
-            <circle cx={Number(x)} cy={Number(y)} r="11" fill="#fff" stroke="#173ea8" strokeWidth="2.5" />
-            <text x={Number(x)} y={Number(y) + 4} textAnchor="middle" fontSize="11" fontWeight="800" fill="#173ea8" fontFamily="system-ui, sans-serif">{n}</text>
-          </g>
-        ))}
-        <circle className="pulse-dot" cx="180" cy="400" r="10" fill="#2f66f5" opacity="0.5" />
-        <circle cx="180" cy="400" r="9" fill="#1b2433" stroke="#fff" strokeWidth="3" />
-        <g transform="translate(450 110)">
-          <circle r="13" fill="#ffb020" stroke="#fff" strokeWidth="3" />
-          <path d="M-4 -5 L-4 6 M-4 -5 L5 -2 L-4 1" stroke="#1b2433" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-        </g>
-      </g>
-      <g className="float">
-        <rect x="40" y="44" width="250" height="74" rx="18" fill="#1b2433" />
-        <rect x="52" y="56" width="50" height="50" rx="13" fill="#2f66f5" />
-        <path d="M70 94 V76 h12 l-5 -5 M82 76 l-5 5" stroke="#fff" strokeWidth="3" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-        <text x="114" y="78" fontSize="19" fontWeight="800" fill="#fff" fontFamily="system-ui, sans-serif">In 200 m</text>
-        <text x="114" y="99" fontSize="13" fill="#cfd8e6" fontFamily="system-ui, sans-serif">Turn right onto Main St</text>
-        <g transform="translate(262 60)">
-          <path d="M0 6 h4 l5 -5 v18 l-5 -5 h-4 z" fill="#ffb020" />
-          <path d="M12 5 q3 5 0 10" stroke="#ffb020" strokeWidth="1.8" fill="none" strokeLinecap="round" />
-        </g>
-      </g>
-    </svg>
+    <div className="mock float" aria-hidden="true">
+      <div className="mock-inner">
+        <div className="mock-map">
+          <svg viewBox="0 0 440 400" preserveAspectRatio="xMidYMid slice">
+            <rect width="440" height="400" fill="#f2f1ec" />
+            <rect x="270" y="190" width="100" height="60" rx="12" fill="#e2ecdf" />
+            <rect x="90" y="280" width="140" height="64" rx="12" fill="#e2ecdf" />
+            <path d="M-20 90 C 120 70, 230 120, 460 60" stroke="#dce6ee" strokeWidth="18" fill="none" />
+            {[70, 160, 250, 380].map((v) => (
+              <line key={`v${v}`} x1={v} y1="0" x2={v} y2="400" stroke="#fff" strokeWidth={v === 250 ? 14 : 9} />
+            ))}
+            {[130, 170, 260, 360].map((v) => (
+              <line key={`h${v}`} x1="0" y1={v} x2="440" y2={v} stroke="#fff" strokeWidth={v === 260 ? 14 : 9} />
+            ))}
+            <path d={PATH} stroke="#0c0d10" strokeOpacity="0.12" strokeWidth="12" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+            <path className="route-draw" pathLength={1} d={PATH} stroke="#3157ff" strokeWidth="6" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+            <g style={{ transform: `translate(${x}px, ${y}px)`, transition: 'transform 1.2s cubic-bezier(0.22, 1, 0.36, 1)' }}>
+              <circle className="pulse-dot" r="9" fill="#3157ff" opacity="0.5" />
+              <circle r="9" fill="#0c0d10" stroke="#fff" strokeWidth="3" />
+            </g>
+            <g transform="translate(380 130)">
+              <circle r="12" fill="#ffcf3d" stroke="#fff" strokeWidth="3" />
+            </g>
+          </svg>
+          <div className="mock-turn">
+            <span className="a"><Icon size={20} strokeWidth={2.4} /></span>
+            <span className="txt"><b>{turn.dist}</b><span>{turn.what}</span></span>
+          </div>
+          <div className="mock-voice"><span className="wave"><i /><i /><i /><i /><i /></span> Speaking the next turn</div>
+        </div>
+        <div className="mock-side">
+          <p className="t">Sample route · G2</p>
+          <p className="m">5 turns · 1.9 km · 1 park</p>
+          <ol>
+            {TURNS.map((t, n) => {
+              const I = t.icon;
+              return (
+                <li key={t.what} className={n === i ? 'on' : n < i ? 'done' : ''}>
+                  <i><I size={12} strokeWidth={2.4} /></i>
+                  <span>{t.what}</span>
+                </li>
+              );
+            })}
+          </ol>
+        </div>
+      </div>
+      <div className="mock-chip">
+        <span className="okc"><Check size={14} strokeWidth={3} /></span>
+        <span><b>Quiz: 6 of 6</b><span>You know this route</span></span>
+      </div>
+    </div>
   );
 }
